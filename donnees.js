@@ -210,26 +210,14 @@ const CODEX_DATA = {
             etat: "Mort"
         },
         {
-            nom: "Erydan",
-            categorie: "Personnages secondaires",
-            auteur: "Brice",
-            image: "",
-            age: "Adulte",
-            descriptionPhysique: "Homme portant une cape faite de feuilles tressées et un bâton gravé de symboles naturels.",
-            aptitudes: "Magie sylvestre, création de voiles d'invisibilité pour dissimuler les voyageurs aux créatures de la nuit",
-            infosComplementaires: "Habitant et guide du village de Lymphea. Après que Galathea et Valtor ont sauvé un enfant du village, il accepte de les conduire jusqu'à la clairière sacrée de la nymphe Ortylia.",
-            etat: "Vivant",
-            apparition: { chapitre: 7, recherche: "Mon nom est Erydan" }
-        },
-        {
             nom: "Erydin",
             categorie: "Personnages secondaires",
             auteur: "Brice",
             image: "images/persos/Erydin.jpg",
-            age: "À compléter",
-            descriptionPhysique: "De longs cheveux blancs et un bâton magique",
-            aptitudes: "À compléter.",
-            infosComplementaires: "Mentor de Galathea et Valtor",
+            age: "Adulte",
+            descriptionPhysique: "Homme portant une cape faite de feuilles tressées, de longs cheveux blancs et un bâton gravé de symboles naturels.",
+            aptitudes: "Magie sylvestre, création de voiles d'invisibilité pour dissimuler les voyageurs aux créatures de la nuit.",
+            infosComplementaires: "Habitant et guide du village de Lymphea. Après que Galathea et Valtor ont sauvé un enfant du village, il accepte de les conduire jusqu'à la clairière sacrée de la nymphe Ortylia. Mentor de Galathea et Valtor",
             etat: "Vivant"
         },
         {
