@@ -13,7 +13,7 @@ const CODEX_DATA = {
             age: "450 ans",
             descriptionPhysique: "Apparence humaine, masculin, mesure 1,90m. A des yeux rouges, de longs cheveux noirs et des mains griffues. Il possède des ailes noires semblables à celles des chauves-souris qu'il peut rétracter",
             aptitudes: "Contrôle des ombres et manipule l'energie maléfique",
-            infosComplementaires: "Démon des ombres et des ténèbres. Il éprouve de forts sentiments envers Tamara pour qui il a massacré plusieurs membres d'une secte pour la sauver. Bien que Tamara tente de le bannir, il parvient à s'introduire dans sa chambre la nuit du Banquet de la Fraternité et veille silencieusement sur son sommeil malgré le sceau qui l'empêche de la toucher.",
+            infosComplementaires: "Démon des ombres et des ténèbres. Il éprouve de forts sentiments envers Tamara pour qui il a massacré plusieurs membres d'une secte pour la sauver.",
             etat: "Vivant",
             apparition: { chapitre: 7, recherche: "car moi, Azelion, démon des ombres et des ténèbres, veille sur toi" }
         },
@@ -25,7 +25,7 @@ const CODEX_DATA = {
             age: "17 ans",
             descriptionPhysique: "Jeune fille humaine d'1,65m. Elle a de longs cheveux blancs et des yeux bleus lumineux. Elle a un tatouage représentant un orque sur le poignet gauche",
             aptitudes: "Elle peut voir et invoquer les esprits, possède le pouvoir de manipuler la glace et la neige. Peut respirer sous l'eau, communiquer avec les créatures aquatiques et manipuler l'eau",
-            infosComplementaires: "Fiancée à Dolios (qui emménage dans ses appartements pendant leur expédition au Temple de la Vie), princesse des mers et reine du pays de glace. Elle est également nommée cheffe des armées, de la sécurité et conseillère attitrée du Roi Thayri aux côtés de Galathea. Au retour du Temple de la Vie, elle et Dolios demandent à Thayri de célébrer leur mariage, à Liam et Galathea d'être leurs témoins et à Kael d'être leur garçon d'honneur. Elle porte toujours autour du cou une chaine avec une croix qui lui a été léguée par sa grand mère et porte un anneau offert par Dolios lui conférant le même pouvoir que lui. Possède un dragon blanc (Aether). Sa grand mère, qui l'a pratiquement élevée est décédée.",
+            infosComplementaires: "Fiancée à Dolios (qui emménage dans ses appartements pendant leur expédition au Temple de la Vie), princesse des mers et reine du pays de glace. Elle est également nommée cheffe des armées, de la sécurité et conseillère attitrée du Roi Thayri aux côtés de Galathea. Au retour du Temple de la Vie, elle et Dolios demandent à Thayri de célébrer leur mariage, à Liam et Galathea d'être leurs témoins et à Kael d'être leur garçon d'honneur. Sa grand mère, qui l'a pratiquement élevée est décédée.",
             etat: "Vivant"
         },
         {
@@ -35,7 +35,7 @@ const CODEX_DATA = {
             age: "18 ans",
             descriptionPhysique: "Jeune homme d'1,80m, au cheveux bruns courts et yeux marrons. Sous sa forme triton il a une queue de poisson de couleur bleue",
             aptitudes: "Contrôle de l'eau et communique avec les créatures marines.",
-            infosComplementaires: "Prince des mers et oceans. Fiancé à Celes, avec qui il emménage dans ses appartements royaux. Il accompagne le groupe dans l'expédition au Temple de la Vie pour protéger Celes et aider Thayri. Au retour, il demande à Thayri d'officier pour leur mariage et à Kael d'être leur garçon d'honneur. Est surnommé « le poisson » par Azelion. Sa mère est morte quand il était enfant. Son passe temps favoris est la peinture.",
+            infosComplementaires: "Prince des mers et oceans. Fiancé à Celes, avec qui il emménage dans ses appartements royaux. Il demande à Thayri d'officier pour leur mariage et à Kael d'être leur garçon d'honneur. Est surnommé « le poisson » par Azelion. Sa mère est morte quand il était enfant. Son passe temps favoris est la peinture.",
             etat: "Vivant",
             apparition: { chapitre: 2, recherche: "Je m'appelle Dolios et toi tu dois être Celès" }
         },
@@ -46,8 +46,8 @@ const CODEX_DATA = {
             image: "images/persos/Galathea2.jpg",
             age: "17 ans",
             descriptionPhysique: "Longue chevelure ondulée et violette aux mèches roses et blanches (qu'elle fait couper en un carré élégant pour le Banquet de la Fraternité), yeux verts emeraude, visage délicat et légères tâches de rousseur. Porte sur le cou la marque d'un pentacle représentant une tortue noire, un dragon, un vermillon et un tigre blanc depuis le voyage dans l'esprit de Liam.",
-            aptitudes: "Manipulation de la faune et de la flore, métamorphose animale (notamment en Tyrannosaure colossal), invocations de créatures magique, manipulation des racines de bois de fer, guérison animale, création de protections végétales.",
-            infosComplementaires: "Parents décédés. Nommée cheffe des armées, de la sécurité et conseillère attitrée du Roi Thayri aux côtés de Celes lors du Banquet de la Fraternité. Galathea entretient une relation amoureuse avec Valtor et attend son premier enfant. Après l'expédition éprouvante au Temple de la Vie (où elle soigne un ptérodactyle blessé et gagne l'escorte des brontosaures), elle décide de rejoindre Valtor à Lymphea pour se ressourcer. Elle débloque sa métamorphose animale à la sortie de l'esprit de Liam grâce au sceau du pentacle.",
+            aptitudes: "Manipulation de la faune et de la flore, métamorphose animale (notamment en Tyrannosaure colossal et en jaguar), invocations de créatures magique, manipulation des racines de bois de fer, guérison animale, création de protections végétales.",
+            infosComplementaires: "Parents décédés. Nommée cheffe des armées, de la sécurité et conseillère attitrée du Roi Thayri aux côtés de Celes lors du Banquet de la Fraternité. Galathea entretient une relation amoureuse avec Valtor et attend son premier enfant. Après l'expédition éprouvante au Temple de la Vie (où elle soigne un ptérodactyle blessé et gagne l'escorte des brontosaures), elle rejoint Valtor à Limphea dans leur maison forestière, s'unit à lui et s'entraîne avec Erydin pour mieux écouter la nature, maîtriser ses élans et coordonner ses attaques avec Valtor. Elle débloque sa métamorphose animale à la sortie de l'esprit de Liam grâce au sceau du pentacle.",
             etat: "Vivant"
         },
         {
@@ -67,7 +67,7 @@ const CODEX_DATA = {
             age: "17 ans",
             descriptionPhysique: "Jeune homme, grand de 1.8m, cheveux blonds. Un peu musclé mais pas gringalet pour autant.",
             aptitudes: "Liam choisi, à son arrivée sur Terraria un objet rare, une pierre magique, une pierre de l'esprit. Celle-ci lui permet de manipuler l'environnement qui l'entoure par la pensée et de jouer avec l'esprit de manière générale. Il appelle cela : Manipulation de la trame. Elle lui permet de manipuler son environnement, les éléments, ouvrir des failles spatiales et même de parler aux animaux. En acceptant sa véritable identité, il découvre qu'il est un altérateur de réalité capable de matérialiser des objets et de remodeler le réel par sa seule volonté. Elle a fusionnée avec lui ce qui permet d'user de ses pouvoirs à volonté et ne peut jamais en être défait.",
-            infosComplementaires: "Fait parti du trio d'origine avec Celes et Galathea. Il avait un frère jumeau, Timio, qui est décédé très jeune, lors d'un grave accident à la fête foraine, dont il s'est senti responsable longtemps. A tel point qu'il avait pris l'identité de son frère jumeau Timio en se faisant passer pour lui. Il a fait croire que c'était Liam qui était mort, ne pouvant se remettre de l'avoir perdu. Ce n'est que lors de la récupération du troisième codex, en entrant dans son propre esprit, qu'il comprit que Timio n'était pas mort de sa faute et il reprit alors sa véritable identité : Liam. Officiellement proclamé Roi-Époux aux côtés de Thayri et père adoptif de Kael. En fouillant l'ancien bureau du Grand Maître, il découvre un plan structurel secret révélant une vérité bouleversante sur les fondations de Terraria, puis mène une expédition à bord du Léviathan jusqu'au Temple de la Vie pour s'emparer du Cœur de Verre et ancrer définitivement l'âme de Thayri dans son corps physique.",
+            infosComplementaires: "Fait parti du trio d'origine avec Celes et Galathea. Il avait un frère jumeau, Timio, qui est décédé très jeune, lors d'un grave accident à la fête foraine, dont il s'est senti responsable longtemps. A tel point qu'il avait pris l'identité de son frère jumeau Timio en se faisant passer pour lui. Il a fait croire que c'était Liam qui était mort, ne pouvant se remettre de l'avoir perdu. Ce n'est que lors de la récupération du troisième codex, en entrant dans son propre esprit, qu'il comprit que Timio n'était pas mort de sa faute et il reprit alors sa véritable identité : Liam. Officiellement proclamé Roi-Époux aux côtés de Thayri (bien qu'ils ne soient pas encore mariés) et père adoptif de Kael. En fouillant l'ancien bureau du Grand Maître, il découvre un plan structurel secret révélant une vérité bouleversante sur les fondations de Terraria.",
             etat: "Vivant"
         },
         {
@@ -77,7 +77,7 @@ const CODEX_DATA = {
             age: "17 ans",
             descriptionPhysique: "Humaine, longue chevelure ondulée bleu cyan aux mèches bleu nuit, yeux bleus profonds, teint clair, visage fin et élégant, lèvres rouges.",
             aptitudes: "Manipulation de l'energie astrale et cosmique, création de boucliers et dômes stellaires, invocation du Serpent stellaire et de créatures astrales, divination et visions prémonitoires, utilisation de cartes divinatoires et magiques",
-            infosComplementaires: "Née lors de la Convergence Astrale — la nuit où la pleine lune et toutes les constellations majeures brillaient en même temps. Nyssara entretient un lien spirituel avec les astres et les constellations. Hantée par une mystérieuse voix ancienne dans ses rêves, elle accompagne le groupe à bord du Léviathan jusqu'au Temple de la Vie où cette même présence semble la reconnaître dans les profondeurs. Elle reste ensuite à la cité pour enquêter sur son passé et cette entité. Elle porte constamment un collier orné d'une pierre de lune et considère Galathea comme sa soeur de coeur.",
+            infosComplementaires: "Née lors de la Convergence Astrale — la nuit où la pleine lune et toutes les constellations majeures brillaient en même temps. Nyssara entretient un lien spirituel avec les astres et les constellations. Elle considère Galathea comme sa soeur de coeur.",
             etat: "Vivant",
             apparition: { chapitre: 7, recherche: "Je m’appelle Nyssara. Je suis née lors de la Convergence Astrale" }
         },
@@ -88,7 +88,7 @@ const CODEX_DATA = {
             age: "160 ans",
             descriptionPhysique: "Demi-elfe d'1,60m, avec des cheveux violets et des yeux verts. Elle a des oreilles pointues. Sur son abdomen elle a une brûlure d'un sceau qui lui a été marqué au fer rouge",
             aptitudes: "Roublarde, camouflage, espionnage, crochetage, détection et désamorçage de pièges",
-            infosComplementaires: "Née d'un père humain et d'une mère elfe, a été torturée et battue par une secte puis devait être sacrifiée au démon Azélion qui l'a sauvé par amour. Est toujours accompagnée de Vax son corbeau. Son sceau sur l'abdomen chauffe quand Azelion s'approche d'elle, ce qui se produit à nouveau dès la disparition du dôme lors du Banquet de la Fraternité. Pendant longtemps elle n'a eu que Dolios pour ami.",
+            infosComplementaires: "Née d'un père humain et d'une mère elfe, a été torturée et battue par une secte (les Frères des Ténèbres, composée d'hommes qui ont tué ses proches devant elle et l'ont enfermée dans une cage) puis devait être sacrifiée au démon Azélion qui l'a sauvé par amour. Est toujours accompagnée de Vax son corbeau. Son sceau sur l'abdomen chauffe quand Azelion s'approche d'elle, ce qui se produit à nouveau dès la disparition du dôme lors du Banquet de la Fraternité. Pendant longtemps elle n'a eu que Dolios pour ami.",
             etat: "Vivant",
             apparition: { chapitre: 7, recherche: "Dans le couloir ils rencontrèrent Tamara" }
         },
@@ -98,8 +98,8 @@ const CODEX_DATA = {
             image: "images/persos/Thayri.jpg",
             age: "18 ans",
             descriptionPhysique: "Grand, cheveux bruns, belle ossature et relativement bien musclé.",
-            aptitudes: "Aptutides non dévoilées à ce jour, on sait cependant que depuis sa fusion avec la cité, il peut ressentir ce qui s'y passe, la manipuler, entrer en phase avec elle et bien d'autres choses (comme accélérer la croissance des récoltes via les veines du Cristal d'Obsidienne). Ses pouvoirs persos ne sont pas encore dévoilés à ce jour.",
-            infosComplementaires: "Fils du Grand Maître, il a aidé Liam, Celes et Galathéa à le vaincre. Roi de Terraria, gouvernant avec son Roi-Époux Liam et élevant leur fils adoptif Kael. Grâce au Cœur de Verre récupéré par Liam au Temple de la Vie, son âme est désormais définitivement fusionnée et ancrée dans son corps physique, le libérant de toute dépendance énergétique envers Liam. Il est choisi par Dolios et Celes pour célébrer leur futur mariage.",
+            aptitudes: "Depuis sa fusion avec la cité, il est en osmose avec elle : il peut ressentir ses pulsations, ce qui s'y passe, les ombres qui s'y immiscent, la manipuler, entrer en phase avec elle et accélérer la croissance des récoltes via les veines du Cristal d'Obsidienne. Ses pouvoirs persos ne sont pas encore dévoilés à ce jour.",
+            infosComplementaires: "Fils du Grand Maître, il a aidé Liam, Celes et Galathéa à le vaincre. Roi de Terraria, gouvernant avec son compagnon Liam (avec lequel il n'est pas encore officiellement marié) et élevant leur fils adoptif Kael. Grâce au Cœur de Verre récupéré par Liam au Temple de la Vie, son âme est désormais définitivement fusionnée et ancrée dans son corps physique, le libérant de toute dépendance énergétique envers Liam. Il est choisi par Dolios et Celes pour célébrer leur futur mariage.",
             etat: "Vivant",
             apparition: { chapitre: 2, recherche: "Thayri, je m'appelle Thayri" }
         },
@@ -109,8 +109,8 @@ const CODEX_DATA = {
             image: "images/persos/Valtor2.jpg",
             age: "Age inconnu",
             descriptionPhysique: "Cheveux mi-longs vert emeraude, barbe noire épaisse, yeu verts perçants, silhouette athlétique et musculature prononcée. Il privilégie les tenues sombres et élégantes.",
-            aptitudes: "maîtrise de la magie ancienne, création de sceaux et de runes ancestrales, manipulation de l'énergie magique, création de barrières de protection, connaissance des rituels et des anciennes incantations.",
-            infosComplementaires: "Ancien disciple d'Erydin, Valtor a longtemps été victime d'une malédiction dont il a été libéré grâce à Galathea. Il tient également le refuge animalier de Terraria où il a confié le bestiaire de la cité à Galathea, ainsi que la grande serre qui nourrit la cité. Il entretien désormais une relation amoureuse avec elle et s'apprête à devenir père.",
+            aptitudes: "Maîtrise de la magie ancienne, création de sceaux et de runes ancestrales, manipulation de l'énergie magique, création de barrières de protection, connaissance des rituels et des anciennes incantations.",
+            infosComplementaires: "Ancien disciple d'Erydin, Valtor a longtemps été victime d'une malédiction dont il a été libéré grâce à Galathea. Il tient également le refuge animalier de Terraria où il a confié le bestiaire de la cité à Galathea, ainsi que la grande serre qui nourrit la cité. Il s'apprête à devenir père.",
             etat: "Vivant",
             apparition: { chapitre: 2, recherche: "Bonjour je me prénomme Valtor" }
         },
@@ -160,7 +160,7 @@ const CODEX_DATA = {
             age: "500 ans environ",
             descriptionPhysique: "Vampire, habillé d'une tunique toujours noire et sombre",
             aptitudes: "Rapide, hypnotise ses proies, très bon combattant",
-            infosComplementaires: "Est le père de Saphira",
+            infosComplementaires: "Seigneur des Vampires et père de Saphira. Selon Thayri et l'émissaire de Veyrande, il avait mis en place l'ancien bouclier de Terraria pour en faire une cage dorée / garde-manger et a ravagé la cité de Veyrande, demeurant dans un château au nord à Alucard.",
             etat: "Vivant",
             apparition: { chapitre: 3, recherche: "Là où toi et Asher ne risquez pas de la trouver" }
         },
@@ -210,6 +210,17 @@ const CODEX_DATA = {
             etat: "Mort"
         },
         {
+            nom: "Émissaire de Veyrande (jeune survivant)",
+            categorie: "Personnages secondaires",
+            auteur: "Brice",
+            image: "",
+            age: "Adulte",
+            descriptionPhysique: "Jeune homme barbu portant au poignet la même marque que celle figurant sur le grimoire d'Asher.",
+            aptitudes: "Inconnu",
+            infosComplementaires: "Unique survivant de la cité de Veyrande détruite par Asher et ses vampires, envoyé par une mage de Veyrande pour avertir Nyssara de l'arrivée d'Asher à Terraria. Marqué au poignet par Saphira.",
+            etat: "Vivant"
+        },
+        {
             nom: "Erydin",
             categorie: "Personnages secondaires",
             auteur: "Brice",
@@ -217,7 +228,7 @@ const CODEX_DATA = {
             age: "Adulte",
             descriptionPhysique: "Homme portant une cape faite de feuilles tressées, de longs cheveux blancs et un bâton gravé de symboles naturels.",
             aptitudes: "Magie sylvestre, création de voiles d'invisibilité pour dissimuler les voyageurs aux créatures de la nuit.",
-            infosComplementaires: "Habitant et guide du village de Lymphea. Après que Galathea et Valtor ont sauvé un enfant du village, il accepte de les conduire jusqu'à la clairière sacrée de la nymphe Ortylia. Mentor de Galathea et Valtor",
+            infosComplementaires: "Habitant et guide du village de Lymphea. Après que Galathea et Valtor ont sauvé un enfant du village, il accepte de les conduire jusqu'à la clairière sacrée de la nymphe Ortylia. Mentor de Galathea et Valtor, il les entraîne également à Limphea pour maîtriser l'équilibre et la coordination de leurs pouvoirs.",
             etat: "Vivant"
         },
         {
@@ -253,6 +264,17 @@ const CODEX_DATA = {
             infosComplementaires: "L'une des trois mages du palais. Elle remet à Celes le Bracelet de l'Esprit permettant la projection astrale (« Spiritus evasio » / « Spiritus redeo »)",
             etat: "Vivant",
             apparition: { chapitre: 1, recherche: "Voici Iseult" }
+        },
+        {
+            nom: "Jason",
+            categorie: "Personnages secondaires",
+            auteur: "Vio",
+            image: "",
+            age: "À compléter",
+            descriptionPhysique: "Étudiant de Terraria.",
+            aptitudes: "Inconnu",
+            infosComplementaires: "Harcelant Tamara près de la fontaine avec d'autres étudiants, il la pousse brutalement dans l'eau avant de battre en retraite face à l'intervention de Kael, Liam et Thayri.",
+            etat: "Vivant"
         },
         {
             nom: "La Passeuse",
@@ -456,7 +478,7 @@ const CODEX_DATA = {
             age: "300 ans",
             descriptionPhysique: "Femme qui en jette, cheveux noirs et longs, visage fin, séduisante mais mortelle",
             aptitudes: "Rapidité, maniement des armes et redoutable au combat",
-            infosComplementaires: "Fille d'Asher, elle a maudit le monde de Lymphea",
+            infosComplementaires: "Fille d'Asher, elle a maudit le monde de Lymphea et a marqué au poignet le jeune survivant de Veyrande pour qu'il soit frappé par la malédiction.",
             etat: "Mort",
             apparition: { chapitre: 3, recherche: "Elle se nomme Saphira" }
         },
@@ -500,7 +522,7 @@ const CODEX_DATA = {
             age: "À compléter",
             descriptionPhysique: "A compléter",
             aptitudes: "Vis sous l'eau",
-            infosComplementaires: "Est le père de Dolios",
+            infosComplementaires: "Est le père de Dolios. Il offre à Céles un bracelet aux armoiries de la famille royale et annonce officiellement l'union future de Dolios et Céles devant la foule.",
             etat: "Vivant",
             apparition: { chapitre: 3, recherche: "mon père est Triton, le roi des mers" }
         },
@@ -514,6 +536,17 @@ const CODEX_DATA = {
             infosComplementaires: "Elle a élevé Celes et l'appelait affectueusement « ma petite sirène ». Jadis venue à Terraria au même âge que le trio, elle a sauvé la vie de Morla et œuvré comme conseillère auprès du Grand Maître. Depuis l'au-delà, elle guide Celes dans les moments critiques.",
             etat: "Mort",
             apparition: { chapitre: 2, recherche: "Célestine Wheeler, petite-fille de Vanessa Wheeler" }
+        },
+        {
+            nom: "Vieil homme (Gardien de l'Observatoire)",
+            categorie: "Personnages secondaires",
+            auteur: "Brice",
+            image: "",
+            age: "Âgé",
+            descriptionPhysique: "Vieil homme drapé dans un long manteau sombre à capuche laissant son visage dans l'ombre.",
+            aptitudes: "Observation céleste, connaissance d'un royaume scellé et du sanctuaire de l'Observatoire.",
+            infosComplementaires: "Attend Nyssara à l'Observatoire des Constellations. Il affirme s'être échappé il y a longtemps d'un royaume scellé gouverné par un maître de la nuit, l'oriente vers le sanctuaire souterrain et le grimoire, et l'encourage à se préparer avant qu'une menace n'atteigne Terraria.",
+            etat: "Vivant"
         },
         {
             nom: "Zayne",
@@ -539,7 +572,7 @@ const CODEX_DATA = {
             sousTitre: "La cité principale de Terraria",
             image: "",
             description: "La cité où vivent nos héros, sous le règne du Roi Thayri.",
-            details: "La cité est vivante, elle possède un coeur, un moteur qui la maintient en état de fonctionner et est étroitement lié à Thayri depuis qu'il s'est fait aspirer à l'intérieur de celui-ci.",
+            details: "La cité est vivante, elle possède un coeur, un moteur qui la maintient en état de fonctionner et est étroitement lié à Thayri depuis qu'il s'est fait aspirer à l'intérieur de celui-ci. Thayri révèle que l'ancien bouclier de la cité avait en réalité été installé par Asher pour en faire une cage dorée et un garde-manger.",
             apparition: { chapitre: 1, recherche: "Vous êtes à la cité de Terraria" }
         },
         {
@@ -548,7 +581,7 @@ const CODEX_DATA = {
             sousTitre: "Château du vampire Asher",
             image: "",
             description: "Lieu gouverné par Asher et sa fille Saphira, et abritant des vampires.",
-            details: "Il y fait sombre et la lune rouge donne à ce lieu une allure ensanglantée."
+            details: "Il y fait sombre et la lune rouge donne à ce lieu une allure ensanglantée. Selon l'émissaire de Veyrande, Asher réside dans son château situé le plus au nord à Alucard, à l'extérieur de Terraria."
         },
         {
             nom: "Esprit de Liam",
@@ -598,6 +631,14 @@ const CODEX_DATA = {
 
         // --- 2. Lieux secondaires ---
         {
+            nom: "Alucard",
+            categorie: "Lieux secondaires",
+            sousTitre: "Cité située le plus au nord abritant le château d'Asher",
+            image: "",
+            description: "Cité située le plus au nord à l'extérieur de Terraria, où se dresse le château du seigneur vampire Asher.",
+            details: "Mentionnée par le jeune survivant de Veyrande comme la demeure d'Asher."
+        },
+        {
             nom: "L'Entre-Monde",
             categorie: "Lieux secondaires",
             sousTitre: "Plan spectral des âmes errantes",
@@ -607,12 +648,20 @@ const CODEX_DATA = {
             apparition: { chapitre: 5, recherche: "Ici tu es dans un entre-monde" }
         },
         {
+            nom: "L'Observatoire des Constellations",
+            categorie: "Lieux secondaires",
+            sousTitre: "Édifice céleste sur les hauteurs et son sanctuaire souterrain",
+            image: "",
+            description: "Édifice dressé sur les hauteurs de Terraria, couronné d'une coupole de verre, doté d'un grand télescope et de treize murs zodiacaux dont le Serpentaire, dissimulant un sanctuaire souterrain avec carte céleste gravée, miroir noir, pendentif et grimoire.",
+            details: "Nyssara s'y rend sur convocation d'un message, y rencontre le vieil homme et descend dans le sanctuaire souterrain où elle découvre le grimoire et une porte fermée par trois verrous (lune, étoile, Serpentaire)."
+        },
+        {
             nom: "La Couronne d’Obsidienne",
             categorie: "Lieux secondaires",
             sousTitre: "Taverne des marchands et artisans de Terraria",
             image: "",
             description: "Ancienne taverne chaleureuse éclairée par des lanternes suspendues noircies par des années de fumée et de récits partagés.",
-            details: "Longtemps étouffée par la peur des patrouilles de la Garde, elle renaît à la veille du Banquet de la Fraternité et accueille la rencontre complice entre Galathea et Nyssara.",
+            details: "Longtemps étouffée par la peur des patrouilles de la Garde, elle renaît à la veille du Banquet de la Fraternité, accueille la rencontre complice entre Galathea et Nyssara, puis sert à Nyssara pour étudier le grimoire et rencontrer l'émissaire de Veyrande.",
             apparition: { chapitre: 7, recherche: "La taverne de la Couronne d’Obsidienne débordait de vie" }
         },
         {
@@ -623,6 +672,14 @@ const CODEX_DATA = {
             description: "Ancien bureau des Recensements en pierre grise transformé par Liam grâce à la Trame en un bâtiment lumineux et sécurisé destiné à accueillir les enfants et habitants sans ressources.",
             details: "Baptisée ainsi en hommage éternel à Arden, le père de Kael, mort en héros lors de la bataille de la cité.",
             apparition: { chapitre: 7, recherche: "La Demeure d'Arden" }
+        },
+        {
+            nom: "Maison forestière de Limphea",
+            categorie: "Lieux secondaires",
+            sousTitre: "Refuge naturel offert à Galathea et Valtor",
+            image: "",
+            description: "Demeure bâtie en bois clair veiné d'or et couverte de mousse, de lichen et de fleurs sauvages au cœur de Limphea, dotée d'une salle de bain avec baignoire en pierre et d'une chambre paisible.",
+            details: "Érigée par les habitants de Limphea en hommage à Galathea et Valtor pour avoir libéré le royaume du maléfice de Saphira ; c'est là que Galathea se repose et s'unit à Valtor."
         },
         {
             nom: "Le Bois Brisé",
@@ -693,7 +750,7 @@ const CODEX_DATA = {
             sousTitre: "Berceau de la nature",
             image: "",
             description: "Lieu gouverné par la nymphe Ortylia et peuplé de créatures de la nature en tout genre.",
-            details: "Un saule pleureur sacré est caché au cœur de Lymphea et sa sève dorée accomplit des miracles de guérison."
+            details: "Un saule pleureur sacré est caché au cœur de Lymphea et sa sève dorée accomplit des miracles de guérison. Galathea y rejoint Valtor et s'entraîne avec lui sous la guidance d'Erydin."
         },
         {
             nom: "Mont Vesa",
@@ -729,6 +786,14 @@ const CODEX_DATA = {
             image: "",
             description: "Lieu gouverné par Darch, abritant la colonnies des Wendigos.",
             details: "Ce sont des tunnels où l'on peut s'y perdre, cachant des wendigos capables de vous manger si vous vous y aventurez."
+        },
+        {
+            nom: "Veyrande",
+            categorie: "Lieux secondaires",
+            sousTitre: "Cité du nord détruite par Asher",
+            image: "",
+            description: "Cité située au nord, autrefois peuplée d'habitants et de mages.",
+            details: "Entièrement détruite par Asher et ses vampires selon le jeune survivant rencontré à la Couronne d'Obsidienne."
         }
     ],
 
@@ -1087,6 +1152,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 5, recherche: "il saisit la dague que Liam portait à sa ceinture" }
         },
         {
+            nom: "Dague de parade en cristal bleu",
+            categorie: "Équipement",
+            auteur: "Yann",
+            image: "",
+            description: "Petite dague au fil émoussé, en cristal bleu et au pommeau orné d'une perle de nacre.",
+            infosComplementaires: "Découverte par Kael dans l'alcôve secrète derrière la statue du Lion de pierre et gardée comme trophée."
+        },
+        {
             nom: "Écharpe du Grand Maître",
             categorie: "Objet",
             image: "",
@@ -1143,12 +1216,44 @@ const CODEX_DATA = {
             apparition: { chapitre: 7, recherche: "Ces graines sont anciennes" }
         },
         {
+            nom: "Grimoire d'Asher (Grimoire aux treize symboles)",
+            categorie: "Grimoire",
+            auteur: "Brice",
+            image: "",
+            description: "Grimoire massif à la couverture de cuir sombre craquelé, orné du Serpentaire ainsi que d'un anneau, d'une couronne, d'une goutte de sang et d'un œil scellé.",
+            infosComplementaires: "Découvert dans le sanctuaire souterrain de l'Observatoire par Nyssara, il s'ouvre au contact d'une goutte de sang, libère une brume rougeâtre et renferme des prophéties et visions sur le seigneur vampire Asher, son château et les menaces pesant sur Terraria."
+        },
+        {
             nom: "Le Léviathan",
             categorie: "Équipement",
             image: "",
             description: "Majestueux navire volant d'une époque oubliée aux lignes aérodynamiques, conçu en bois précieux, voiles cristallines et cristal d'obsidienne.",
             infosComplementaires: "Remis en état en secret par les équipes de Thayri après l'ouverture du dôme et alimenté par un fragment du Cristal d'Obsidienne pulsant au centre du pont. Permet au groupe de rejoindre le Mont Vesa par les airs.",
             apparition: { chapitre: 8, recherche: "le Léviathan descendit des hauteurs du palais" }
+        },
+        {
+            nom: "Médaille de fortune de Tamara",
+            categorie: "Objet",
+            auteur: "Vio",
+            image: "",
+            description: "Décoration artisanale fabriquée avec des bouts de bois, des glands et des feuilles.",
+            infosComplementaires: "Confectionnée par Tamara pour récompenser Kael après qu'il l'a défendue face à Jason et aux autres étudiants près de la fontaine."
+        },
+        {
+            nom: "Miroir noir de l'Observatoire",
+            categorie: "Objet magique",
+            auteur: "Brice",
+            image: "",
+            description: "Haut miroir à cadre d'argent terni et à surface sombre, presque liquide, situé dans l'alcôve du sanctuaire souterrain.",
+            infosComplementaires: "Réagit au pendentif aux treize symboles et au grimoire en laissant apparaître des visions d'une terre sombre, d'une forteresse et de silhouettes."
+        },
+        {
+            nom: "Pendentif ancien aux treize symboles",
+            categorie: "Relique",
+            auteur: "Brice",
+            image: "",
+            description: "Pendentif argenté orné d'une pierre sombre traversée d'une veine de lumière lunaire, entouré de douze symboles et du Serpentaire au revers.",
+            infosComplementaires: "Découvert sur un socle devant le miroir noir dans le sanctuaire de l'Observatoire ; son contact fait frémir le miroir et y révèle une vision."
         },
         {
             nom: "Pendentif d'essence de Valtor",
