@@ -4,7 +4,6 @@ CHAPITRES_DATA.push({
     titre: "Le grand maître",
     contenu: [
         {
-            type: "texte",
             auteur: "Brice",
             texte: `Galathea avait bien compris le message de son ami Liam : elle devait réunir la faune et la flore, car un mauvais présage semblait se préparer.
 
