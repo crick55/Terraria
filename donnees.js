@@ -114,6 +114,30 @@ const CODEX_DATA = {
 
         // --- 2. Personnages secondaires ---
         {
+            nom: "Ammout",
+            categorie: "Personnages secondaires",
+            auteur: "Vio",
+            image: "",
+            age: "Immortelle",
+            descriptionPhysique: "Créature divine gigantesque dotée d'une tête de crocodile imposante et de pattes massives.",
+            aptitudes: "Dévoreuse d'âmes exécutant les sentences du tribunal d'Anubis",
+            infosComplementaires: "Invoquée par Celes lors de sa fusion avec Anubis pour déchiqueter Rhadamanthe après que son cœur s'est révélé plus lourd que la plume de Maât.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "Qu’Ammout la dévoreuse d’âmes fasse exécuter la sentence" }
+        },
+        {
+            nom: "Anubis",
+            categorie: "Personnages secondaires",
+            auteur: "Vio",
+            image: "",
+            age: "Immortel",
+            descriptionPhysique: "Divinité égyptienne de l'au-delà, dont l'ombre à tête de chacal se projette à travers Celes lors de leur fusion.",
+            aptitudes: "Pesée des âmes (balance et plume de Maât), jugement des morts et invocation d'Ammout",
+            infosComplementaires: "Accepte d'unir temporairement son essence à celle de Celes afin de juger et punir Rhadamanthe qui souillait la fonction de juge des enfers.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "C’est ainsi qu’elle se présenta devant Anubis" }
+        },
+        {
             nom: "Asher",
             categorie: "Personnages secondaires",
             auteur: "Vio",
@@ -216,6 +240,18 @@ const CODEX_DATA = {
             apparition: { chapitre: 1, recherche: "Voici Iseult" }
         },
         {
+            nom: "La Passeuse",
+            categorie: "Personnages secondaires",
+            auteur: "Vio",
+            image: "",
+            age: "Immortelle",
+            descriptionPhysique: "Femme à la peau bleue vêtue d'une longue robe blanche",
+            aptitudes: "Gardienne de l'entre-monde et des âmes errantes",
+            infosComplementaires: "Rencontrée par Celes lors de sa mort clinique contrôlée. Elle lui révèle que le traçage des runes lui a conféré un lien permanent avec les défunts sans bracelet, et confirme que les âmes errantes peuvent gagner leur libération en participant à la bataille.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "Je suis la passeuse, la gardienne de cet endroit" }
+        },
+        {
             nom: "Le Grand Maître",
             categorie: "Personnages secondaires",
             auteur: "Vio",
@@ -239,6 +275,30 @@ const CODEX_DATA = {
             apparition: { chapitre: 4, recherche: "Je m'appelle Leon" }
         },
         {
+            nom: "Les Faucheuses",
+            categorie: "Personnages secondaires",
+            auteur: "Vio",
+            image: "",
+            age: "Immortelles",
+            descriptionPhysique: "Silhouettes sombres et spectrales invisibles aux yeux des vivants",
+            aptitudes: "Présage de mort imminente, récolte des âmes",
+            infosComplementaires: "Perçues uniquement par Celes dans les couloirs de la cité juste avant l'assaut du Grand Maître, annonçant l'imminence d'un massacre.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "Les faucheuses. Ma chérie ce sont des faucheuses" }
+        },
+        {
+            nom: "Les Sorcières du Cercle Noir",
+            categorie: "Personnages secondaires",
+            auteur: "Brice",
+            image: "",
+            age: "Inconnu",
+            descriptionPhysique: "Silhouettes drapées de noir aux capuches basses, aux mains marquées de symboles incandescents et aux yeux brillants d'une lueur violette.",
+            aptitudes: "Magie corrosive, tissage de toiles d'énergie sombre bloquant la lumière, incantations collectives",
+            infosComplementaires: "Invoquées depuis un portail runique céleste par l'imposteuse Morla. Après la mort de cette dernière, elles sont immobilisées par Celes et livrées aux âmes de leurs propres victimes.",
+            etat: "Mort",
+            apparition: { chapitre: 5, recherche: "les sorcières du Cercle Noir prirent forme dans la brume" }
+        },
+        {
             nom: "Marina",
             categorie: "Personnages secondaires",
             image: "",
@@ -248,6 +308,18 @@ const CODEX_DATA = {
             infosComplementaires: "Ancienne propriétaire de l'anneau marin transmis de génération en génération. Elle apparaît devant son fils Triton pour lui prouver que Dolios a lui-même offert la bague à Celes par amour.",
             etat: "Mort",
             apparition: { chapitre: 3, recherche: "Celès, je suis Marina, la mère de Triton" }
+        },
+        {
+            nom: "Méduse (Médusa)",
+            categorie: "Personnages secondaires",
+            auteur: "Brice",
+            image: "",
+            age: "Immortelle",
+            descriptionPhysique: "Gorgone mythologique dont la chevelure est composée de serpents venimeux sifflants et dont le regard pétrifie.",
+            aptitudes: "Regard pétrifiant, jets de venin, peau durcie par la magie",
+            infosComplementaires: "Invoquée par le Grand Maître dans son atelier pour affronter Galathea. Vaincue et décapitée par Galathea après un combat acharné.",
+            etat: "Mort",
+            apparition: { chapitre: 5, recherche: "Devant Galathea, se matérialisa Méduse" }
         },
         {
             nom: "Morla",
@@ -269,6 +341,18 @@ const CODEX_DATA = {
             aptitudes: "Inconnu",
             infosComplementaires: "Futur enfant de Dolios et Celes. Une entité a pris son apparence lors d’une épreuve. Elle s’est sacrifiée pour leurs permettre de s’échapper.",
             etat: "pas né"
+        },
+        {
+            nom: "Nyxara",
+            categorie: "Personnages secondaires",
+            auteur: "Brice",
+            image: "",
+            age: "Inconnu",
+            descriptionPhysique: "Harpie imposante aux ailes sombres marquées de cicatrices",
+            aptitudes: "Combat aérien, commandement des harpies",
+            infosComplementaires: "Cheffe des vingt-cinq harpies qui répondent à l'appel de Galathea pour défendre la cité, en remerciement d'avoir jadis été épargnées sur la route de la Tour Nuage.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "Leur cheffe, Nyxara, atterrit lourdement" }
         },
         {
             nom: "Octavius",
@@ -313,6 +397,18 @@ const CODEX_DATA = {
             infosComplementaires: "Gouverne sur le Royaume des glaces avec Sansa, en l'absence de Celes",
             etat: "Mort-Vivant",
             apparition: { chapitre: 3, recherche: "Percy et Sansa resteront ici" }
+        },
+        {
+            nom: "Rhadamanthe",
+            categorie: "Personnages secondaires",
+            auteur: "Vio",
+            image: "",
+            age: "Immortel",
+            descriptionPhysique: "Guerrier imposant vêtu d'une armure sombre et armé d'une épée",
+            aptitudes: "Juge des Enfers inspirant la terreur aux esprits ordinaires, force physique surhumaine, maîtrise de l'épée",
+            infosComplementaires: "Invoqué par le Grand Maître pour affronter Celes. Jugé coupable d'impureté par Celes fusionnée avec Anubis, son cœur est dévoré par Ammout.",
+            etat: "Mort",
+            apparition: { chapitre: 5, recherche: "Devant elle se dressait Rhadamanthe le juge des enfers" }
         },
         {
             nom: "Sansa",
@@ -418,8 +514,6 @@ const CODEX_DATA = {
             details: "La cité est vivante, elle possède un coeur, un moteur qui la maintient en état de fonctionner et est étroitement lié à Thayri depuis qu'il s'est fait aspirer à l'intérieur de celui-ci.",
             apparition: { chapitre: 1, recherche: "Vous êtes à la cité de Terraria" }
         },
-
-        // --- 2. Lieux secondaires ---
         {
             nom: "Domaine d'Asher",
             categorie: "Lieux principaux",
@@ -447,13 +541,13 @@ const CODEX_DATA = {
             apparition: { chapitre: 1, recherche: "se trouve à la Tour Nuage" }
         },
         {
-            nom: "Le Bois Brisé",
-            categorie: "Lieux secondaires",
-            sousTitre: "Forêt périlleuse menant à la Tour Nuage",
+            nom: "Le Cœur de la Cité (Puits central)",
+            categorie: "Lieux principaux",
+            sousTitre: "Sanctuaire souterrain abritant le noyau énergétique",
             image: "",
-            description: "Forêt semée d'embûches que le trio doit traverser pour atteindre la Tour Nuage.",
-            details: "Lieu dangereux où rôdent des manipulateurs d'esprit.",
-            apparition: { chapitre: 1, recherche: "traverser le Bois Brisé" }
+            description: "Vaste chambre circulaire d'une blancheur immaculée située tout en bas d'un puits de lumière vertical, sous la salle du trône du Grand Maître.",
+            details: "Abrite la sphère d'énergie pure qui alimente la cité (avec laquelle Thayri a fusionné) ainsi que le réceptacle du Cristal d'Obsidienne. C'est ici que se joue l'affrontement final contre le Grand Maître.",
+            apparition: { chapitre: 5, recherche: "Il atteignit enfin le bord du puits central" }
         },
         {
             nom: "Le Royaume des Glaces",
@@ -471,6 +565,35 @@ const CODEX_DATA = {
             image: "images/lieux/Le Temple de la Vie.jpg",
             description: "Lieu sous terre, à de grandes profondeurs abritant une vie disparue depuis des millénaires à la surface : des dinosaures. Un golem de glace protège le coeur de verre, qui se trouve dans le temple Pyramide.",
             details: "En récupérant le coeur de verre, l'écosystème tout entier de ce lieu a été... détruit."
+        },
+
+        // --- 2. Lieux secondaires ---
+        {
+            nom: "L'Entre-Monde",
+            categorie: "Lieux secondaires",
+            sousTitre: "Plan spectral des âmes errantes",
+            image: "",
+            description: "Monde gris, brumeux et vidé de toute couleur situé entre la vie et la mort, gardé par la Passeuse.",
+            details: "C'est là que patientent les âmes décédées avant d'avoir accompli leur but. Celes s'y rend lors d'une mort clinique contrôlée de 15 minutes pour recruter une armée de spectres en leur promettant la libération.",
+            apparition: { chapitre: 5, recherche: "Ici tu es dans un entre-monde" }
+        },
+        {
+            nom: "Le Bois Brisé",
+            categorie: "Lieux secondaires",
+            sousTitre: "Forêt périlleuse menant à la Tour Nuage",
+            image: "",
+            description: "Forêt semée d'embûches que le trio doit traverser pour atteindre la Tour Nuage.",
+            details: "Lieu dangereux où rôdent des manipulateurs d'esprit.",
+            apparition: { chapitre: 1, recherche: "traverser le Bois Brisé" }
+        },
+        {
+            nom: "Les Bois Enchantés de Terralia",
+            categorie: "Lieux secondaires",
+            sousTitre: "Forêt sacrée gouvernée par la reine Scalia",
+            image: "",
+            description: "Forêt ancienne et vivante peuplée d'arbres luminescents, de fleurs flottantes, de gnomes, d'elfes et de nymphes, dissimulée par une barrière naturelle.",
+            details: "Renferme le Sceptre de Lymphea. Valtor y a déclenché un rituel interdit qui corrompait les bois avant d'être purifié par Galathea.",
+            apparition: { chapitre: 5, recherche: "tu vas devoir récupérer le sceptre de Lymphea qui se trouve dans les bois enchantés de Terralia" }
         },
         {
             nom: "Les Eaux Interdites",
@@ -548,6 +671,22 @@ const CODEX_DATA = {
             apparition: { chapitre: 3, recherche: "un immense dragon blanc aux yeux bleus" }
         },
         {
+            nom: "Armée de Zayne (Soldats des glaces, Mammouths et Yétis)",
+            description: "Légion ancienne composée de centaines de guerriers à la peau blanche comme la neige et aux cornes de glace, accompagnée de mammouths et de yétis.",
+            image: "",
+            infosComplementaires: "Endormie dans une grotte gelée du Royaume des Glaces, elle est réveillée par Celes qui gagne son commandement en battant son chef en duel.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "prisonniers de la glace, des centaines de soldats, de mammouths et de yétis" }
+        },
+        {
+            nom: "Armée sylvestre de Terralia (Colossus Sylvae, Thalorim, Dragons-mousses...)",
+            description: "Coalition de créatures naturelles et magiques : cerfs titanesques purificateurs, loups d'écorce, panthères d'ombre (menées par une panthère rose), bisons racinaires, faucons solaires, chouettes lunaires, dryades, gardiens-ronciers, Colossus Sylvae et Thalorim.",
+            image: "",
+            infosComplementaires: "Réunie par Galathea grâce au Sceptre de Lymphea pour défendre la cité contre la légion mécanique du Grand Maître.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "Vingt gardiens-ronciers surgirent du sol" }
+        },
+        {
             nom: "Artax",
             description: "Grand rapace vert de Celes (Thunder Bird)",
             image: "images/faune/Artax.jpg",
@@ -595,6 +734,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 4, recherche: "Une dizaine de corbeaux surgirent" }
         },
         {
+            nom: "Dragons des glaces",
+            description: "Vingt dragons majestueux originaires des terres gelées",
+            image: "",
+            infosComplementaires: "Rassemblés spontanément par Aether (le dragon blanc de Celes) pour venir renforcer la défense de la cité.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "Il était accompagné d’une vingtaine d’autres dragons" }
+        },
+        {
             nom: "Esibela",
             description: "Coccinelle géante verte et orange",
             image: "",
@@ -609,6 +756,22 @@ const CODEX_DATA = {
             infosComplementaires: "Monture et gardien du roi Triton dans les eaux interdites. Il sauve Timio et Celes de la noyade en les déposant sur le pont du navire.",
             etat: "Vivant",
             apparition: { chapitre: 3, recherche: "elle était devant le Kraken" }
+        },
+        {
+            nom: "Légion de fer et machines arachnéennes",
+            description: "Armée mécanique et sombre composée de soldats en armure d'acier organique aux yeux brillants et d'immenses araignées de guerre aux pattes de cristal tranchantes.",
+            image: "",
+            infosComplementaires: "Invoquée par le Grand Maître depuis des gouffres ouverts dans le sol de la cité grâce au pouvoir du Cristal d'Obsidienne.",
+            etat: "Détruit",
+            apparition: { chapitre: 5, recherche: "des machines de guerre arachnéennes, aux pattes de cristal tranchantes" }
+        },
+        {
+            nom: "Léviathans et créatures marines de Triton",
+            description: "Armée aquatique comprenant 5 krakens, 20 léviathans et une centaine de créatures marines.",
+            image: "",
+            infosComplementaires: "Confiée par le roi Triton à Celes pour protéger Dolios, ses amis et le port de la cité.",
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "surgir à la surface 5 krakens, 20 léviathans et une centaine de créatures marines" }
         },
         {
             nom: "Selbrie",
@@ -663,6 +826,14 @@ const CODEX_DATA = {
             description: "Armes choisies dans l'armurerie du palais avant la première mission : deux pointes serties de rubis verts reliées par une fine chaîne pour Timio, une arbalète pour Galathea et une dague pour Celes.",
             infosComplementaires: "Les pointes de Timio se portent discrètement au bas du dos grâce à un harnais.",
             apparition: { chapitre: 1, recherche: "s'équipa d'une dague en attendant ses amis" }
+        },
+        {
+            nom: "Balance d'Anubis et Plume de Maât",
+            categorie: "Relique",
+            image: "",
+            description: "Balance divine matérialisée en lévitation par Celes lors de sa fusion avec Anubis, accompagnée de la plume de la déesse Maât.",
+            infosComplementaires: "Sert à peser le cœur des condamnés. Le cœur impur de Rhadamanthe s'étant révélé plus lourd que la plume, il a été livré à Ammout.",
+            apparition: { chapitre: 5, recherche: "Elle fit apparaître la balance d’Anubis devant elle" }
         },
         {
             nom: "Bateau des pirates maudits",
@@ -737,6 +908,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 2, recherche: "La croix qu'elle ne quittait jamais se mit à luire" }
         },
         {
+            nom: "Dague de Liam",
+            categorie: "Équipement",
+            image: "",
+            description: "Dague portée par Liam à sa ceinture",
+            infosComplementaires: "Saisie par la forme spectrale de Thayri lors de l'affrontement final pour transpercer le cœur de son père le Grand Maître et servir de conducteur à l'énergie purificatrice du moteur de la cité.",
+            apparition: { chapitre: 5, recherche: "il saisit la dague que Liam portait à sa ceinture" }
+        },
+        {
             nom: "Encre d'Ingaoué",
             categorie: "Objet magique",
             image: "",
@@ -807,6 +986,14 @@ const CODEX_DATA = {
             description: "Magnifique sceptre lumineux découvert par Celes dans un coffre gelé du salon du palais des glaces.",
             infosComplementaires: "Gèle quiconque le touche sans être reconnu comme maître des lieux (à l'exception des hommes sur lesquels le château n'agit pas). Une fois devenue maîtresse du royaume, Celes l'utilise pour briser la glace emprisonnant Galathea.",
             apparition: { chapitre: 3, recherche: "un magnifique sceptre de glace" }
+        },
+        {
+            nom: "Sceptre de Lymphea",
+            categorie: "Relique",
+            image: "",
+            description: "Sceptre ancien en bois noir et ivoire incrusté d'un cristal vert vibrant, détenu à l'origine par la reine Scalia.",
+            infosComplementaires: "Après la purification de Valtor, le sceptre choisit Galathea et devient vivant, parcouru de veines d'or végétales et de feuilles translucides. Il lui permet d'appeler et d'unir toute la faune et la flore de Terraria.",
+            apparition: { chapitre: 5, recherche: "tu vas devoir récupérer le sceptre de Lymphea" }
         }
     ],
 
