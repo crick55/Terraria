@@ -138,6 +138,18 @@ const CODEX_DATA = {
             apparition: { chapitre: 5, recherche: "C’est ainsi qu’elle se présenta devant Anubis" }
         },
         {
+            nom: "Arden",
+            categorie: "Personnages secondaires",
+            auteur: "Yann",
+            image: "",
+            age: "Adulte (décédé)",
+            descriptionPhysique: "Garde de la cité de Terraria portant une fine chaîne d'acier avec un médaillon autour du cou.",
+            aptitudes: "Combat à la garde, courage et abnégation",
+            infosComplementaires: "Père de Kael. Il travaillait aux forges inférieures et s'est sacrifié seul face aux machines arachnéennes du Grand Maître pour protéger son fils et ouvrir un passage à Liam. Une maison d'accueil porte désormais son nom : La Demeure d'Arden.",
+            etat: "Mort",
+            apparition: { chapitre: 7, recherche: "reposait le corps d'un garde de la cité" }
+        },
+        {
             nom: "Asher",
             categorie: "Personnages secondaires",
             auteur: "Vio",
@@ -193,6 +205,18 @@ const CODEX_DATA = {
             aptitudes: "Fait peur jusque dans nos rêves",
             infosComplementaires: "C'est le chef des Wendigos, le premier rempart vers le royaume d'Asher",
             etat: "Mort"
+        },
+        {
+            nom: "Erydan",
+            categorie: "Personnages secondaires",
+            auteur: "Brice",
+            image: "",
+            age: "Adulte",
+            descriptionPhysique: "Homme portant une cape faite de feuilles tressées et un bâton gravé de symboles naturels.",
+            aptitudes: "Magie sylvestre, création de voiles d'invisibilité pour dissimuler les voyageurs aux créatures de la nuit",
+            infosComplementaires: "Habitant et guide du village de Lymphea. Après que Galathea et Valtor ont sauvé un enfant du village, il accepte de les conduire jusqu'à la clairière sacrée de la nymphe Ortylia.",
+            etat: "Vivant",
+            apparition: { chapitre: 7, recherche: "Mon nom est Erydan" }
         },
         {
             nom: "Erydin",
@@ -299,6 +323,18 @@ const CODEX_DATA = {
             apparition: { chapitre: 5, recherche: "les sorcières du Cercle Noir prirent forme dans la brume" }
         },
         {
+            nom: "Maître Lucan",
+            categorie: "Personnages secondaires",
+            auteur: "Yann",
+            image: "",
+            age: "Adulte",
+            descriptionPhysique: "Chef cuisinier du palais de Terraria.",
+            aptitudes: "Cuisine réconfortante (spécialité : ragoût au bœuf et à la bière rousse)",
+            infosComplementaires: "Prépare le premier vrai repas chaud de Kael dans les cuisines du palais après la bataille contre le Grand Maître.",
+            etat: "Vivant",
+            apparition: { chapitre: 7, recherche: "maître Lucan" }
+        },
+        {
             nom: "Marina",
             categorie: "Personnages secondaires",
             image: "",
@@ -384,7 +420,7 @@ const CODEX_DATA = {
             age: "Plus de 600 ans",
             descriptionPhysique: "Ortylia possède une longue chevelure argentée, des yeux dorés lumineux et une peau aux reflets légèrement bleutés. Ses majestueuses ailes translucides scintillent de nuances dorées et violettes. Elle porte une élégante tenue argentée ornée de motifs dorés et de pierres précieuses.",
             aptitudes: "Inconnu",
-            infosComplementaires: "Sage, mystérieuse, bienveillante, majestueuse et profondément attachée à son royaume. Fondatrice de Limphea il y a plus de six siècles, Ortylia est une figure légendaire, respectée comme la mère spirituelle de son peuple.",
+            infosComplementaires: "Sage, mystérieuse, bienveillante, majestueuse et profondément attachée à son royaume. Fondatrice de Lymphea il y a plus de six siècles, Ortylia est une figure légendaire, respectée comme la mère spirituelle de son peuple.",
             etat: "Vivant"
         },
         {
@@ -578,6 +614,15 @@ const CODEX_DATA = {
             apparition: { chapitre: 5, recherche: "Ici tu es dans un entre-monde" }
         },
         {
+            nom: "La Demeure d'Arden (Maison de l'Avenir)",
+            categorie: "Lieux secondaires",
+            sousTitre: "Refuge pour les plus démunis dans les bas quartiers",
+            image: "",
+            description: "Ancien bureau des Recensements en pierre grise transformé par Liam grâce à la Trame en un bâtiment lumineux et sécurisé destiné à accueillir les enfants et habitants sans ressources.",
+            details: "Baptisée ainsi en hommage éternel à Arden, le père de Kael, mort en héros lors de la bataille de la cité.",
+            apparition: { chapitre: 7, recherche: "La Demeure d'Arden" }
+        },
+        {
             nom: "Le Bois Brisé",
             categorie: "Lieux secondaires",
             sousTitre: "Forêt périlleuse menant à la Tour Nuage",
@@ -585,6 +630,24 @@ const CODEX_DATA = {
             description: "Forêt semée d'embûches que le trio doit traverser pour atteindre la Tour Nuage.",
             details: "Lieu dangereux où rôdent des manipulateurs d'esprit.",
             apparition: { chapitre: 1, recherche: "traverser le Bois Brisé" }
+        },
+        {
+            nom: "Le Refuge du Bois Enchanté",
+            categorie: "Lieux secondaires",
+            sousTitre: "Sanctuaire de soin pour les créatures de la forêt",
+            image: "",
+            description: "Sanctuaire préservé au cœur du Bois Enchanté où des fées guérisseuses veillent jour et nuit sur les animaux et esprits blessés, allongés sur des plateformes de bois clair et de mousse.",
+            details: "C'est dans la salle des racines de ce refuge qu'Astro a été maintenu en vie avant d'être guéri par Galathea grâce à la sève du Saule Pleureur.",
+            apparition: { chapitre: 7, recherche: "jusqu’au refuge du Bois Enchanté" }
+        },
+        {
+            nom: "Le Saule Pleureur de Lymphea",
+            categorie: "Lieux secondaires",
+            sousTitre: "Arbre sacré au cœur de la réserve de Lymphea",
+            image: "",
+            description: "Arbre titanesque aux branches retombant en une pluie de lumière argentée, situé dans une crique sacrée au centre de Lymphea.",
+            details: "Sa sève dorée possède le pouvoir unique de guérir n'importe quel maléfice ou maladie. Éveillé par Galathea, dernière héritière des gardiens de Lymphea, il a permis de lever la malédiction de Saphira et de sauver Astro.",
+            apparition: { chapitre: 7, recherche: "Le Saule Pleureur se dressait devant eux" }
         },
         {
             nom: "Les Bois Enchantés de Terralia",
@@ -627,8 +690,8 @@ const CODEX_DATA = {
             categorie: "Lieux secondaires",
             sousTitre: "Berceau de la nature",
             image: "",
-            description: "Lieu gouverné par la lymphe Ortylia et peuplée de créatures de la nature en tout genre",
-            details: "Un saule pleureur est caché au coeur de Lymphea et provoque parfois des miracles de la vie"
+            description: "Lieu gouverné par la nymphe Ortylia et peuplé de créatures de la nature en tout genre.",
+            details: "Un saule pleureur sacré est caché au cœur de Lymphea et sa sève dorée accomplit des miracles de guérison."
         },
         {
             nom: "Omega",
@@ -669,6 +732,14 @@ const CODEX_DATA = {
             infosComplementaires: "Probablement volé a Kaïba, mais on ne dira rien...",
             etat: "Vivant",
             apparition: { chapitre: 3, recherche: "un immense dragon blanc aux yeux bleus" }
+        },
+        {
+            nom: "Ailurion",
+            description: "Grand félin ailé au pelage clair ou sombre, gardien silencieux des chemins oubliés du Bois Enchanté et de Lymphea.",
+            image: "",
+            infosComplementaires: "Capable de courir avec une agilité extrême entre les racines et de planer sans bruit dans la brume. Prêté par Scalia puis par Ortylia pour servir de monture à Galathea et Valtor.",
+            etat: "Vivant",
+            apparition: { chapitre: 7, recherche: "il s’agissait d’un ailurion" }
         },
         {
             nom: "Armée de Zayne (Soldats des glaces, Mammouths et Yétis)",
@@ -734,6 +805,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 4, recherche: "Une dizaine de corbeaux surgirent" }
         },
         {
+            nom: "Créatures maudites de Lymphea (Loups corrompus)",
+            description: "Loups gigantesques dont le corps est formé d'écorce, de racines mortes et de fissures incandescentes rouges, aux yeux luisants d'une lueur maléfique.",
+            image: "",
+            infosComplementaires: "Déformés par la malédiction de Saphira, ils rôdent la nuit à Lymphea et dévorent toute forme de vie. L'ancien grand gardien de Lymphea en faisait partie avant d'être purifié par Galathea et Valtor.",
+            etat: "Purifié",
+            apparition: { chapitre: 7, recherche: "La créature avait la forme d’un loup immense" }
+        },
+        {
             nom: "Dragons des glaces",
             description: "Vingt dragons majestueux originaires des terres gelées",
             image: "",
@@ -748,6 +827,14 @@ const CODEX_DATA = {
             infosComplementaires: "Monture végétarienne d'Octavius, capable de voler sur de longues distances et d'attraper quelqu'un en plein vol",
             etat: "Vivant",
             apparition: { chapitre: 1, recherche: "Esibela est végétarienne" }
+        },
+        {
+            nom: "Fées guérisseuses",
+            description: "Petites créatures lumineuses résidant au refuge du Bois Enchanté.",
+            image: "",
+            infosComplementaires: "Elles veillent jour et nuit sur les créatures blessées de la forêt et ont maintenu Astro en vie jusqu'au retour de Galathea.",
+            etat: "Vivant",
+            apparition: { chapitre: 7, recherche: "Des fées guérisseuses y veillaient jour et nuit" }
         },
         {
             nom: "Kraken",
@@ -892,6 +979,22 @@ const CODEX_DATA = {
             apparition: { chapitre: 1, recherche: "un collier fabriqué à partir de la roche de Terraria" }
         },
         {
+            nom: "Colliers de Lymphea",
+            categorie: "Objet magique",
+            image: "",
+            description: "Trois colliers ornés du symbole de Lymphea sur lesquels sont gravés les noms de Galathea, Liam et Celes.",
+            infosComplementaires: "Offerts par la nymphe Ortylia à Galathea et Valtor en signe de reconnaissance et d'hospitalité éternelle après la libération de Lymphea.",
+            apparition: { chapitre: 7, recherche: "Elle offrit trois colliers avec le symbole de Limphea" }
+        },
+        {
+            nom: "Conque marine de Celes",
+            categorie: "Objet",
+            image: "",
+            description: "Magnifique coquillage vide ramassé par Celes au fond de l'océan lors de sa visite au palais du roi Triton.",
+            infosComplementaires: "Offerte au petit Kael à son retour à la cité pour qu'il puisse écouter le murmure de l'océan en la portant à son oreille.",
+            apparition: { chapitre: 7, recherche: "Celes remarqua une magnifique conque vide" }
+        },
+        {
             nom: "Cristal d'Obsidienne",
             categorie: "Relique",
             image: "",
@@ -916,12 +1019,36 @@ const CODEX_DATA = {
             apparition: { chapitre: 5, recherche: "il saisit la dague que Liam portait à sa ceinture" }
         },
         {
+            nom: "Écharpe du Grand Maître",
+            categorie: "Objet",
+            image: "",
+            description: "Écharpe personnelle récupérée par Tamara dans l'ancien atelier du Grand Maître.",
+            infosComplementaires: "Utilisée comme lien matériel au centre d'un cercle runique arrosé de sang et d'herbes pour accomplir le rituel de bannissement et détruire l'esprit vengeur du Grand Maître.",
+            apparition: { chapitre: 7, recherche: "Elle prit une écharpe qui lui appartenait" }
+        },
+        {
             nom: "Encre d'Ingaoué",
             categorie: "Objet magique",
             image: "",
             description: "Liquide légèrement brillant qui tournoie de lui-même, conservé dans la salle des artefacts du palais.",
             infosComplementaires: "Trempée au contact du Cristal d'Obsidienne, elle offre une protection accrue contre les blessures physiques, accélère la récupération contre la fatigue et la faim et peut parfois éviter la mort.",
             apparition: { chapitre: 1, recherche: "C'est l'encre d'Ingaoué" }
+        },
+        {
+            nom: "Étoile de Réconfort",
+            categorie: "Objet magique",
+            image: "",
+            description: "Petit cristal translucide de la taille d'une bille forgé par Liam à partir de la vapeur d'eau condensée et de l'énergie de la Trame.",
+            infosComplementaires: "Offert à Kael pour chasser la peur du noir. Serré dans la main de l'enfant, le cristal a servi de phare lumineux dans l'inconscient de Celes pour l'aider à sortir de sa catatonie.",
+            apparition: { chapitre: 7, recherche: "C'est une Étoile de Réconfort, Kael" }
+        },
+        {
+            nom: "Graines anciennes du Bois Enchanté",
+            categorie: "Objet magique",
+            image: "",
+            description: "Petite bourse de cuir contenant des graines issues des profondeurs du Bois Enchanté, confiée à Galathea par Scalia.",
+            infosComplementaires: "Permettent de se reconnecter à la nature originelle si la terre de Lymphea devient instable.",
+            apparition: { chapitre: 7, recherche: "Ces graines sont anciennes" }
         },
         {
             nom: "Pendentif d'essence de Valtor",
@@ -994,6 +1121,14 @@ const CODEX_DATA = {
             description: "Sceptre ancien en bois noir et ivoire incrusté d'un cristal vert vibrant, détenu à l'origine par la reine Scalia.",
             infosComplementaires: "Après la purification de Valtor, le sceptre choisit Galathea et devient vivant, parcouru de veines d'or végétales et de feuilles translucides. Il lui permet d'appeler et d'unir toute la faune et la flore de Terraria.",
             apparition: { chapitre: 5, recherche: "tu vas devoir récupérer le sceptre de Lymphea" }
+        },
+        {
+            nom: "Sève du Saule Pleureur",
+            categorie: "Potion",
+            image: "",
+            description: "Liquide d'or végétal lumineux recueilli au pied du Saule Pleureur sacré de Lymphea dans un flacon confié par Ortylia.",
+            infosComplementaires: "Possède le pouvoir de guérir n'importe quel maléfice ou maladie. Mélangée à l'eau d'une coupe de roses sacrées par Galathea, elle a sauvé Astro d'une mort certaine.",
+            apparition: { chapitre: 7, recherche: "Un petit ruisseau d’or végétal coula" }
         }
     ],
 
