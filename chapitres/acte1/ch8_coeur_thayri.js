@@ -1784,5 +1784,3 @@ Elle se releva et rejoignit Dolios prenant son bras. Le couple regardant leurs a
         }
     ]
 });
-    ]
-});
