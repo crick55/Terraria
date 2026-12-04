@@ -1064,20 +1064,24 @@
                 content.className = 'tree-content';
 
                 acts[actName].forEach(chap => {
-                    const globalIndex = allChapters.indexOf(chap);
-                    const card = document.createElement('div');
-                    card.className = 'item-card';
-                    card.onclick = () => openChapterModal(globalIndex);
+    const globalIndex = allChapters.indexOf(chap);
+    const card = document.createElement('div');
+    card.className = 'item-card';
+    card.onclick = () => openChapterModal(globalIndex);
 
-                    card.innerHTML = `
-                        <div class="avatar-placeholder">${chap.numero || '#'}</div>
-                        <div class="item-info">
-                            <div class="item-title">Chapitre ${chap.numero} : ${chap.titre}</div>
-                            <div class="item-sub">${chap.sousTitre || chap.acte}</div>
-                        </div>
-                    `;
-                    content.appendChild(card);
-                });
+    const titreAffiche = chap.numero === 0
+        ? chap.titre
+        : `Chapitre ${chap.numero} : ${chap.titre}`;
+
+    card.innerHTML = `
+        <div class="avatar-placeholder">${chap.numero || '#'}</div>
+        <div class="item-info">
+            <div class="item-title">${titreAffiche}</div>
+            <div class="item-sub">${chap.sousTitre || chap.acte}</div>
+        </div>
+    `;
+    content.appendChild(card);
+});
 
                 groupDiv.appendChild(header);
                 groupDiv.appendChild(content);
@@ -1247,7 +1251,7 @@
                 : `<span></span>`;
 
             body.innerHTML = `
-                <span class="modal-tag">${chap.acte} • Chapitre ${chap.numero}</span>
+                <span class="modal-tag">${chap.acte}${chap.numero === 0 ? '' : ` • Chapitre ${chap.numero}`}</span>
                 <h2 style="margin: 4px 0 8px 0;">${chap.titre}</h2>
                 <div class="chapter-body">
                     ${blocksHtml}
