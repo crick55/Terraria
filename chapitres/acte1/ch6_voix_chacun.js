@@ -786,13 +786,13 @@ Il fit un geste vers la grande maison creusée dans les racines de l’arbre gig
 
 L’enfant fut rapidement emmené par une femme du village. Lorsque la porte se referma derrière eux, l’homme posa son bâton contre le mur.
 
-— Mon nom est Erydan.
+— Mon nom est Erydyn.
 
 Valtor inclina légèrement la tête.
 
 — Je m’appelle Valtor et voici Galathea.
 
-Erydan les observa encore un moment.
+Erydyn les observa encore un moment.
 
 — Vous cherchez Ortylia… et le saule pleureur.
 
@@ -800,7 +800,7 @@ Galathea hocha la tête.
 
 — Une créature des Bois Enchantés est mourante. Sa vie dépend de la sève de cet arbre.
 
-Le regard d’Erydan se fit plus sombre.
+Le regard d’Erydyn se fit plus sombre.
 
 — Le saule n’est pas un simple arbre.
 
@@ -814,13 +814,13 @@ Valtor croisa les bras.
 
 — Alors conduisez-nous à elle, répliqua Valtor en croisant les bras.
 
-Erydan secoua la tête.
+Erydyn secoua la tête.
 
 — Personne ne se rend auprès d’Ortylia sans son consentement.
 
 — Alors demandez-lui, dit Galathea en posant doucement sa main sur la table.
 
-Erydan l’observa longuement. Puis il soupira.
+Erydyn l’observa longuement. Puis il soupira.
 
 — Après ce que vous avez fait pour cet enfant… je peux au moins tenter.
 
@@ -828,9 +828,9 @@ Il prit son bâton et se dirigea vers une ouverture derrière la maison.
 
 — La nymphe ne vit pas dans le village. Elle veille sur la clairière sacrée.
 
-Ils sortirent à nouveau, Erydan tapa son bâton au sol, enveloppant Galathea et Valtor dans un voile d’invisibilité afin de ne pas être repérés par les créatures de la nuit.
+Ils sortirent à nouveau, Erydyn tapa son bâton au sol, enveloppant Galathea et Valtor dans un voile d’invisibilité afin de ne pas être repérés par les créatures de la nuit.
 
-La nuit enveloppait désormais complètement Limphea. Erydan les guida sur un sentier étroit qui s’enfonçait dans la forêt. Plus ils avançaient, plus l’air devenait étrange. Comme si la forêt devenait consciente de leur présence.
+La nuit enveloppait désormais complètement Limphea. Erydyn les guida sur un sentier étroit qui s’enfonçait dans la forêt. Plus ils avançaient, plus l’air devenait étrange. Comme si la forêt devenait consciente de leur présence.
 
 Finalement, les arbres s’écartèrent.
 
