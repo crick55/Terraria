@@ -784,7 +784,7 @@ const CODEX_DATA = {
         {
             nom: "Sirènes maudites",
             description: "Créatures marines vivant en banc dans les eaux interdites",
-            image: "images/faune/Sirenes.jpg",
+            image: "images/histoire/Sirenes.jpg",
             infosComplementaires: "Leur chant mélodieux et sensuel envoûte les hommes pour les attirer au fond de l'eau et les noyer.",
             etat: "Vivant",
             apparition: { chapitre: 3, recherche: "dans le domaine des sirènes maudites" }
