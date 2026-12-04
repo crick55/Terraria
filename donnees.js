@@ -13,8 +13,9 @@ const CODEX_DATA = {
             age: "450 ans",
             descriptionPhysique: "Apparence humaine, masculin, mesure 1,90m. A des yeux rouges, de longs cheveux noirs et des mains griffues. Il possède des ailes noires semblables à celles des chauves-souris qu'il peut rétracter",
             aptitudes: "Contrôle des ombres et manipule l'energie maléfique",
-            infosComplementaires: "Démon des ombres et des ténèbres. Il éprouve de forts sentiments envers Tamara pour qui il a massacré plusieurs membres d'une secte pour la sauver",
-            etat: "Vivant"
+            infosComplementaires: "Démon des ombres et des ténèbres. Il éprouve de forts sentiments envers Tamara pour qui il a massacré plusieurs membres d'une secte pour la sauver. Bien que Tamara tente de le bannir, il parvient à s'introduire dans sa chambre la nuit du Banquet de la Fraternité et veille silencieusement sur son sommeil malgré le sceau qui l'empêche de la toucher.",
+            etat: "Vivant",
+            apparition: { chapitre: 7, recherche: "car moi, Azelion, démon des ombres et des ténèbres, veille sur toi" }
         },
         {
             nom: "Celestine (dit Celes)",
@@ -24,7 +25,7 @@ const CODEX_DATA = {
             age: "17 ans",
             descriptionPhysique: "Jeune fille humaine d'1,65m. Elle a de longs cheveux blancs et des yeux bleus lumineux. Elle a un tatouage représentant un orque sur le poignet gauche",
             aptitudes: "Elle peut voir et invoquer les esprits, possède le pouvoir de manipuler la glace et la neige. Peut respirer sous l'eau, communiquer avec les créatures aquatiques et manipuler l'eau",
-            infosComplementaires: "Fiancée à Dolios, princesse des mers et reine du pays de glace. Elle porte toujours autour du cou une chaine avec une croix qui lui a été léguée par sa grand mère et porte un anneau offert par Dolios lui conférant le même pouvoir que lui. Possède un dragon. Sa grand mère, qui l'a pratiquement élevée est décédée",
+            infosComplementaires: "Fiancée à Dolios (qui l'a demandée en mariage au bord de la mer à la veille du banquet), princesse des mers et reine du pays de glace. Elle est également nommée cheffe des armées, de la sécurité et conseillère attitrée du Roi Thayri aux côtés de Galathea. Elle porte toujours autour du cou une chaine avec une croix qui lui a été léguée par sa grand mère et porte un anneau offert par Dolios lui conférant le même pouvoir que lui. Possède un dragon. Sa grand mère, qui l'a pratiquement élevée est décédée",
             etat: "Vivant"
         },
         {
@@ -34,7 +35,7 @@ const CODEX_DATA = {
             age: "18 ans",
             descriptionPhysique: "Jeune homme d'1,80m, au cheveux bruns courts et yeux marrons. Sous sa forme triton il a une queue de poisson de couleur bleue",
             aptitudes: "Contrôle de l'eau et communique avec les créatures marines.",
-            infosComplementaires: "Prince des mers et oceans. Fiancé à Celes. Est surnommé « le poisson » par Azelion. Sa mère est morte quand il était enfant. Son passe temps favoris est la peinture.",
+            infosComplementaires: "Prince des mers et oceans. Fiancé à Celes après l'avoir demandée en mariage au bord de la mer. Est surnommé « le poisson » par Azelion. Sa mère est morte quand il était enfant. Son passe temps favoris est la peinture.",
             etat: "Vivant",
             apparition: { chapitre: 2, recherche: "Je m'appelle Dolios et toi tu dois être Celès" }
         },
@@ -44,9 +45,9 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "images/persos/Galathea2.jpg",
             age: "17 ans",
-            descriptionPhysique: "Longue chevelure ondulée et violette aux mèches roses et blanches, yeux verts emeraude, visage délicat et légères tâches de rousseur. Porte sur le cou la marque d'un pentacle représentant une tortue noire, un dragon, un vermillon et un tigre blanc depuis le voyage dans l'esprit de Liam.",
+            descriptionPhysique: "Longue chevelure ondulée et violette aux mèches roses et blanches (qu'elle fait couper en un carré élégant pour le Banquet de la Fraternité), yeux verts emeraude, visage délicat et légères tâches de rousseur. Porte sur le cou la marque d'un pentacle représentant une tortue noire, un dragon, un vermillon et un tigre blanc depuis le voyage dans l'esprit de Liam.",
             aptitudes: "Manipulation de la faune et de la flore, métamorphose animale, invocations de créatures magique, manipulation des racines de bois de fer, guérison animale, création de protections végétales.",
-            infosComplementaires: "Parents décédés. Galathea entretient une relation amoureuse avec Valtor et attend son premier enfant. Elle débloque sa métamorphose animale à la sortie de l'esprit de Liam grâce au sceau du pentacle.",
+            infosComplementaires: "Parents décédés. Nommée cheffe des armées, de la sécurité et conseillère attitrée du Roi Thayri aux côtés de Celes lors du Banquet de la Fraternité. Galathea entretient une relation amoureuse avec Valtor et attend son premier enfant. Elle débloque sa métamorphose animale à la sortie de l'esprit de Liam grâce au sceau du pentacle.",
             etat: "Vivant"
         },
         {
@@ -56,7 +57,7 @@ const CODEX_DATA = {
             age: "7,5 ans",
             descriptionPhysique: "Petit garçon haut d'à peine 1 mètre aux cheveux blonds. Mince et très agile",
             aptitudes: "Inconnu",
-            infosComplementaires: "Terrarien - A été adopté par Liam et Thayri, juste après la bataille contre le Grand Maître. Fils d'Arden, mort au combat. Possède une très forte empathie. Intelligent et très débrouillard, n'a pas froid aux yeux... ce qui peut déplaire à Liam ou Thayri.",
+            infosComplementaires: "Terrarien - A été adopté par Liam et Thayri, juste après la bataille contre le Grand Maître, et vit désormais avec eux dans les quartiers de la famille royale. Fils d'Arden, mort au combat. Possède une très forte empathie. Intelligent et très débrouillard, n'a pas froid aux yeux... ce qui peut déplaire à Liam ou Thayri.",
             etat: "Vivant"
         },
         {
@@ -66,7 +67,7 @@ const CODEX_DATA = {
             age: "17 ans",
             descriptionPhysique: "Jeune homme, grand de 1.8m, cheveux blonds. Un peu musclé mais pas gringalet pour autant.",
             aptitudes: "Liam choisi, à son arrivée sur Terraria un objet rare, une pierre magique, une pierre de l'esprit. Celle-ci lui permet de manipuler l'environnement qui l'entoure par la pensée et de jouer avec l'esprit de manière générale. Il appelle cela : Manipulation de la trame. Elle lui permet de manipuler son environnement, les éléments, et même de parler aux animaux. En acceptant sa véritable identité, il découvre qu'il est un altérateur de réalité capable de matérialiser des objets et de remodeler le réel par sa seule volonté. Elle a fusionnée avec lui ce qui permet d'user de ses pouvoirs à volonté et ne peut jamais en être défait.",
-            infosComplementaires: "Fait parti du trio d'origine avec Celes et Galathea. Il avait un frère jumeau, Timio, qui est décédé très jeune, lors d'un grave accident à la fête foraine, dont il s'est senti responsable longtemps. A tel point qu'il avait pris l'identité de son frère jumeau Timio en se faisant passer pour lui. Il a fait croire que c'était Liam qui était mort, ne pouvant se remettre de l'avoir perdu. Ce n'est que lors de la récupération du troisième codex, en entrant dans son propre esprit, qu'il comprit que Timio n'était pas mort de sa faute et il reprit alors sa véritable identité : Liam. Il aida à sauver la cité avec l'aide de ses amis et s'attacha tellement à Thayri, le fils du grand maître, qu'il fit tout pour le retrouver et le sauver quand son père décida de le tuer. A ce jour, il est le conjoint de Thayri, est le bras droit du roi et prend le commandement de la cité en l'absence de Thayri.",
+            infosComplementaires: "Fait parti du trio d'origine avec Celes et Galathea. Il avait un frère jumeau, Timio, qui est décédé très jeune, lors d'un grave accident à la fête foraine, dont il s'est senti responsable longtemps. A tel point qu'il avait pris l'identité de son frère jumeau Timio en se faisant passer pour lui. Il a fait croire que c'était Liam qui était mort, ne pouvant se remettre de l'avoir perdu. Ce n'est que lors de la récupération du troisième codex, en entrant dans son propre esprit, qu'il comprit que Timio n'était pas mort de sa faute et il reprit alors sa véritable identité : Liam. Il aida à sauver la cité avec l'aide de ses amis et s'attacha tellement à Thayri, le fils du grand maître, qu'il fit tout pour le retrouver et le sauver quand son père décida de le tuer. Lors du Banquet de la Fraternité, il tisse un corps de chair temporaire pour Thayri grâce à la Trame, réduit en cendres le Registre des Règlements de la Cité et est officiellement proclamé Roi-Époux, gouvernant aux côtés de Thayri et élevant ensemble leur fils adoptif Kael.",
             etat: "Vivant"
         },
         {
@@ -76,8 +77,9 @@ const CODEX_DATA = {
             age: "17 ans",
             descriptionPhysique: "Humaine, longue chevelure ondulée bleu cyan aux mèches bleu nuit, yeux bleus profonds, teint clair, visage fin et élégant, lèvres rouges.",
             aptitudes: "Manipulation de l'energie astrale et cosmique, divination et visions prémonitoires, utilisation de cartes divinatoires et magiques",
-            infosComplementaires: "Nyssara entretient un lien spirituel avec les astres et les constellations. Elle porte constamment un collier orné d'une pierre de lune et considère Galathea comme sa soeur de coeur.",
-            etat: "Vivant"
+            infosComplementaires: "Née lors de la Convergence Astrale — la nuit où la pleine lune et toutes les constellations majeures brillaient en même temps. Nyssara entretient un lien spirituel avec les astres et les constellations. Elle aide Galathea à installer les lanternes célestes pour le Banquet de la Fraternité avant d'être frappée par une sombre vision prémonitoire dans son sommeil. Elle porte constamment un collier orné d'une pierre de lune et considère Galathea comme sa soeur de coeur.",
+            etat: "Vivant",
+            apparition: { chapitre: 7, recherche: "Je m’appelle Nyssara. Je suis née lors de la Convergence Astrale" }
         },
         {
             nom: "Tamara",
@@ -86,8 +88,9 @@ const CODEX_DATA = {
             age: "160 ans",
             descriptionPhysique: "Demi-elfe d'1,60m, avec des cheveux violets et des yeux verts. Elle a des oreilles pointues. Sur son abdomen elle a une brûlure d'un sceau qui lui a été marqué au fer rouge",
             aptitudes: "Roublarde, camouflage, espionnage, crochetage, détection et désamorçage de pièges",
-            infosComplementaires: "Née d'un père humain et d'une mère elfe, a été torturée et battue par une secte puis devait être sacrifiée au démon Azélion qui l'a sauvé par amour. Est toujours accompagnée de Vax son corbeau. Son sceau sur l'abdomen chauffe quand Azelion s'approche d'elle. Pendant longtemps elle n'a eu que Dolios pour ami.",
-            etat: "Vivant"
+            infosComplementaires: "Née d'un père humain et d'une mère elfe, a été torturée et battue par une secte puis devait être sacrifiée au démon Azélion qui l'a sauvé par amour. Est toujours accompagnée de Vax son corbeau. Son sceau sur l'abdomen chauffe quand Azelion s'approche d'elle, ce qui se produit à nouveau dès la disparition du dôme lors du Banquet de la Fraternité. Pendant longtemps elle n'a eu que Dolios pour ami.",
+            etat: "Vivant",
+            apparition: { chapitre: 7, recherche: "Dans le couloir ils rencontrèrent Tamara" }
         },
         {
             nom: "Thayri",
@@ -95,8 +98,8 @@ const CODEX_DATA = {
             image: "images/persos/Thayri.jpg",
             age: "18 ans",
             descriptionPhysique: "Grand, cheveux bruns, belle ossature et relativement bien musclé.",
-            aptitudes: "Aptutides non dévoilées à ce jour, on sait cependant que depuis sa fusion avec la cité, il peut ressentir ce qui s'y passe, la manipuler, entrer en phase avec elle et bien d'autres choses. Ses pouvoirs persos ne sont pas encore dévoilés à ce jour.",
-            infosComplementaires: "Fils du Grand Maître, il a aidé Liam, Celes et Galathéa à le vaincre, celui-ci ayant décidé de prendre le contrôle de la cité et de tuer ses amis. Il finira d'ailleurs par tuer Thayri, son propre fils en le faisant absorber dans le moteur de la cité. Il est à ce jour le souverain de la cité et est reconnu par les habitants comme l'un roi le plus bienfaiteur qu'ils aient connus. Thayri est la personne ayant le sens moral le plus juste et cherchera à trouver systématiquement des solutions à tous celles et ceux qui en auront besoin. Il s'appuie beaucoup sur ses amis et a toute confiance en Liam, Celes ou Galathéa, quitte à leur déléguer des tâches importantes pour la survie de la cité, malgré qu'ils n'y sont pas originaires.",
+            aptitudes: "Aptutides non dévoilées à ce jour, on sait cependant que depuis sa fusion avec la cité, il peut ressentir ce qui s'y passe, la manipuler, entrer en phase avec elle et bien d'autres choses (comme accélérer la croissance des récoltes via les veines du Cristal d'Obsidienne). Ses pouvoirs persos ne sont pas encore dévoilés à ce jour.",
+            infosComplementaires: "Fils du Grand Maître, il a aidé Liam, Celes et Galathéa à le vaincre, celui-ci ayant décidé de prendre le contrôle de la cité et de tuer ses amis. Il finira d'ailleurs par tuer Thayri, son propre fils en le faisant absorber dans le moteur de la cité. Doté d'un corps de chair temporaire façonné atome par atome par Liam (maintenu par le Cristal d'Obsidienne tant qu'il reste dans l'enceinte de la cité), il ouvre le Banquet de la Fraternité, proclame Liam Roi-Époux, nomme Celes et Galathea conseillères et cheffes des armées, et élève Kael avec Liam comme son fils adoptif.",
             etat: "Vivant",
             apparition: { chapitre: 2, recherche: "Thayri, je m'appelle Thayri" }
         },
@@ -107,7 +110,7 @@ const CODEX_DATA = {
             age: "Age inconnu",
             descriptionPhysique: "Cheveux mi-longs vert emeraude, barbe noire épaisse, yeu verts perçants, silhouette athlétique et musculature prononcée. Il privilégie les tenues sombres et élégantes.",
             aptitudes: "maîtrise de la magie ancienne, création de sceaux et de runes ancestrales, manipulation de l'énergie magique, création de barrières de protection, connaissance des rituels et des anciennes incantations.",
-            infosComplementaires: "Ancien disciple d'Erydin, Valtor a longtemps été victime d'une malédiction dont il a été libéré grâce à Galathea. Il tient également le refuge animalier de Terraria où il a confié le bestiaire de la cité à Galathea. Il entretien désormais une relation amoureuse avec elle et s'apprête à devenir père.",
+            infosComplementaires: "Ancien disciple d'Erydin, Valtor a longtemps été victime d'une malédiction dont il a été libéré grâce à Galathea. Il tient également le refuge animalier de Terraria où il a confié le bestiaire de la cité à Galathea, ainsi que la grande serre qui nourrit la cité. Il entretien désormais une relation amoureuse avec elle et s'apprête à devenir père.",
             etat: "Vivant",
             apparition: { chapitre: 2, recherche: "Bonjour je me prénomme Valtor" }
         },
@@ -614,6 +617,15 @@ const CODEX_DATA = {
             apparition: { chapitre: 5, recherche: "Ici tu es dans un entre-monde" }
         },
         {
+            nom: "La Couronne d’Obsidienne",
+            categorie: "Lieux secondaires",
+            sousTitre: "Taverne des marchands et artisans de Terraria",
+            image: "",
+            description: "Ancienne taverne chaleureuse éclairée par des lanternes suspendues noircies par des années de fumée et de récits partagés.",
+            details: "Longtemps étouffée par la peur des patrouilles de la Garde, elle renaît à la veille du Banquet de la Fraternité et accueille la rencontre complice entre Galathea et Nyssara.",
+            apparition: { chapitre: 7, recherche: "La taverne de la Couronne d’Obsidienne débordait de vie" }
+        },
+        {
             nom: "La Demeure d'Arden (Maison de l'Avenir)",
             categorie: "Lieux secondaires",
             sousTitre: "Refuge pour les plus démunis dans les bas quartiers",
@@ -881,8 +893,9 @@ const CODEX_DATA = {
             description: "Animal de compagnie",
             image: "images/faune/Vax.jpg",
             age: "3 ans",
-            infosComplementaires: "Corbeau noir, Veille et protège sur Tamara",
-            etat: "Vivant"
+            infosComplementaires: "Corbeau noir, veille et protège Tamara dans l'ombre",
+            etat: "Vivant",
+            apparition: { chapitre: 7, recherche: "Dès qu’elle referma la porte, un corbeau entra par la fenêtre" }
         },
         {
             nom: "Willy",
@@ -961,6 +974,14 @@ const CODEX_DATA = {
             description: "Carte ancienne en bois bordée d'inscriptions méconnues, sertie de rubis.",
             infosComplementaires: "Trouvée dans un coffre de la cabane en Bretagne par Timio, elle a ouvert le portail vers Terraria. Une version géante dans la bibliothèque du Grand Maître évolue en temps réel selon l'avancée de l'armée de l'Ombre.",
             apparition: { chapitre: 0, recherche: "Une sorte de carte en bois" }
+        },
+        {
+            nom: "Cartes Astrales de Nyssara",
+            categorie: "Objet magique",
+            image: "",
+            description: "Jeu de cartes divinatoires en bois gravé de symboles de constellations utilisé par Nyssara sous la lumière de la pleine lune.",
+            infosComplementaires: "Au terme du Banquet de la Fraternité, un tirage révèle une silhouette brisée traversée par une ombre noire, annonçant le retour d'une menace tapie dans l'obscurité.",
+            apparition: { chapitre: 7, recherche: "où reposait un jeu de cartes astrales" }
         },
         {
             nom: "Codex (4 fragments)",
@@ -1043,6 +1064,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 7, recherche: "C'est une Étoile de Réconfort, Kael" }
         },
         {
+            nom: "Fleur lumineuse de Lymphea",
+            categorie: "Objet magique",
+            image: "",
+            description: "Fleur rare aux pétales blancs bordés de vert émeraude diffusant une douce lueur émeraude.",
+            infosComplementaires: "Cueillie par Galathea dans un jardin suspendu de Terraria et offerte à Kael dans les cuisines royales. Sensible aux cœurs purs, elle ne fane jamais et lui rappelle que quelqu'un veille toujours sur lui.",
+            apparition: { chapitre: 7, recherche: "Elle réagit aux cœurs sensibles, répondit doucement Galathea" }
+        },
+        {
             nom: "Graines anciennes du Bois Enchanté",
             categorie: "Objet magique",
             image: "",
@@ -1089,6 +1118,14 @@ const CODEX_DATA = {
             description: "Breuvage fumant préparé en urgence par Dolios dans deux verres pour Celes et Galathea.",
             infosComplementaires: "Plonge le corps physique dans un sommeil profond tout en projetant l'esprit des buveuses directement dans l'esprit tourmenté de Liam.",
             apparition: { chapitre: 4, recherche: "Dolios revint avec deux verres fumants" }
+        },
+        {
+            nom: "Registre des Règlements de la Cité",
+            categorie: "Grimoire",
+            image: "",
+            description: "Épais grimoire relié de cuir sombre retrouvé par Liam dans les décombres du bureau du Grand Maître, consignant des siècles de lois discriminatoires, de taxes sur la pauvreté et de saisies.",
+            infosComplementaires: "Lors du discours d'ouverture du Banquet de la Fraternité, Liam le réduit en cendres par combustion moléculaire devant le peuple assemblé, marquant la fin définitive de l'oppression.",
+            apparition: { chapitre: 7, recherche: "le registre des Règlements de la Cité" }
         },
         {
             nom: "Remède pour Condor",
