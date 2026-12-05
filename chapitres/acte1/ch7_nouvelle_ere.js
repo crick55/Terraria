@@ -279,7 +279,7 @@ Kael hocha la tête. Celes sourit, s’assit sur le lit et prit le petit garçon
 
 Celes commença à raconter sa rencontre avec Liam, comment ils jouaient ensemble sur Terre, comment ils avaient sauvé un chat coincé dans un arbre, comment ils avaient atterri ici. Elle enchaînait les souvenirs jusqu’à ce que Dolios lui fasse un signe discret et lui désigne l’enfant d’un signe de tête. Kael s’était endormi dans ses bras, sa petite main tenant celle de Celes. Cette dernière le regarda tendrement pendant que Dolios prit une couverture et en couvrit le petit garçon. Il s’installa de nouveau à côté de Celes, passa un bras autour de ses épaules et tous les deux regardèrent Kael dormir paisiblement dans les bras de Celes.`
         },
-        { type: "image", src: "images/histoire/kaelepaule.jpg" },
+        { type: "image", src: "images/histoire/Kaelepaule.jpg" },
         {
             auteur: "Yann",
             texte: `Le crépuscule enveloppait Terraria d'un manteau de velours indigo. Liam marchait d'un pas lourd mais satisfait, ses muscles encore endoloris par l'effort de l'après-midi. Sous son bras, le cuir froid du Registre des Règlements de la Cité lui rappelait la tâche symbolique qui l'attendait le lendemain. Mais pour l'instant, une seule pensée occupait son esprit : Kael.
