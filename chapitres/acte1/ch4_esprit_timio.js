@@ -1044,10 +1044,13 @@ Leon observa la scène, stupéfait.
 Galathea reprit alors ses esprits :
 
 — Je ne sais pas combien de temps ça va les retenir, alors courez !!!`,
-            media: [
-                { type: "image", src: "IMAGE CORBEAU GALATHEA", legende: "" }
-            ]
-        },
+             media: [
+            {
+            type: "image",
+            src: "images/histoire/Corbeaugalathea.jpg",
+            },
+    ]
+},
         {
             auteur: "Vio",
             texte: `Celès prit la main de Timio. Elle se figea un instant quand elle sentit les tremblements de son ami. Elle prit un instant pour regarder vraiment son ami. Leon avait raison, il était pâle comme la mort. Elle fit de son mieux pour cacher son inquiétude et commença à courir, entraînant Timio derrière elle. Quand elle passa devant Galathea, elle saisit aussi sa main et les trois amis suivirent Leon à travers un passage leur permettant de descendre et de se sauver par l’arrière. Il les emmena dans un cinéma abandonné où ils trouvèrent refuge dans une des salles.
