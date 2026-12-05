@@ -836,7 +836,7 @@ Le silence et l’obscurité s’épaissirent autour d’elle, la protégeant d�
 
 Un corbeau descendit des hauteurs et se posa sur une branche au-dessus d’eux. Sans croasser afin de ne pas faire de bruit, le corbeau battit des ailes en survolant l’environnement apocalyptique qui s’offrait à lui. Galathea pouvait apercevoir à travers les yeux du corbeau une fête foraine saccagée par le temps qui semblait être à l’abandon depuis longtemps. Sous la grande roue, entre les autos tamponneuses renversées et les stands éclatés, une masse compacte déambulait lentement. L’un d’eux venait d’apercevoir le corbeau, alors il battit des ailes rapidement vers le ciel afin de passer inaperçu, puis revint vers Galathea. Elle inspira violemment.
 
-— Ils arrivent par centaines vers notre direction.`
+— Ils arrivent par centaines vers notre direction.`,
             media: [
         {
             type: "image",
