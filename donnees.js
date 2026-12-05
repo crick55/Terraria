@@ -58,7 +58,8 @@ const CODEX_DATA = {
             descriptionPhysique: "Petit garçon haut d'à peine 1 mètre aux cheveux blonds. Mince et très agile",
             aptitudes: "Inconnu",
             infosComplementaires: "Terrarien - A été adopté par Liam et Thayri, juste après la bataille contre le Grand Maître, et vit désormais avec eux dans les quartiers de la famille royale. Il fréquente l'Académie de la Cité. Au retour de l'expédition au Temple de la Vie, Liam lui offre le Cœur de Verre (désormais vidé de sa charge principale) comme trésor d'aventure, et Celes et Dolios lui demandent d'être leur garçon d'honneur. Fils d'Arden, mort au combat. Possède une très forte empathie. Intelligent et très débrouillard, n'a pas froid aux yeux... ce qui peut déplaire à Liam ou Thayri.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 6, recherche: "Kael" }
         },
         {
             nom: "Liam/Timio",
@@ -196,7 +197,8 @@ const CODEX_DATA = {
             descriptionPhysique: "Officier de la garde royale de Terraria.",
             aptitudes: "Maîtrise des armes et instruction militaire.",
             infosComplementaires: "Sollicité pour encadrer l'entraînement aux armes dans la cour d'entraînement.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 2, recherche: "La grande cour d'entraînement de la garde" }
         },
         {
             nom: "Catalina",
@@ -218,18 +220,8 @@ const CODEX_DATA = {
             descriptionPhysique: "Imposant, grand, décharné, dangereux",
             aptitudes: "Fait peur jusque dans nos rêves",
             infosComplementaires: "C'est le chef des Wendigos, le premier rempart vers le royaume d'Asher",
-            etat: "Mort"
-        },
-        {
-            nom: "Émissaire de Veyrande (jeune survivant)",
-            categorie: "Personnages secondaires",
-            auteur: "Brice",
-            image: "",
-            age: "Adulte",
-            descriptionPhysique: "Jeune homme barbu portant au poignet la même marque que celle figurant sur le grimoire d'Asher.",
-            aptitudes: "Inconnu",
-            infosComplementaires: "Unique survivant de la cité de Veyrande détruite par Asher et ses vampires, envoyé par une mage de Veyrande pour avertir Nyssara de l'arrivée d'Asher à Terraria. Marqué au poignet par Saphira.",
-            etat: "Vivant"
+            etat: "Mort",
+            apparition: { chapitre: 3, recherche: "Je suis Darch Wendiger" }
         },
         {
             nom: "Erydin",
@@ -285,7 +277,8 @@ const CODEX_DATA = {
             descriptionPhysique: "Étudiant de Terraria.",
             aptitudes: "Inconnu",
             infosComplementaires: "Harcelant Tamara près de la fontaine avec d'autres étudiants, il la pousse brutalement dans l'eau avant de battre en retraite face à l'intervention de Kael, Liam et Thayri.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 1, recherche: "Jason" }
         },
         {
             nom: "La Passeuse",
@@ -446,7 +439,8 @@ const CODEX_DATA = {
             descriptionPhysique: "Ortylia possède une longue chevelure argentée, des yeux dorés lumineux et une peau aux reflets légèrement bleutés. Ses majestueuses ailes translucides scintillent de nuances dorées et violettes. Elle porte une élégante tenue argentée ornée de motifs dorés et de pierres précieuses.",
             aptitudes: "Inconnu",
             infosComplementaires: "Sage, mystérieuse, bienveillante, majestueuse et profondément attachée à son royaume. Fondatrice de Lymphea il y a plus de six siècles, Ortylia est une figure légendaire, respectée comme la mère spirituelle de son peuple.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 6, recherche: "Ortylia" }
         },
         {
             nom: "Percy",
@@ -501,7 +495,8 @@ const CODEX_DATA = {
             descriptionPhysique: "Longue chevelure brune et bouclée, yeux verts, visage mature aux traits prononcés. Elle porte une tenue d'aventurière aux couleurs naturelles, une couronne de bois de cerf et une sceptre orné d'un cristal émeraude.",
             aptitudes: "Manipulation de la terre et de la roche, contrôle des minéraux et des cristaux, utilisation d'un sceptre magique.",
             infosComplementaires: "Scalia possède une profonde connexion avec les entrailles de Terraria, elle canalise son energie élémentaire au travers de son sceptre.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 5, recherche: "Scalia" }
         },
         {
             nom: "Thomas",
@@ -557,7 +552,8 @@ const CODEX_DATA = {
             descriptionPhysique: "Vieil homme drapé dans un long manteau sombre à capuche laissant son visage dans l'ombre.",
             aptitudes: "Observation céleste, connaissance d'un royaume scellé et du sanctuaire de l'Observatoire.",
             infosComplementaires: "Attend Nyssara à l'Observatoire des Constellations. Il affirme s'être échappé il y a longtemps d'un royaume scellé gouverné par un maître de la nuit, l'oriente vers le sanctuaire souterrain et le grimoire, et l'encourage à se préparer avant qu'une menace n'atteigne Terraria.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 1, recherche: "gardien de l'observatoire" }
         },
         {
             nom: "Zayne",
@@ -592,7 +588,8 @@ const CODEX_DATA = {
             sousTitre: "Château du vampire Asher",
             image: "",
             description: "Lieu gouverné par Asher et sa fille Saphira, et abritant des vampires.",
-            details: "Il y fait sombre et la lune rouge donne à ce lieu une allure ensanglantée. Selon l'émissaire de Veyrande, Asher réside dans son château situé le plus au nord à Alucard, à l'extérieur de Terraria."
+            details: "Il y fait sombre et la lune rouge donne à ce lieu une allure ensanglantée. Selon l'émissaire de Veyrande, Asher réside dans son château situé le plus au nord à Alucard, à l'extérieur de Terraria.",
+            apparition: { chapitre: 2, recherche: "château d'Asher" }
         },
         {
             nom: "Esprit de Liam",
@@ -647,7 +644,8 @@ const CODEX_DATA = {
             sousTitre: "Cité située le plus au nord abritant le château d'Asher",
             image: "",
             description: "Cité située le plus au nord à l'extérieur de Terraria, où se dresse le château du seigneur vampire Asher.",
-            details: "Mentionnée par le jeune survivant de Veyrande comme la demeure d'Asher."
+            details: "Mentionnée par le jeune survivant de Veyrande comme la demeure d'Asher.",
+            apparition: { chapitre: 1, recherche: "Alucard" }
         },
         {
             nom: "Appartements royaux de Liam et Thayri",
@@ -656,7 +654,8 @@ const CODEX_DATA = {
             sousTitre: "Quartiers privés de Liam et Thayri au palais",
             image: "",
             description: "Appartements royaux avec salon, chambre, salle de bain et bibliothèque.",
-            details: "Lieu de vie de Liam, Thayri et Kael au palais."
+            details: "Lieu de vie de Liam, Thayri et Kael au palais.",
+            apparition: { chapitre: 2, recherche: "Si tu le souhaites, tu peux rester à l'abri dans nos appartements" }
         },
         {
             nom: "Cour d'entraînement du palais",
@@ -665,7 +664,8 @@ const CODEX_DATA = {
             sousTitre: "Cour d'entraînement aux armes",
             image: "",
             description: "Espace extérieur utilisé pour l'entraînement martial.",
-            details: "Utilisé pour s'exercer aux armes avant le départ."
+            details: "Utilisé pour s'exercer aux armes avant le départ.",
+            apparition: { chapitre: 2, recherche: "La grande cour d'entraînement de la garde est parfaite pour t'entraîner" }
         },
         {
             nom: "L'Entre-Monde",
@@ -682,7 +682,8 @@ const CODEX_DATA = {
             sousTitre: "Édifice céleste sur les hauteurs et son sanctuaire souterrain",
             image: "",
             description: "Édifice dressé sur les hauteurs de Terraria, couronné d'une coupole de verre, doté d'un grand télescope et de treize murs zodiacaux dont le Serpentaire, dissimulant un sanctuaire souterrain avec carte céleste gravée, miroir noir, pendentif et grimoire.",
-            details: "Nyssara s'y rend sur convocation d'un message, y rencontre le vieil homme et descend dans le sanctuaire souterrain où elle découvre le grimoire et une porte fermée par trois verrous (lune, étoile, Serpentaire)."
+            details: "Nyssara s'y rend sur convocation d'un message, y rencontre le vieil homme et descend dans le sanctuaire souterrain où elle découvre le grimoire et une porte fermée par trois verrous (lune, étoile, Serpentaire).",
+            apparition: { chapitre: 1, recherche: "Observatoire" }
         },
         {
             nom: "La Couronne d’Obsidienne",
@@ -709,7 +710,8 @@ const CODEX_DATA = {
             sousTitre: "Rivière aux eaux rouge profond",
             image: "",
             description: "Cours d'eau rouge profond sur la route menant au domaine d'Asher.",
-            details: "Gardée par les Femmes sans âme."
+            details: "Gardée par les Femmes sans âme.",
+            apparition: { chapitre: 2, recherche: "la rivière de Pourpre" }
         },
         {
             nom: "Les Highlands",
@@ -718,15 +720,17 @@ const CODEX_DATA = {
             sousTitre: "Région montagneuse enneigée au nord",
             image: "",
             description: "Montagnes enneigées situées au nord, menant aux souterrains et au château d'Asher.",
-            details: "Accessible depuis le chemin le plus au nord."
+            details: "Accessible depuis le chemin le plus au nord.",
+            apparition: { chapitre: 2, recherche: "les montagnes qui se trouvent dans les Highlands" }
         },
         {
-            nom: "Maison forestière de Limphea",
+            nom: "Maison forestière de Lymphea",
             categorie: "Lieux secondaires",
             sousTitre: "Refuge naturel offert à Galathea et Valtor",
             image: "",
             description: "Demeure bâtie en bois clair veiné d'or et couverte de mousse, de lichen et de fleurs sauvages au cœur de Limphea, dotée d'une salle de bain avec baignoire en pierre et d'une chambre paisible.",
-            details: "Érigée par les habitants de Limphea en hommage à Galathea et Valtor pour avoir libéré le royaume du maléfice de Saphira ; c'est là que Galathea se repose et s'unit à Valtor."
+            details: "Érigée par les habitants de Limphea en hommage à Galathea et Valtor pour avoir libéré le royaume du maléfice de Saphira ; c'est là que Galathea se repose et s'unit à Valtor.",
+            apparition: { chapitre: 1, recherche: "maison forestière" }
         },
         {
             nom: "Le Bois Brisé",
@@ -797,7 +801,8 @@ const CODEX_DATA = {
             sousTitre: "Berceau de la nature",
             image: "",
             description: "Lieu gouverné par la nymphe Ortylia et peuplé de créatures de la nature en tout genre.",
-            details: "Un saule pleureur sacré est caché au cœur de Lymphea et sa sève dorée accomplit des miracles de guérison. Galathea y rejoint Valtor et s'entraîne avec lui sous la guidance d'Erydin."
+            details: "Un saule pleureur sacré est caché au cœur de Lymphea et sa sève dorée accomplit des miracles de guérison. Galathea y rejoint Valtor et s'entraîne avec lui sous la guidance d'Erydin.",
+            apparition: { chapitre: 5, recherche: "Lymphea" }
         },
         {
             nom: "Mont Vesa",
@@ -832,7 +837,8 @@ const CODEX_DATA = {
             sousTitre: "Tunnels et grottes souterraines abritant les Wendigos",
             image: "",
             description: "Lieu gouverné par Darch, abritant la colonnies des Wendigos.",
-            details: "Ce sont des tunnels où l'on peut s'y perdre, cachant des wendigos capables de vous manger si vous vous y aventurez."
+            details: "Ce sont des tunnels où l'on peut s'y perdre, cachant des wendigos capables de vous manger si vous vous y aventurez.",
+            apparition: { chapitre: 3, recherche: "tunnels des wendigos" }
         },
         {
             nom: "Veyrande",
@@ -840,7 +846,8 @@ const CODEX_DATA = {
             sousTitre: "Cité du nord détruite par Asher",
             image: "",
             description: "Cité située au nord, autrefois peuplée d'habitants et de mages.",
-            details: "Entièrement détruite par Asher et ses vampires selon le jeune survivant rencontré à la Couronne d'Obsidienne."
+            details: "Entièrement détruite par Asher et ses vampires selon le jeune survivant rencontré à la Couronne d'Obsidienne.",
+            apparition: { chapitre: 1, recherche: "Veyrande" }
         }
     ],
 
@@ -910,7 +917,8 @@ const CODEX_DATA = {
             description: "Lycaon noir à reflets rougeâtres et queue rouge profond.",
             image: "",
             infosComplementaires: "Monture choisie par Azelion.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 2, recherche: "Blackdeath !" }
         },
         {
             nom: "Célénor",
