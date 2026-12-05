@@ -436,7 +436,7 @@ Galathea hocha la tête, inspira profondément, puis attrapa sa sacoche.`,
             media: [
         {
             type: "image",
-            src: "images/histoire/ours.jpg",
+            src: "images/histoire/Ours.jpg",
         }
     ]
 },
