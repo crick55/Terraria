@@ -188,6 +188,17 @@ const CODEX_DATA = {
             apparition: { chapitre: 4, recherche: "Doucement, un petit garçon sortit de l’ombre, vêtu d’un short jaune" }
         },
         {
+            nom: "Capitaine de la garde royale",
+            categorie: "Personnages secondaires",
+            auteur: "Brice",
+            image: "",
+            age: "Adulte",
+            descriptionPhysique: "Officier de la garde royale de Terraria.",
+            aptitudes: "Maîtrise des armes et instruction militaire.",
+            infosComplementaires: "Sollicité pour encadrer l'entraînement aux armes dans la cour d'entraînement.",
+            etat: "Vivant"
+        },
+        {
             nom: "Catalina",
             categorie: "Personnages secondaires",
             auteur: "Vio",
@@ -639,6 +650,24 @@ const CODEX_DATA = {
             details: "Mentionnée par le jeune survivant de Veyrande comme la demeure d'Asher."
         },
         {
+            nom: "Appartements royaux de Liam et Thayri",
+            categorie: "Lieux secondaires",
+            auteur: "Yann",
+            sousTitre: "Quartiers privés de Liam et Thayri au palais",
+            image: "",
+            description: "Appartements royaux avec salon, chambre, salle de bain et bibliothèque.",
+            details: "Lieu de vie de Liam, Thayri et Kael au palais."
+        },
+        {
+            nom: "Cour d'entraînement du palais",
+            categorie: "Lieux secondaires",
+            auteur: "Brice",
+            sousTitre: "Cour d'entraînement aux armes",
+            image: "",
+            description: "Espace extérieur utilisé pour l'entraînement martial.",
+            details: "Utilisé pour s'exercer aux armes avant le départ."
+        },
+        {
             nom: "L'Entre-Monde",
             categorie: "Lieux secondaires",
             sousTitre: "Plan spectral des âmes errantes",
@@ -672,6 +701,24 @@ const CODEX_DATA = {
             description: "Ancien bureau des Recensements en pierre grise transformé par Liam grâce à la Trame en un bâtiment lumineux et sécurisé destiné à accueillir les enfants et habitants sans ressources.",
             details: "Baptisée ainsi en hommage éternel à Arden, le père de Kael, mort en héros lors de la bataille de la cité.",
             apparition: { chapitre: 7, recherche: "La Demeure d'Arden" }
+        },
+        {
+            nom: "La Rivière Pourpre",
+            categorie: "Lieux secondaires",
+            auteur: "Brice",
+            sousTitre: "Rivière aux eaux rouge profond",
+            image: "",
+            description: "Cours d'eau rouge profond sur la route menant au domaine d'Asher.",
+            details: "Gardée par les Femmes sans âme."
+        },
+        {
+            nom: "Les Highlands",
+            categorie: "Lieux secondaires",
+            auteur: "Brice",
+            sousTitre: "Région montagneuse enneigée au nord",
+            image: "",
+            description: "Montagnes enneigées situées au nord, menant aux souterrains et au château d'Asher.",
+            details: "Accessible depuis le chemin le plus au nord."
         },
         {
             nom: "Maison forestière de Limphea",
@@ -858,6 +905,22 @@ const CODEX_DATA = {
             apparition: { chapitre: 1, recherche: "Azzuria se déplace en furtivité" }
         },
         {
+            nom: "Blackdeath",
+            auteur: "Vio",
+            description: "Lycaon noir à reflets rougeâtres et queue rouge profond.",
+            image: "",
+            infosComplementaires: "Monture choisie par Azelion.",
+            etat: "Vivant"
+        },
+        {
+            nom: "Célénor",
+            auteur: "Brice",
+            description: "Lycaon blanc nuancé de bleu clair à queue bleu marine.",
+            image: "",
+            infosComplementaires: "Monture choisie par Nyssara.",
+            etat: "Vivant"
+        },
+        {
             nom: "Colosse de verre et de métal",
             description: "Gardien titanesque d'une dizaine de fois la taille d'un homme, composé de prismes de verre et d'articulations métalliques traversées de veines lumineuses aux yeux rouge sang.",
             image: "",
@@ -921,6 +984,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 5, recherche: "Il était accompagné d’une vingtaine d’autres dragons" }
         },
         {
+            nom: "Éclipse",
+            auteur: "Yann",
+            description: "Lycaon indigo/violet à queue blanche.",
+            image: "",
+            infosComplementaires: "Monture choisie par Liam.",
+            etat: "Vivant"
+        },
+        {
             nom: "Esibela",
             description: "Coccinelle géante verte et orange",
             image: "",
@@ -935,6 +1006,14 @@ const CODEX_DATA = {
             infosComplementaires: "Elles veillent jour et nuit sur les créatures blessées de la forêt et ont maintenu Astro en vie jusqu'au retour de Galathea.",
             etat: "Vivant",
             apparition: { chapitre: 7, recherche: "Des fées guérisseuses y veillaient jour et nuit" }
+        },
+        {
+            nom: "Jeune lycaon (confié à Kael)",
+            auteur: "Brice",
+            description: "Jeune lycaon amené par Galathea.",
+            image: "",
+            infosComplementaires: "Confié à Kael et Thayri à Terraria.",
+            etat: "Vivant"
         },
         {
             nom: "Kraken",
@@ -959,6 +1038,14 @@ const CODEX_DATA = {
             infosComplementaires: "Confiée par le roi Triton à Celes pour protéger Dolios, ses amis et le port de la cité.",
             etat: "Vivant",
             apparition: { chapitre: 5, recherche: "surgir à la surface 5 krakens, 20 léviathans et une centaine de créatures marines" }
+        },
+        {
+            nom: "Lupin",
+            auteur: "Vio",
+            description: "Lycaon brun à queue châtain.",
+            image: "",
+            infosComplementaires: "Monture choisie par Tamara (avec Vax).",
+            etat: "Vivant"
         },
         {
             nom: "Selbrie",
@@ -1016,12 +1103,36 @@ const CODEX_DATA = {
             apparition: { chapitre: 3, recherche: "Dolios sortit un anneau de sa poche" }
         },
         {
+            nom: "Armes d'argent, de sel noir et de verveine (Armurerie royale)",
+            categorie: "Équipement",
+            auteur: "Yann / Brice / Vio",
+            image: "",
+            description: "Anciennes armes scellées de l'armurerie royale (épée à lames multiples, dague à chaîne, lance télescopique, hache, dagues de rappel, fouet, nécessaire de désamorçage, canif en argent).",
+            infosComplementaires: "Récupérées dans l'armurerie ouverte par Thayri."
+        },
+        {
             nom: "Armes du trio (Palais de Terraria)",
             categorie: "Équipement",
             image: "",
             description: "Armes choisies dans l'armurerie du palais avant la première mission : deux pointes serties de rubis verts reliées par une fine chaîne pour Timio, une arbalète pour Galathea et une dague pour Celes.",
             infosComplementaires: "Les pointes de Timio se portent discrètement au bas du dos grâce à un harnais.",
             apparition: { chapitre: 1, recherche: "s'équipa d'une dague en attendant ses amis" }
+        },
+        {
+            nom: "Armure d'eau et de glace de Kael",
+            categorie: "Équipement",
+            auteur: "Vio",
+            image: "",
+            description: "Armure bleue aux reflets d'écailles créée autour de Kael.",
+            infosComplementaires: "Façonnée avec l'eau et la glace."
+        },
+        {
+            nom: "Artefact secret de l'armurerie (Thayri)",
+            categorie: "Relique",
+            auteur: "Yann",
+            image: "",
+            description: "Petit objet magique déniché dans l'armurerie par Liam.",
+            infosComplementaires: "Remis à Thayri pour rester secret."
         },
         {
             nom: "Balance d'Anubis et Plume de Maât",
@@ -1070,6 +1181,14 @@ const CODEX_DATA = {
             description: "Bracelet de communication remis à Galathea par Valtor.",
             infosComplementaires: "En appuyant sur une zone précise du bracelet, le visage de Valtor apparaît en hologramme pour communiquer à distance à travers Terraria.",
             apparition: { chapitre: 2, recherche: "Valtor lui donna alors un bracelet holographique" }
+        },
+        {
+            nom: "Bracelet-bouclier métallique de Kael",
+            categorie: "Équipement",
+            auteur: "Vio",
+            image: "",
+            description: "Bracelet métallique à rond central déployant des plaques de protection.",
+            infosComplementaires: "Offert à Kael par Tamara."
         },
         {
             nom: "Carte de Terraria",
@@ -1192,6 +1311,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 7, recherche: "C'est une Étoile de Réconfort, Kael" }
         },
         {
+            nom: "Fioles de liquide inflammable d'Azelion",
+            categorie: "Objet magique",
+            auteur: "Vio",
+            image: "",
+            description: "Fioles contenant un liquide inflammable.",
+            infosComplementaires: "Enflamme brièvement les lames pour brûler le cœur des Wendigos."
+        },
+        {
             nom: "Fleur lumineuse de Lymphea",
             categorie: "Objet magique",
             image: "",
@@ -1222,6 +1349,14 @@ const CODEX_DATA = {
             image: "",
             description: "Grimoire massif à la couverture de cuir sombre craquelé, orné du Serpentaire ainsi que d'un anneau, d'une couronne, d'une goutte de sang et d'un œil scellé.",
             infosComplementaires: "Découvert dans le sanctuaire souterrain de l'Observatoire par Nyssara, il s'ouvre au contact d'une goutte de sang, libère une brume rougeâtre et renferme des prophéties et visions sur le seigneur vampire Asher, son château et les menaces pesant sur Terraria."
+        },
+        {
+            nom: "L'Histoire sans fin",
+            categorie: "Grimoire",
+            auteur: "Yann",
+            image: "",
+            description: "Livre relié de soie rose orné d'un Ouroboros doré dans le bureau de Thayri.",
+            infosComplementaires: "Utilisé pour une brève démonstration d'observation sans danger."
         },
         {
             nom: "Le Léviathan",
@@ -1264,6 +1399,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 3, recherche: "Utilise mon pendentif qui se trouve dans mon chignon" }
         },
         {
+            nom: "Pendentif végétal à fleur éternelle de Limphea",
+            categorie: "Objet magique",
+            auteur: "Brice",
+            image: "",
+            description: "Cercle végétal vert et argenté abritant une minuscule fleur blanche de Limphea.",
+            infosComplementaires: "Créé par Galathea pour Kael."
+        },
+        {
             nom: "Pendentif-pentacle des quatre bêtes sacrées",
             categorie: "Relique",
             image: "",
@@ -1304,6 +1447,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 4, recherche: "Dolios revint avec deux verres fumants" }
         },
         {
+            nom: "Protections en verveine et potions de voyage (Galathea)",
+            categorie: "Potion",
+            auteur: "Brice",
+            image: "",
+            description: "Bracelets, amulettes et sacoches en verveine figée par brise glaciale, plus potions de cicatrisation, anti-fatigue et antidote.",
+            infosComplementaires: "Préparées avec Céles et Dolios pour le voyage."
+        },
+        {
             nom: "Registre des Règlements de la Cité",
             categorie: "Grimoire",
             image: "",
@@ -1318,6 +1469,14 @@ const CODEX_DATA = {
             description: "Potion de guérison concoctée par Galathea et Valtor à partir d'une plume de Kuruku, de trois baies de Nymphus et d'eau sacrée de la vallée.",
             infosComplementaires: "Permet de soigner l'aile blessée de Condor suite à l'attaque de la Harpie près de la Tour Nuage.",
             apparition: { chapitre: 3, recherche: "concevoir le remède qui permettra de guérir Condor" }
+        },
+        {
+            nom: "Rose éternelle de Galathea",
+            categorie: "Objet magique",
+            auteur: "Brice",
+            image: "",
+            description: "Rose aux pétales blancs et au cœur rouge profond.",
+            infosComplementaires: "Offerte à Céles et Dolios en signe d'amitié."
         },
         {
             nom: "Rubis d'alerte",
@@ -1350,6 +1509,22 @@ const CODEX_DATA = {
             description: "Liquide d'or végétal lumineux recueilli au pied du Saule Pleureur sacré de Lymphea dans un flacon confié par Ortylia.",
             infosComplementaires: "Possède le pouvoir de guérir n'importe quel maléfice ou maladie. Mélangée à l'eau d'une coupe de roses sacrées par Galathea, elle a sauvé Astro d'une mort certaine.",
             apparition: { chapitre: 7, recherche: "Un petit ruisseau d’or végétal coula" }
+        },
+        {
+            nom: "Télescope astral offert à Kael",
+            categorie: "Objet magique",
+            auteur: "Brice",
+            image: "",
+            description: "Petit télescope de lumière bleutée créé par Nyssara.",
+            infosComplementaires: "Offert à Kael pour observer les étoiles."
+        },
+        {
+            nom: "Trois Talismans d'Asher",
+            categorie: "Relique",
+            auteur: "Brice",
+            image: "",
+            description: "Trois talismans liés au pouvoir d'Asher (Sang, Esprit et Nuit).",
+            infosComplementaires: "Révélés dans le grimoire d'Asher."
         }
     ],
 
