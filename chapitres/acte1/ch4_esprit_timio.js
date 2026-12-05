@@ -1243,8 +1243,7 @@ Alors Timio, Celès, est-ce que je peux vous prendre tous les deux dans mes bras
             }
     ]
 },
-        },
-        {
+            {
             auteur: "Yann",
             texte: `Ce n'était pas fini ?? A priori non… Et cela n'annonçait rien de bon.
 Le sifflement ne s'arrêta pas. Il devint une plainte stridente, une fréquence qui fit éclater les ampoules des stands alentour dans une pluie de verre. Le noir complet. Puis le chaos.
