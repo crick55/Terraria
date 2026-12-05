@@ -96,9 +96,9 @@ Une larme discrète glissa le long de sa joue.
 
 — Dites-leur que je les aime.
 
-Dans un éclat de lumière douce, les deux tourterelles s’élevèrent dans le ciel.`
-        },
-        {
+Dans un éclat de lumière douce, les deux tourterelles s’élevèrent dans le ciel.`,
+           media: [
+            {
             type: "image",
             src: "images/histoire/Astrogalathea.jpg",
         },
