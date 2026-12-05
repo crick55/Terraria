@@ -926,7 +926,8 @@ const CODEX_DATA = {
             description: "Lycaon blanc nuancé de bleu clair à queue bleu marine.",
             image: "",
             infosComplementaires: "Monture choisie par Nyssara.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 2, recherche: "qu'elle nomma Célénor" }
         },
         {
             nom: "Colosse de verre et de métal",
@@ -990,7 +991,8 @@ const CODEX_DATA = {
             description: "Lycaon indigo/violet à queue blanche.",
             image: "",
             infosComplementaires: "Monture choisie par Liam.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 2, recherche: "Je vais t'appeler Éclipse" }
         },
         {
             nom: "Esibela",
@@ -1014,7 +1016,8 @@ const CODEX_DATA = {
             description: "Jeune lycaon amené par Galathea.",
             image: "",
             infosComplementaires: "Confié à Kael et Thayri à Terraria.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 2, recherche: "Un jeune lycaon sortit prudemment de sa cachette" }
         },
         {
             nom: "Kraken",
@@ -1046,7 +1049,8 @@ const CODEX_DATA = {
             description: "Lycaon brun à queue châtain.",
             image: "",
             infosComplementaires: "Monture choisie par Tamara (avec Vax).",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 2, recherche: "Je te choisis toi… Lupin" }
         },
         {
             nom: "Selbrie",
@@ -1109,7 +1113,8 @@ const CODEX_DATA = {
             auteur: "Yann / Brice / Vio",
             image: "",
             description: "Anciennes armes scellées de l'armurerie royale (épée à lames multiples, dague à chaîne, lance télescopique, hache, dagues de rappel, fouet, nécessaire de désamorçage, canif en argent).",
-            infosComplementaires: "Récupérées dans l'armurerie ouverte par Thayri."
+            infosComplementaires: "Récupérées dans l'armurerie ouverte par Thayri.",
+            apparition: { chapitre: 2, recherche: "Nos armureries royales possèdent déjà des armes scellées" }
         },
         {
             nom: "Armes du trio (Palais de Terraria)",
@@ -1125,7 +1130,8 @@ const CODEX_DATA = {
             auteur: "Vio",
             image: "",
             description: "Armure bleue aux reflets d'écailles créée autour de Kael.",
-            infosComplementaires: "Façonnée avec l'eau et la glace."
+            infosComplementaires: "Façonnée avec l'eau et la glace.",
+            apparition: { chapitre: 2, recherche: "Kael portait maintenant une belle armure bleue semblable à des écailles" }
         },
         {
             nom: "Artefact mystérieux de l'armurerie",
@@ -1133,7 +1139,8 @@ const CODEX_DATA = {
             auteur: "Yann",
             image: "",
             description: "Petit objet ancien imprégné d'une magie subtile, déniché dans un recoin d'un présentoir de l'armurerie royale.",
-            infosComplementaires: "Reconnu par Liam grâce à une confidence passée de Thayri sur un artefact rare qu'il cherchait depuis des années et que l'on croyait perdu. Décrit comme d'une puissance redoutable et dangereux entre de mauvaises mains, il est confié à Thayri pour rester secret."
+            infosComplementaires: "Reconnu par Liam grâce à une confidence passée de Thayri sur un artefact rare qu'il cherchait depuis des années et que l'on croyait perdu. Décrit comme d'une puissance redoutable et dangereux entre de mauvaises mains, il est confié à Thayri pour rester secret.",
+            apparition: { chapitre: 2, recherche: "Un petit objet intrigant y reposait" }
         },
         {
             nom: "Balance d'Anubis et Plume de Maât",
@@ -1165,7 +1172,8 @@ const CODEX_DATA = {
             auteur: "Yann",
             image: "",
             description: "Ouvrage consacré aux créatures des terres du Nord.",
-            infosComplementaires: "Ajouté par Liam à la pile de livres assimilés grâce à la magie de Thayri avant le départ vers le Nord."
+            infosComplementaires: "Ajouté par Liam à la pile de livres assimilés grâce à la magie de Thayri avant le départ vers le Nord.",
+            apparition: { chapitre: 2, recherche: "sur la magie blanche, la magie noire, les sciences occultes, la faune et la flore" }
         },
         {
             nom: "Boussoles et télescope astraux de Nyssara",
@@ -1197,7 +1205,8 @@ const CODEX_DATA = {
             auteur: "Vio",
             image: "",
             description: "Bracelet métallique à rond central déployant des plaques de protection.",
-            infosComplementaires: "Offert à Kael par Tamara."
+            infosComplementaires: "Offert à Kael par Tamara.",
+            apparition: { chapitre: 2, recherche: "des plaques de métal se dressèrent tout autour du rond pour former un bouclier" }
         },
         {
             nom: "Carte de Terraria",
@@ -1285,7 +1294,8 @@ const CODEX_DATA = {
             auteur: "Yann",
             image: "",
             description: "Petite dague au fil émoussé, en cristal bleu et au pommeau orné d'une perle de nacre.",
-            infosComplementaires: "Découverte par Kael dans l'alcôve secrète derrière la statue du Lion de pierre et gardée comme trophée."
+            infosComplementaires: "Découverte par Kael dans l'alcôve secrète derrière la statue du Lion de pierre et gardée comme trophée.",
+            apparition: { chapitre: 8, recherche: "dague de parade en cristal bleu" }
         },
         {
             nom: "Écharpe du Grand Maître",
@@ -1293,7 +1303,7 @@ const CODEX_DATA = {
             image: "",
             description: "Écharpe personnelle récupérée par Tamara dans l'ancien atelier du Grand Maître.",
             infosComplementaires: "Utilisée comme lien matériel au centre d'un cercle runique arrosé de sang et d'herbes pour accomplir le rituel de bannissement et détruire l'esprit vengeur du Grand Maître.",
-            apparition: { chapitre: 7, recherche: "Elle prit une écharpe qui lui appartenait" }
+            apparition: { chapitre: 6, recherche: "Elle prit une écharpe qui lui appartenait" }
         },
         {
             nom: "Élixir aux roses de Lymphea",
@@ -1325,7 +1335,8 @@ const CODEX_DATA = {
             auteur: "Vio",
             image: "",
             description: "Fioles contenant un liquide inflammable.",
-            infosComplementaires: "Enflamme brièvement les lames pour brûler le cœur des Wendigos."
+            infosComplementaires: "Enflamme brièvement les lames pour brûler le cœur des Wendigos.",
+            apparition: { chapitre: 2, recherche: "liquide inflammable" }
         },
         {
             nom: "Fleur lumineuse de Lymphea",
@@ -1357,7 +1368,8 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "",
             description: "Grimoire massif à la couverture de cuir sombre craquelé, orné du Serpentaire ainsi que d'un anneau, d'une couronne, d'une goutte de sang et d'un œil scellé.",
-            infosComplementaires: "Découvert dans le sanctuaire souterrain de l'Observatoire par Nyssara, il s'ouvre au contact d'une goutte de sang, libère une brume rougeâtre et renferme des prophéties et visions sur le seigneur vampire Asher, son château et les menaces pesant sur Terraria."
+            infosComplementaires: "Découvert dans le sanctuaire souterrain de l'Observatoire par Nyssara, il s'ouvre au contact d'une goutte de sang, libère une brume rougeâtre et renferme des prophéties et visions sur le seigneur vampire Asher, son château et les menaces pesant sur Terraria.",
+            apparition: { chapitre: 1, recherche: "grimoire d'Asher" }
         },
         {
             nom: "L'Histoire sans fin",
@@ -1365,7 +1377,8 @@ const CODEX_DATA = {
             auteur: "Yann",
             image: "",
             description: "Livre relié de soie rose orné d'un Ouroboros doré dans le bureau de Thayri.",
-            infosComplementaires: "Utilisé pour une brève démonstration d'observation sans danger."
+            infosComplementaires: "Utilisé pour une brève démonstration d'observation sans danger.",
+            apparition: { chapitre: 2, recherche: "un magnifique ouvrage relié de soie rose" }
         },
         {
             nom: "Le Léviathan",
@@ -1381,7 +1394,8 @@ const CODEX_DATA = {
             auteur: "Vio",
             image: "",
             description: "Décoration artisanale fabriquée avec des bouts de bois, des glands et des feuilles.",
-            infosComplementaires: "Confectionnée par Tamara pour récompenser Kael après qu'il l'a défendue face à Jason et aux autres étudiants près de la fontaine."
+            infosComplementaires: "Confectionnée par Tamara pour récompenser Kael après qu'il l'a défendue face à Jason et aux autres étudiants près de la fontaine.",
+            apparition: { chapitre: 1, recherche: "médaille" }
         },
         {
             nom: "Miroir noir de l'Observatoire",
@@ -1389,7 +1403,8 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "",
             description: "Haut miroir à cadre d'argent terni et à surface sombre, presque liquide, situé dans l'alcôve du sanctuaire souterrain.",
-            infosComplementaires: "Réagit au pendentif aux treize symboles et au grimoire en laissant apparaître des visions d'une terre sombre, d'une forteresse et de silhouettes."
+            infosComplementaires: "Réagit au pendentif aux treize symboles et au grimoire en laissant apparaître des visions d'une terre sombre, d'une forteresse et de silhouettes.",
+            apparition: { chapitre: 1, recherche: "miroir noir" }
         },
         {
             nom: "Ouvrage sur les légendes des monstres d'ombres",
@@ -1397,7 +1412,8 @@ const CODEX_DATA = {
             auteur: "Yann",
             image: "",
             description: "Livre traitant des légendes liées aux monstres d'ombres.",
-            infosComplementaires: "Ajouté par Liam à la pile de livres transférés dans son esprit par Thayri."
+            infosComplementaires: "Ajouté par Liam à la pile de livres transférés dans son esprit par Thayri.",
+            apparition: { chapitre: 2, recherche: "sur la magie blanche, la magie noire, les sciences occultes, la faune et la flore" }
         },
         {
             nom: "Pendentif ancien aux treize symboles",
@@ -1405,7 +1421,8 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "",
             description: "Pendentif argenté orné d'une pierre sombre traversée d'une veine de lumière lunaire, entouré de douze symboles et du Serpentaire au revers.",
-            infosComplementaires: "Découvert sur un socle devant le miroir noir dans le sanctuaire de l'Observatoire ; son contact fait frémir le miroir et y révèle une vision."
+            infosComplementaires: "Découvert sur un socle devant le miroir noir dans le sanctuaire de l'Observatoire ; son contact fait frémir le miroir et y révèle une vision.",
+            apparition: { chapitre: 1, recherche: "treize vastes pans" }
         },
         {
             nom: "Pendentif d'essence de Valtor",
@@ -1421,7 +1438,8 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "",
             description: "Cercle végétal vert et argenté abritant une minuscule fleur blanche de Limphea.",
-            infosComplementaires: "Créé par Galathea pour Kael."
+            infosComplementaires: "Créé par Galathea pour Kael.",
+            apparition: { chapitre: 2, recherche: "La petite fleur à l'intérieur vient de Limphea" }
         },
         {
             nom: "Pendentif-pentacle des quatre bêtes sacrées",
@@ -1469,7 +1487,8 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "",
             description: "Bracelets, amulettes et sacoches en verveine figée par brise glaciale, plus potions de cicatrisation, anti-fatigue et antidote.",
-            infosComplementaires: "Préparées avec Céles et Dolios pour le voyage."
+            infosComplementaires: "Préparées avec Céles et Dolios pour le voyage.",
+            apparition: { chapitre: 2, recherche: "quatre petites protections confectionnées à partir de verveine" }
         },
         {
             nom: "Recueil sur les contes de Terraria",
@@ -1477,7 +1496,8 @@ const CODEX_DATA = {
             auteur: "Yann",
             image: "",
             description: "Recueil réunissant les contes de Terraria.",
-            infosComplementaires: "Ajouté par Liam à la sélection d'ouvrages assimilés via le transfert de connaissances de Thayri."
+            infosComplementaires: "Ajouté par Liam à la sélection d'ouvrages assimilés via le transfert de connaissances de Thayri.",
+            apparition: { chapitre: 2, recherche: "sur la magie blanche, la magie noire, les sciences occultes, la faune et la flore" }
         },
         {
             nom: "Registre des Règlements de la Cité",
@@ -1501,7 +1521,8 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "",
             description: "Rose aux pétales blancs et au cœur rouge profond.",
-            infosComplementaires: "Offerte à Céles et Dolios en signe d'amitié."
+            infosComplementaires: "Offerte à Céles et Dolios en signe d'amitié.",
+            apparition: { chapitre: 2, recherche: "Elle est éternelle" }
         },
         {
             nom: "Rubis d'alerte",
@@ -1541,7 +1562,8 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "",
             description: "Petit télescope de lumière bleutée créé par Nyssara.",
-            infosComplementaires: "Offert à Kael pour observer les étoiles."
+            infosComplementaires: "Offert à Kael pour observer les étoiles.",
+            apparition: { chapitre: 2, recherche: "Un petit télescope astral apparut" }
         },
         {
             nom: "Tome sur les sciences occultes et la magie noire",
@@ -1549,7 +1571,8 @@ const CODEX_DATA = {
             auteur: "Yann",
             image: "",
             description: "Épais volume consacré aux sciences occultes, à la magie noire et aux rituels dangereux des ténèbres.",
-            infosComplementaires: "Ajouté par Liam à la pile avant l'assimilation express orchestrée par Thayri ; résonne brièvement dans le regard de Liam après le transfert."
+            infosComplementaires: "Ajouté par Liam à la pile avant l'assimilation express orchestrée par Thayri ; résonne brièvement dans le regard de Liam après le transfert.",
+            apparition: { chapitre: 2, recherche: "sur la magie blanche, la magie noire, les sciences occultes, la faune et la flore" }
         },
         {
             nom: "Trois Talismans d'Asher",
@@ -1557,7 +1580,8 @@ const CODEX_DATA = {
             auteur: "Brice",
             image: "",
             description: "Trois talismans liés au pouvoir d'Asher (Sang, Esprit et Nuit).",
-            infosComplementaires: "Révélés dans le grimoire d'Asher."
+            infosComplementaires: "Révélés dans le grimoire d'Asher.",
+            apparition: { chapitre: 2, recherche: "Trois talismans maintiennent son pouvoir au sein du château" }
         }
     ],
 
