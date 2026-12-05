@@ -377,7 +377,7 @@ Aux portes de la cité, la lumière de l’après-midi commençait à descendre 
 
 Elle entendit des pas approcher.
 
-Nyssara arriva, leurs regards se croisèrent puis elles attendirent les autres`
+Nyssara arriva, leurs regards se croisèrent puis elles attendirent les autres.`
         },
         { type: "image", src: "images/histoire/Fillesmarche.jpg" },
         {
