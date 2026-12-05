@@ -198,7 +198,7 @@ const CODEX_DATA = {
             aptitudes: "Maîtrise des armes et instruction militaire.",
             infosComplementaires: "Sollicité pour encadrer l'entraînement aux armes dans la cour d'entraînement.",
             etat: "Vivant",
-            apparition: { chapitre: 2, recherche: "La grande cour d'entraînement de la garde" }
+            apparition: { chapitre: 2, recherche: "garde royale" }
         },
         {
             nom: "Catalina",
@@ -232,7 +232,8 @@ const CODEX_DATA = {
             descriptionPhysique: "Homme portant une cape faite de feuilles tressées, de longs cheveux blancs et un bâton gravé de symboles naturels.",
             aptitudes: "Magie sylvestre, création de voiles d'invisibilité pour dissimuler les voyageurs aux créatures de la nuit.",
             infosComplementaires: "Habitant et guide du village de Lymphea. Après que Galathea et Valtor ont sauvé un enfant du village, il accepte de les conduire jusqu'à la clairière sacrée de la nymphe Ortylia. Mentor de Galathea et Valtor, il les entraîne également à Limphea pour maîtriser l'équilibre et la coordination de leurs pouvoirs.",
-            etat: "Vivant"
+            etat: "Vivant",
+            apparition: { chapitre: 6, recherche: "Erydin" }
         },
         {
             nom: "Griffin",
