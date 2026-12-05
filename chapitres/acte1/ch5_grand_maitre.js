@@ -2647,5 +2647,5 @@ Puis, doucement, la forme physique de Thayri se dissipa, retournant à l'énergi
 
 Liam resta à genoux, le souffle court, fixant l'endroit où Thayri l'avait tenu. La dague reposait au sol, inerte. La guerre était finie.`
         }
-    ]
-};
+     ]
+});
