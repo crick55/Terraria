@@ -334,8 +334,11 @@ Liam resta un long moment ainsi, silencieux, laissant l'enfant absorber sa prés
 Liam tendit sa main. Kael hésita, regardant tour à tour le corps sous la bâche et l'étranger à la cape noire. Finalement, ses petits doigts se refermèrent sur la main de Liam. Le contact fut un choc de douleur et de besoin de protection qui manqua de faire chanceler Liam.
 Il l'aida à se relever, le tenant fermement pour éviter qu'il ne vacille.
 
-— « Viens, Kael. On ne peut plus rester ici. La première chose qu'on va faire, c'est te trouver de quoi manger et des vêtements propres. »`,
-      image: "images/chapitre6_liam_kael_couloir.jpg" // Pense à mettre le vrai nom de ton fichier image
+— « Viens, Kael. On ne peut plus rester ici. La première chose qu'on va faire, c'est te trouver de quoi manger et des vêtements propres. »`
+    },
+    {
+      type: "image",
+      src: "images/galerie/Scene9.png"
     },
     {
       auteur: "Brice",
@@ -416,6 +419,10 @@ Galathea posa une main sur chacun d’eux.
 Les oiseaux inclinèrent légèrement la tête. Puis ils déployèrent leurs ailes.
 
 Galathea suivit leur envol du regard jusqu’à ce qu’ils disparaissent dans la nuit. Galathea et Valtor finirent leurs préparatifs et se tenaient prêts pour le voyage.`
+    },
+    {
+      type: "image",
+      src: "images/histoire/Preparatifs.jpg"
     },
     {
       auteur: "Vio",
@@ -514,6 +521,10 @@ Galathea replia la carte.
 Valtor hocha doucement la tête. L’ailurion déploya ses ailes, puis s’élança vers la descente.
 
 Et ainsi, Galathea et Valtor pénétrèrent enfin dans les terres de Limphea.`
+    },
+    {
+      type: "image",
+      src: "images/histoire/Volgriffon.jpg"
     },
     {
       auteur: "Vio",
@@ -691,6 +702,10 @@ Il marqua une pause.
 Mais au loin, dans l’obscurité profonde de Limphea… un autre hurlement répondit au premier. Et cette fois, il n’était pas seul.`
     },
     {
+      type: "image",
+      src: "images/histoire/Combat2.jpg"
+    },
+    {
       auteur: "Vio",
       texte: `Celes et Dolios entrèrent dans la bibliothèque.
 
@@ -744,8 +759,11 @@ Liam se figea. L'enfant n'avait pas vu l'action, mais il avait ressenti l'impuls
 
 — « J'ai simplement rappelé à la cité qu'elle devait protéger ses invités, Kael, » répondit Liam d'une voix douce mais ferme. « Je ne laisserai plus rien t'arriver. Ni à toi, ni à cette ville. »
 
-Kael hocha la tête, rassuré, et se replongea dans son bol de ragoût avec un appétit féroce. Liam, lui, gardait une oreille attentive à la Trame. Il sentait Dolios et Céles courir, s'éloigner de la bibliothèque.`,
-      image: "images/chapitre6_kael_liam_cuisine.jpg" // Pense à mettre le vrai nom de ton fichier image
+Kael hocha la tête, rassuré, et se replongea dans son bol de ragoût avec un appétit féroce. Liam, lui, gardait une oreille attentive à la Trame. Il sentait Dolios et Céles courir, s'éloigner de la bibliothèque.`
+    },
+    {
+      type: "image",
+      src: "images/galerie/Scene10.png"
     },
     {
       auteur: "Brice",
@@ -758,7 +776,7 @@ L’homme au bâton s’approcha de nouveau. La méfiance qui habitait son regar
 
 — La forêt ne réagit pas ainsi avec les étrangers, dit-il en regardant Galathea. Elle t’a acceptée.
 
-Galathea se releva doucement, gardant l’enfant près d’elle.
+Galathea se releva doucement, gardant l’enfant près de elle.
 
 — Je ne lui ai rien demandé. Elle a agi d’elle-même.
 
@@ -849,6 +867,10 @@ Puis Ortylia fit un pas sur la surface de l’eau, comme si elle marchait sur un
 — Dis-moi, enfant de la nature… Pourquoi es-tu venue de Limphea ?`
     },
     {
+      type: "image",
+      src: "images/histoire/Ortylia3.jpg"
+    },
+    {
       auteur: "Vio",
       texte: `Celes suivait Dolios, courant en silence. Il l’emmena jusqu’au dortoir et s’arrêta devant une porte à laquelle il toqua.
 
@@ -880,8 +902,11 @@ Celes était prostrée sur le sol contre le mur les mains sur les oreilles. Elle
 
 Tamara courut dans l’ancien atelier du grand maître. Elle prit une écharpe qui lui appartenait. Des fioles volèrent vers elle ainsi que des couteaux mais la demi-elfe les évita facilement. Elle revint dans sa chambre et posa l’écharpe au milieu du cercle. Elle s’entailla la main et laissa son sang couler dans un bol auquel elle ajouta des herbes. Elle versa le tout sur l’écharpe et récita des paroles en latin. Elle mit ensuite le feu à l’écharpe. L’esprit du grand maître apparut à Tamara et Dolios avant de disparaître dans un cri de rage en s’enflammant comme l’écharpe.
 
-« Je crois qu’on a réussi » dit Tamara. Elle se tourna vers Dolios mais celui-ci ne lui répondit pas. Il tenait Celes dans ses bras lui caressant la joue d’une main tremblante. La jeune fille ne réagissait pas, regardant toujours droit devant elle les yeux éteints, le visage inexpressif.`,
-      image: "images/chapitre6_tamara_rituel.jpg" // Pense à mettre le vrai nom de ton fichier image
+« Je crois qu’on a réussi » dit Tamara. Elle se tourna vers Dolios mais celui-ci ne lui répondit pas. Il tenait Celes dans ses bras lui caressant la joue d’une main tremblante. La jeune fille ne réagissait pas, regardant toujours droit devant elle les yeux éteints, le visage inexpressif.`
+    },
+    {
+      type: "image",
+      src: "images/histoire/Tamaraparch.jpg"
     },
     {
       auteur: "Yann",
@@ -909,7 +934,7 @@ Il se leva, sa cape noire balayant le sol.
 
 — « Viens. On ne va pas retourner dans la chambre du prince. On va aller chez moi, maintenant. Tu as besoin de te laver et te reposer. »
 
-Ils montèrent les escaliers jusqu'aux appartements de Liam.
+Ils montèrent les escaliers jusqu’aux appartements de Liam.
 
 Contrairement au sanctuaire mystique de Thayri, la chambre de Liam était sobre, presque austère, mais habitée par une force tranquille.
 Liam se dirigea vers la salle d'eau attenante et fit couler un bain chaud. La vapeur commença à envahir la pièce, embaumant l'air de sels apaisants.
@@ -920,8 +945,11 @@ Kael regardait l'eau fumer avec une sorte de révérence craintive. Il n'avait p
 
 Alors que Kael se glissait dans l'eau avec un soupir de pur bien-être, Liam s'assit sur le rebord de la baignoire, restant près de lui.
 Il gardait une oreille attentive à la Trame. Il sentait Dolios porter Céles à travers les couloirs du palais.
-Liam savait qu'il allait devoir bientôt affronter le regard éteint de sa Celes, mais pour l'instant, son univers se résumait à ce petit garçon qui découvrait la chaleur d'un foyer.`,
-      image: "images/chapitre6_liam_kael_bain.jpg" // Pense à mettre le vrai nom de ton fichier image
+Liam savait qu'il allait devoir bientôt affronter le regard éteint de sa Celes, mais pour l'instant, son univers se résumait à ce petit garçon qui découvrait la chaleur d'un foyer.`
+    },
+    {
+      type: "image",
+      src: "images/galerie/Scene11.png"
     },
     {
       auteur: "Brice",
@@ -1030,6 +1058,10 @@ Ses yeux rouges fixèrent Galathea et Valtor.
 La voix d’Ortylia résonna une dernière fois.
 
 — Montrez-moi que vous êtes dignes de la confiance de la forêt.`
+    },
+    {
+      type: "image",
+      src: "images/histoire/Combat3.jpg"
     },
     {
       auteur: "Vio",
@@ -1244,6 +1276,10 @@ Ortylia posa alors son regard sur le chemin qui menait vers l’arbre sacré.
 - Et maintenant que la vérité est révélée… le Saule Pleureur acceptera enfin de te rencontrer.`
     },
     {
+      type: "image",
+      src: "images/histoire/Grosloup.jpg"
+    },
+    {
       auteur: "Vio",
       texte: `Dolios n’avait pas quitté un seul instant le chevet de Celes, pas plus qu’il n’avait lâché sa main. Il avait tout tenté. Il avait même essayé avec un baiser mais il faut croire que cela ne marchait que dans les contes pour enfants.
 
@@ -1298,8 +1334,11 @@ Il jeta un regard à Dolios, dont le souffle s'était arrêté.
 
 — « Appelle-la, Dolios. Maintenant. C'est l'étincelle de Kael qui la guide, mais c'est ta voix qui doit la sortir de l'eau. »
 
-Kael, les dents serrées, ne lâchait pas la main de Céles, prêt à lui remettre son Étoile dès que ses yeux retrouveraient la lumière.`,
-      image: "images/chapitre6_celes_couchee.jpg" // Pense à mettre le vrai nom de ton fichier image
+Kael, les dents serrées, ne lâchait pas la main de Céles, prêt à lui remettre son Étoile dès que ses yeux retrouveraient la lumière.`
+    },
+    {
+      type: "image",
+      src: "images/galerie/Scene13.png"
     },
     {
       auteur: "Brice",
@@ -1407,6 +1446,10 @@ Galathea resta silencieuse un moment.
 Puis elle murmura simplement :
 
 — Alors je veillerai sur elle.`
+    },
+    {
+      type: "image",
+      src: "images/histoire/Gaga.jpg"
     },
     {
       auteur: "Vio",
@@ -1788,6 +1831,10 @@ C’était un instant d’évasion après la tempête.
 Galathea se laissa tomber doucement sur le lit, tirant Valtor avec elle dans un rire léger.`
     },
     {
+      type: "image",
+      src: "images/histoire/Aulit.jpg"
+    },
+    {
       auteur: "Vio",
       texte: `Celes et Dolios volèrent un instant jusqu’à atteindre l’océan. Dolios demanda au Dragon de s’arrêter.
 
@@ -1820,6 +1867,10 @@ Lorsqu’ils arrivèrent, ils laissèrent le dragon rejoindre ses quartiers. Cel
 « C’était merveilleux. Merci Dolios. Ton monde est tellement magnifique, magique. Et je suis contente que tu aies pu revoir ton père. Je suis heureuse que vous soyez de nouveau réunis. » dit-elle.
 
 Dolios ne put résister et il embrassa à nouveau Celes passionnément. Ils allèrent ensuite se coucher serrés l’un contre l’autre, s’endormant paisiblement, la tête encore pleine de souvenirs de cette journée passée ensemble.`
+    },
+    {
+      type: "image",
+      src: "images/histoire/Bisousmer.jpg"
     },
     {
       auteur: "Yann",
@@ -1916,7 +1967,7 @@ La Garde ne sera plus votre bourreau, mais votre bouclier.
 
 Thayri fit une pause et reprit.
 
-« Je ne suis pas un roi comme l'était mon père. Je suis l'un des vôtres. J'ai connu le froid, j'ai connu l'exil de mon propre corps. Mais je suis là. Et pour fêter notre liberté, je ne veux pas de courbettes. Je veux de la joie ! Demain soir et chaque année à partir de maintenant, je vous offre le Banquet de la Fraternité. Afin de célébrer cette nouvelle tradition qui sera empreinte de partage et d'amour et afin de ne pas oublier que des hommes et des femmes se sont battus pour un monde meilleur. Que les tables soient dressées dans chaque rue ! Que tout le monde ne manque de rien, que tout le monde profite car aujourd'hui, nous ne sommes qu'un seul peuple, une seule famille ! »
+« Je ne suis pas un roi comme l'était mon père. Je suis l'un des vôtres. Je n'ai pas connu le froid, j'ai connu l'exil de mon propre corps. Mais je suis là. Et pour fêter notre liberté, je ne veux pas de courbettes. Je veux de la joie ! Demain soir et chaque année à partir de maintenant, je vous offre le Banquet de la Fraternité. Afin de célébrer cette nouvelle tradition qui sera empreinte de partage et d'amour et afin de ne pas oublier que des hommes et des femmes se sont battus pour un monde meilleur. Que les tables soient dressées dans chaque rue ! Que tout le monde ne manque de rien, que tout le monde profite car aujourd'hui, nous ne sommes qu'un seul peuple, une seule famille ! »
 
 Il leva le poing, et l'image sembla s'embraser d'une lumière d'obsidienne éblouissante.
 
