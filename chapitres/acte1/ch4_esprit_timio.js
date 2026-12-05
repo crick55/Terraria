@@ -1400,10 +1400,13 @@ Son corps se mit à vibrer doucement. Sa silhouette se transforma en un magnifiq
 Elle sentit un frisson parcourir sa colonne vertébrale puis elle décida de se montrer à ses amis en disant…
 
 — Comment me trouvez-vous ? N’ayez pas peur, je ne vais pas vous manger, dit-elle en ricanant.`,
-            media: [
-                { type: "image", src: "IMAGE GALATHEA SOUS SA FORME ANIMALE", legende: "" }
-            ]
-        },
+           media: [
+        {
+            type: "image",
+            src: "images/histoire/Transfogalathea.jpg",
+        }
+    ]
+},
         {
             auteur: "Vio",
             texte: `Celès ouvrit brusquement les yeux, son regard se porta immédiatement vers Dolios qui la tenait toujours dans ses bras. Elle se redressa rapidement et serra son petit ami fort contre elle, en pleurant et tremblant.
