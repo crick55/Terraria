@@ -484,6 +484,24 @@
             box-shadow: 0 0 14px rgba(243, 198, 95, 0.35);
         }
 
+        mark.highlight-term {
+            background: rgba(243, 198, 95, 0.35);
+            color: #fff6d6;
+            border: 1px solid rgba(243, 198, 95, 0.85);
+            border-radius: 4px;
+            padding: 1px 4px;
+            box-shadow: 0 0 10px rgba(243, 198, 95, 0.45);
+            transition: background-color 0.5s ease, box-shadow 0.5s ease, border-color 0.5s ease;
+        }
+
+        mark.highlight-term.fade-out {
+            background: transparent;
+            color: inherit;
+            border-color: transparent;
+            box-shadow: none;
+            padding: 0;
+        }
+
         .chapter-author {
             display: block;
             font-size: 0.85rem;
@@ -921,17 +939,10 @@
                     const card = document.createElement('div');
                     card.className = 'item-card';
                     card.onclick = () => {
-                        openChapterModal(hit.chapIndex);
-                        if (hit.blockIndex !== null) {
-                            setTimeout(() => {
-                                const target = document.getElementById(`post-${hit.blockIndex}`);
-                                if (target) {
-                                    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                                    target.classList.add('highlight-post');
-                                    setTimeout(() => target.classList.remove('highlight-post'), 2500);
-                                }
-                            }, 100);
-                        }
+                        openChapterModal(hit.chapIndex, hit.blockIndex !== null ? {
+                            postIndex: hit.blockIndex,
+                            highlightQuery: document.getElementById('searchInput').value.trim()
+                        } : null);
                     };
 
                     const chapLabel = hit.chap.numero === 0 ? 'Prologue' : `Chapitre ${hit.chap.numero}`;
@@ -1170,6 +1181,60 @@
             });
         })();
 
+        // Surligne toutes les occurrences d'un terme dans un élément DOM sans casser les balises existantes
+        function highlightTermInElement(container, query) {
+            if (!container || !query) return null;
+
+            const normQuery = normalizeText(query);
+            if (!normQuery) return null;
+
+            const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
+            const textNodes = [];
+            let currentNode;
+
+            while ((currentNode = walker.nextNode())) {
+                if (!currentNode.nodeValue || !currentNode.nodeValue.trim()) continue;
+                if (currentNode.parentElement && currentNode.parentElement.closest('.highlight-term')) continue;
+                textNodes.push(currentNode);
+            }
+
+            let firstMark = null;
+
+            textNodes.forEach(node => {
+                const rawText = node.nodeValue;
+                const normText = normalizeText(rawText);
+                let searchPos = 0;
+                let matchIndex = normText.indexOf(normQuery, searchPos);
+
+                if (matchIndex === -1) return;
+
+                const fragment = document.createDocumentFragment();
+
+                while (matchIndex !== -1) {
+                    if (matchIndex > searchPos) {
+                        fragment.appendChild(document.createTextNode(rawText.slice(searchPos, matchIndex)));
+                    }
+
+                    const mark = document.createElement('mark');
+                    mark.className = 'highlight-term';
+                    mark.textContent = rawText.slice(matchIndex, matchIndex + normQuery.length);
+                    if (!firstMark) firstMark = mark;
+                    fragment.appendChild(mark);
+
+                    searchPos = matchIndex + normQuery.length;
+                    matchIndex = normText.indexOf(normQuery, searchPos);
+                }
+
+                if (searchPos < rawText.length) {
+                    fragment.appendChild(document.createTextNode(rawText.slice(searchPos)));
+                }
+
+                node.parentNode.replaceChild(fragment, node);
+            });
+
+            return firstMark;
+        }
+
         function goToApparition(chapNumero, texteRecherche) {
             const allChapters = (typeof CHAPITRES_DATA !== 'undefined' ? CHAPITRES_DATA : []);
             let chapIndex = -1;
@@ -1196,21 +1261,13 @@
             }
             if (chapIndex === -1) return;
 
-            openChapterModal(chapIndex);
-
-            if (postIndex !== -1) {
-                setTimeout(() => {
-                    const target = document.getElementById(`post-${postIndex}`);
-                    if (target) {
-                        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                        target.classList.add('highlight-post');
-                        setTimeout(() => target.classList.remove('highlight-post'), 2500);
-                    }
-                }, 100);
-            }
+            openChapterModal(chapIndex, {
+                postIndex,
+                highlightQuery: texteRecherche || ''
+            });
         }
 
-        function openChapterModal(index) {
+        function openChapterModal(index, focusOptions = null) {
             const allChapters = (typeof CHAPITRES_DATA !== 'undefined' ? CHAPITRES_DATA : []);
             const chap = allChapters[index];
             if (!chap) return;
@@ -1279,6 +1336,28 @@
 
             modal.classList.add('open');
             if (sheet) sheet.scrollTop = 0;
+
+            if (focusOptions && typeof focusOptions.postIndex === 'number' && focusOptions.postIndex !== -1) {
+                setTimeout(() => {
+                    const target = document.getElementById(`post-${focusOptions.postIndex}`);
+                    if (!target) return;
+
+                    target.classList.add('highlight-post');
+                    const firstMark = focusOptions.highlightQuery
+                        ? highlightTermInElement(target, focusOptions.highlightQuery)
+                        : null;
+
+                    const scrollElement = firstMark || target;
+                    scrollElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                    setTimeout(() => {
+                        target.classList.remove('highlight-post');
+                        target.querySelectorAll('.highlight-term').forEach(mark => {
+                            mark.classList.add('fade-out');
+                        });
+                    }, 4000);
+                }, 120);
+            }
         }
 
         function renderGalerie(container) {
