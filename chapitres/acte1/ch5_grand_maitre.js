@@ -430,8 +430,14 @@ Astro l’attendait déjà dehors, face à l’horizon verdoyant.
 
 — Nous devons reprendre la route.
 
-Galathea hocha la tête, inspira profondément, puis attrapa sa sacoche.`
-        },
+Galathea hocha la tête, inspira profondément, puis attrapa sa sacoche.`,
+            media: [
+        {
+            type: "image",
+            src: "images/histoire/ours",
+        }
+    ]
+},
         {
             type: "texte",
             auteur: "Vio",
@@ -609,8 +615,15 @@ Il s’arrêta devant elle.
 
 — Bonjour, Galathea.
 
-Et il lança Astro à ses pieds.`
-        },
+Et il lança Astro à ses pieds.`,
+            media: [
+        {
+            type: "image",
+            src: "images/histoire/galalance.jpg",
+            
+        }
+    ]
+},
         {
             type: "texte",
             auteur: "Vio",
@@ -818,8 +831,15 @@ Leurs regards se verrouillèrent une dernière fois.
 
 La magie crépita entre eux comme un orage prêt à naître.
 
-— Montre-moi ce que l’amour peut devenir quand il est brisé. Tu veux ce sceptre alors il faudra que tu me passes sur le corps.`
-        },
+— Montre-moi ce que l’amour peut devenir quand il est brisé. Tu veux ce sceptre alors il faudra que tu me passes sur le corps.`,
+            media: [
+        {
+            type: "image",
+            src: "images/histoire/Valtorface.jpg",
+            
+        }
+    ]
+},
         {
             type: "texte",
             auteur: "Vio",
@@ -954,8 +974,15 @@ Une marque verte lumineuse apparaît sur la paume de Galathea. Les arbres s’in
 
 Galathea ne dit rien, elle observe la forêt se reconstruire suite à la bénédiction du sceptre.
 
-Et cette fois, Galathea n’est plus seulement sa protectrice. Elle en est son cœur.`
-        },
+Et cette fois, Galathea n’est plus seulement sa protectrice. Elle en est son cœur.`,
+           media: [
+        {
+            type: "image",
+            src: "images/histoire/Valtorsoigne.jpg",
+            
+        }
+    ]
+},
         {
             type: "texte",
             auteur: "Vio",
@@ -1100,8 +1127,15 @@ Des colosses de séquoias avancèrent lentement, gigantesques. Leurs pas faisaie
 
 Des spores flottaient invisibles, capables de purifier l’air ou d’empoisonner une armée en silence.
 
-— La guerre approche. Rejoignez-moi autour du bois enchanté puis nous lancerons l’assaut au bon moment.`
-        },
+— La guerre approche. Rejoignez-moi autour du bois enchanté puis nous lancerons l’assaut au bon moment.`,
+           media: [
+        {
+            type: "image",
+            src: "images/histoire/Galatheabois.jpg",
+            
+        }
+    ]
+},
         {
             type: "texte",
             auteur: "Vio",
@@ -1389,8 +1423,18 @@ Galathea invoqua une armée d’arbres gigantesques.
 
 Et cette fois, ce ne fut pas une armée qui se mit en marche.
 
-Ce fut un équilibre vivant qui choisit de défendre le monde. L’armée arriva aux portes de la cité.`
-        },
+Ce fut un équilibre vivant qui choisit de défendre le monde. L’armée arriva aux portes de la cité.`,
+            media: [
+        {
+            type: "image",
+            src: "images/histoire/Azzuriavol.jpg",
+            media: [
+        {
+            type: "image",
+            src: "images/histoire/Azzuriavol2.jpg",
+        }
+    ]
+},
         {
             type: "texte",
             auteur: "Vio",
@@ -1630,8 +1674,15 @@ Certaines se dispersèrent immédiatement sur le champ de bataille, leurs incant
 
 Morla envoya une partie de ses sorcières en direction de Celes.
 
-— Voyons combien de fronts vous allez pouvoir défendre à la fois.`
-        },
+— Voyons combien de fronts vous allez pouvoir défendre à la fois.`,
+               media: [
+        {
+            type: "image",
+            src: "images/histoire/Saphira2.jpg",
+            
+        }
+    ]
+},
         {
             type: "texte",
             auteur: "Vio",
@@ -1820,7 +1871,15 @@ Des racines jaillirent des profondeurs, massives, tendues comme des arcs. Elles 
 Des lignes lumineuses zébrèrent le sol. Les Thalorim émergèrent, élancés, forgés dans une lumière tranchante. Ils s’engouffrèrent dans les tunnels encore actifs, achevant l’effondrement des galeries sous la pression combinée de la distorsion et des racines vivantes.
 
 Galathea se redressa lentement, la respiration encore ancrée dans la terre.
-— C’est parti, finissons-en une bonne fois pour toutes.`
+— C’est parti, finissons-en une bonne fois pour toutes.`,
+               media: [
+        {
+            type: "image",
+            src: "images/histoire/Armeegalathea.jpg",
+            
+        }
+    ]
+},
         },
         {
             type: "texte",
@@ -2226,8 +2285,15 @@ Elle plongea au sol et se transforma en serpent forestier, glissant entre les é
 
 Médusa ne faiblissait pas. Elle apprenait. Elle anticipait les angles, corrigeait ses rotations, élargissait ses balayages visuels. Chaque erreur coûtait à Galathea une fraction de seconde de plus pour se libérer. La gorgone demeurait redoutable.
 
-Le combat n’était pas gagné d’avance.`
-        },
+Le combat n’était pas gagné d’avance.`,
+               media: [
+        {
+            type: "image",
+            src: "images/histoire/Combat.jpg",
+            
+        }
+    ]
+},
         {
             type: "texte",
             auteur: "Vio",
