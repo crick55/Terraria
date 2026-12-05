@@ -434,7 +434,7 @@ Galathea hocha la tête, inspira profondément, puis attrapa sa sacoche.`,
             media: [
         {
             type: "image",
-            src: "images/histoire/ours",
+            src: "images/histoire/ours.jpg",
         }
     ]
 },
@@ -1880,7 +1880,6 @@ Galathea se redressa lentement, la respiration encore ancrée dans la terre.
         }
     ]
 },
-        },
         {
             type: "texte",
             auteur: "Vio",
