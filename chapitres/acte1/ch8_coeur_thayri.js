@@ -380,6 +380,7 @@ Elle entendit des pas approcher.
 
 Nyssara arriva, leurs regards se croisèrent puis elles attendirent les autres`
         },
+        { type: "image", src: "images/histoire/Fillesmarche.jpg" },
         {
             auteur: "Vio",
             texte: `Celes et Dolios prirent congé de Liam et Thayri pour retourner dans leur chambre. Ils préparèrent leurs sacs avec provisions , différentes potions de soins, bandages et autres choses utiles pour leurs missions. 
@@ -470,7 +471,7 @@ Nyssara observa les constellations.Même en plein jour, les étoiles répondaien
 
 — « Par ici comme ça … »
 
-Elle tourna légèrement la barre, Le Léviathan inclina sa trajectoire avec grâce et entra dans un courant ascendant. Le navire gagna de la vitesse et les nuages glissèrent sous le pont comme une mer blanche.
+Elle tourna légèrement la barre, Le Léviathan inclina sa trajectoire avec grâce et entra dans un courant ascendant. Le navire gagna de vitesse et les nuages glissèrent sous le pont comme une mer blanche.
 
 Nyssara sourit pour la première fois depuis son dernier cauchemar.
 
@@ -673,12 +674,9 @@ Dolios et Celes regardèrent choqués Naelis.
 
 « Mon dieu Dolios c’est…. » commença Celes « …..notre futur fils » termina Dolios.
 
-Ils firent un pas vers Naelis lorsque la porte se referma devant eux, signe que les héros devaient désormais laisser l’enfant et le jardin derrière eux et continuer leur route.
-
-
-
-IMAGE DE NAELIS`
+Ils firent un pas vers Naelis lorsque la porte se referma devant eux, signe que les héros devaient désormais laisser l’enfant et le jardin derrière eux et continuer leur route.`
         },
+        { type: "image", src: "images/persos/Naelis.jpg" },
         {
             auteur: "Yann",
             texte: `Liam resta un instant silencieux, observant la porte qui venait de se refermer sur l'enfant et sa vision. Si Céles et Dolios semblaient bouleversés par ce qu'ils venaient de voir, Liam, lui, gardait les yeux fixés sur l'architecture de la nouvelle salle où ils venaient d'entrer. Pour lui, Naelis n'était pas seulement un enfant, c'était une clé biologique, une étape nécessaire pour déverrouiller les strates du Temple.
@@ -938,11 +936,9 @@ Galathea hocha la tête, concentrée.
 
 Pendant ce temps, le second brontosaure s’était déplacé de quelques pas et s’était placé près du reste du groupe, comme une présence protectrice. Il abaissa légèrement son long cou, calmement, comme pour signifier qu’il allait marcher avec eux.
 
-Et au loin, au-dessus de la canopée, la silhouette du Temple-pyramide se dessinait déjà plus nettement dans la brume dorée, comme une destination inévitable.
-
-
-IMAGE DU TEMPLE PYRAMIDE`
+Et au loin, au-dessus de la canopée, la silhouette du Temple-pyramide se dessinait déjà plus nettement dans la brume dorée, comme une destination inévitable.`
         },
+        { type: "image", src: "images/histoire/Templepyramide2.jpg" },
         {
             auteur: "Vio",
             texte: `Celes caressa le brachiosaure « ça a toujours été mes préférés. » Elle monta avec Dolios sur un des dino alors que Liam prenait le troisième. 
@@ -1003,12 +999,9 @@ L'un d'eux plongea, ses serres raclant le cuir épais du brontosaure de Liam dan
 Un second prédateur fondit sur Céles, le bec ouvert, prêt à déchirer la membrane de son bouclier. Liam projeta une impulsion de la Trame d'une précision chirurgicale, déviant la trajectoire de la bête de quelques centimètres sans même ralentir son propre rythme cardiaque.
 — « Accélérez ! » ordonna-t-il alors que l'air se remplissait de battements d'ailes et de cris carnassiers. « On est à découvert ! »
 
-Le Temple-pyramide était là, à quelques centaines de mètres, mais l'air était désormais saturé de battements d'ailes et de cris carnassiers. La balade venait de se transformer en course pour la survie.
-
-
-
-IMAGE VERS LE TEMPS DE LA VIE DINO`
+Le Temple-pyramide était là, à quelques centaines de mètres, mais l'air était désormais saturé de battements d'ailes et de cris carnassiers. La balade venait de se transformer en course pour la survie.`
         },
+        { type: "image", src: "images/histoire/Templepyramide.jpg" },
         {
             auteur: "Brice",
             texte: `Les chasseurs revenaient sans relâche vers le groupe. On sentit très bien qu’ils n’étaient pas les bienvenus. Ils  harcelaient sans relâche les brontosaures avec des griffures , des  cris puis ils remontaient pour recommencer. Ils cherchaient à fatiguer les brontosaures et leurs pas devenaient moins réguliers, leurs souffles plus lourds.
@@ -1079,6 +1072,7 @@ Derrière eux, dans la brume, le Serpent stellaire s’effaça lentement, comme 
 
 Ils piquèrent vers le brontosaure qui escortait Céles et Dolios.`
         },
+        { type: "image", src: "images/histoire/Templepyramide3.jpg" },
         {
             auteur: "Vio",
             texte: `Celes et Dolios levèrent la tête juste à temps pour voir le ptérodactyle qui fonçait sur eux . Dolios prit Celes et sauta du dos du Bronto juste à temps. Le ptérodactyle s’attaqua alors au Bronto bientôt imiter par les autres. 
@@ -1283,6 +1277,7 @@ Galathea ne répondit pas tout de suite. Elle regardait le géant pivoter, ses r
 
 — « On se disperse! Repris Galathea »`
         },
+        { type: "image", src: "images/histoire/Golemverre.jpg" },
         {
             auteur: "Vio",
             texte: `Celes et Dolios essayaient d’attaquer le géant de verre. Celes avec la glace, Dolios l’eau mais rien ne semblait fonctionner. 
@@ -1355,6 +1350,7 @@ Nyssara rouvrit les yeux, le souffle court, mais son regard était clair.
 
 — « A vous de jouer »dit Nyssara en regardant Celes et Dolios`
         },
+        { type: "image", src: "images/histoire/Golemglace.jpg" },
         {
             auteur: "Vio",
             texte: `Voyant le géant de verre essayer de s’en prendre à Liam . Dolios et Celes se mirent devant lui, les bras tendus. Dolios envoya de l’eau sur les pieds et chevilles du géant que Celes gela. 
@@ -1364,64 +1360,6 @@ Le géant était maintenant immobile devant eux grâce aux lianes et à la glace
 « Liam! ça ne va pas tenir très longtemps. Achève le vite! » cria Celes 
 
 « Celes et moi, On assure ta protection. » dit Dolios à Liam « tu peux y aller! »`
-        },
-        {
-            auteur: "Yann",
-            texte: `Le flux astral injecté par Nyssara fit briller le golem de glace d'une lueur spectrale, mais pour Liam, la sensation fut celle d'un moteur que l'on pousse en surrégime. La structure restait de la glace, et le Colosse de verre, lui, était une incarnation de la géométrie pure. Dans un fracas de cristal broyé, le protecteur du temple balaya l'air d'un revers de main circulaire. Le bras gauche du géant de glace explosa en mille morceaux, projetant des éclats givrés contre les parois du tombeau.
-
-Liam accusa le coup physiquement, sa poitrine le brûlant comme s'il venait de recevoir l'impact lui-même.
-
-— « Ta lumière ne change rien à la densité moléculaire, Nyssara ! » cracha-t-il entre ses dents, luttant pour maintenir l'équilibre de sa marionnette mutilée qui chancelait dangereusement.
-
-Le Colosse, bien que ralenti par les lianes de Galathea, continuait sa progression inexorable. La glace de Dolios et Céles craquait sous son poids titanesque. 
-
-Liam leva alors les yeux vers la voûte du Tombeau. Les cristaux muraux, virés au rouge sang, pulsaient d'une énergie instable. S'il ne pouvait pas briser le Colosse de face, il devait utiliser la masse de la structure elle-même pour l'écraser.
-
-— « Il est trop dense pour nous ! » hurla Liam à l'adresse du groupe. « Céles ! J'ai un plan, mais j'ai besoin de toi ! Élève le golem ! Crée-moi un escalier, une rampe, n'importe quoi pour qu'il puisse atteindre les cristaux du plafond ! On doit provoquer un effondrement contrôlé ! »
-
-Mais le Protecteur du Cœur ne lui laissa pas le temps de coordonner l'assaut. Analysant la voix et la gestuelle de Liam, le géant de verre comprit que l'Architecte était plus dangereux que le golem de glace. Il ignora soudainement le golem de glace et pivota son torse massif vers Liam.
-
-Ses yeux rouge sang s'illuminèrent d'une lueur meurtrière. Dans un rugissement de métal et de cristal, le Colosse arma son bras droit, une lame de verre de trois mètres de long, et l'envoya avec une vitesse foudroyante en plein vers le cœur de Liam, désormais totalement à découvert.
-
-— « Céles ! AIDE MOI ! »`
-        },
-        {
-            auteur: "Vio",
-            texte: `Celes entendit le cri de Liam . Elle et Dolios se tenait toujours devant lui. Elle savait que la glace ne pourrait pas retenir la lame, que cette dernière passerai à travers comme dans du beurre. 
-
-Mais elle savait que si elle ne faisait rien. Elle perdrait son meilleur ami et l’homme qu’elle aimait . Alors elle ne réfléchit pas. Elle envoya deux grandes boules de neiges qui écartèrent Liam et Dolios de la trajectoire de la lame. 
-
-Elle puisa ensuite dans son énergie et sa force pour envoyer un jet de vent glacé digne d’un ouragan sur la lame la faisant ralentir de manière importante. 
-
-La lame se dirigeait toujours lentement vers elle et elle savait que si elle lâchait elle mourrait. Alors elle puisa encore plus dans son énergie et en laissant échapper un hurlement elle intensifia encore le vent. Celui ci fit si violent que la lame dévia de sa trajectoire et se planta dans la paroi. 
-
-Elle arrêta son jet de tempête de neige et tendit le bras sur le coté . Elle utilisa ses dernières forces pour créer l’escalier nécessaire pour atteindre les cristaux sur la paroi et qu’il soit assez solide pour que le géant tienne dessus. 
-
-Elle s’écroula ensuite à genoux à bout de force, ayant tout donné pour sauver Liam et Dolios.`
-        },
-        {
-            auteur: "Brice",
-            texte: `L'escalier de glace de Céles étincelait dans la pénombre du temple, mais sa structure translucide craquait déjà sous la pression ambiante. Galathea sut immédiatement que la glace seule ne supporterait jamais le poids titanesque du Colosse.
-Tandis que Céles s'effondrait, à bout de souffle
-
-— « Beau travail, Céles, je prends le relais ! » cria-t-elle.
-
-Galathea frappa le sol avec ses paumes et  puisa dans l'énergie tellurique du temple. De robustes racines de bois de fer et d'épaisses lianes épineuses jaillirent . Les végétaux s'enroulèrent autour des piliers et des marches de glace créés par Céles. La nature et la glace fusionnèrent en un alliage d'une solidité redoutable, transformant la rampe fragile en une structure massive, prête à supporter l'ascension du géant vers le plafond.
-La voie étant sécurisée, Galathea se précipita immédiatement vers Céles. Elle s'agenouilla près de son amie, dont le corps tremblait violemment à cause de l'épuisement magique. D'une de ses sacoches, Galathea sortit une petite fiole incrustée de motifs floraux. À l'intérieur tourbillonnait un liquide d'un rose éclatant.
-
-— « Hé, reste avec nous », murmura Galathea d'une voix douce mais ferme, soutenant la nuque de Céles.
-- « Bois ça. C'est un élixir distillé à partir des roses de Limphea. Ça va réchauffer ton cœur et restaurer ton énergie . »
-
-Dès que les premières gouttes parfumées touchèrent les lèvres de Céles, une douce aura rosée enveloppa l’enveloppa, chassant le froid mortel qui rongeait ses veines.
-Pendant ce temps, Nyssara n'avait pas quitté le champ de bataille des yeux. Le Colosse de verre, bien que sa lame soit plantée dans le mur à cause de la tempête de Céles, se redressait déjà, furieux.
-
-Nyssara courut vers Liam, qui était encore au sol, le souffle court après avoir vu la mort passer de si près. Elle se plaça fermement entre l'Architecte et le géant de cristal.
-
-Ses yeux s'illuminèrent d'un éclat violet intense. Elle leva les bras et invoqua la puissance du cosmos. Une barrière astrale se déploya en dôme autour de Liam, Dolios et d'elle. Le champ de force pulsait de constellations scintillantes et de nébuleuses miniatures, créant un bouclier d'énergie pure à la densité stellaire. Toute approche du Colosse se heurterait désormais à la puissance absolue des étoiles.
-
-Le Colosse de verre s’approcha du dôme tentant de le détruire mais Nyssara le maintenait fortement, luttant contre le géant , l’empêchant de s’en prendre à Liam et Dolios . Elle solidifia les parois pour ne pas flancher .
-
-« À toi de jouer Liam » !!`
         },
         {
             auteur: "Yann",
@@ -1450,12 +1388,9 @@ Liam ne s'arrêta pas. Il ne jeta même pas un regard au gardien vaincu. Les yeu
 
 - ça va les amis ? vous allez bien ? demanda Liam au reste du groupe, les voyants se relever, tous sains et sauf, la menace du géant enfin écartée. Les yeux de Liam revinrent à la normale. 
 
-Liam remarqua alors quelque chose... quelque chose de différent et ... d'inattendu. Il franchit la brèche et s'arrêta net. Au loin, le monde caché qu'ils avaient découvert s'était métamorphosé en un paysage de cauchemar. La végétation luxuriante, les cristaux autrefois paisibles, les animaux vivants en otarcie, les lacs d'eau d'un bleu presque transparent... tout était désormais baigné d'une lueur écarlate menaçante. L'air était devenu lourd, chargé d'une hostilité nouvelle. Une partie des dinosaures avaient disparus et d'autres avaient fait leur apparitions, bien plus menaçants. La biosphère, privée de son régulateur, semblait se réveiller pour réclamer son dû.
-
-
-
-IMAGE DE TEMPLE DE LA VIE ROUGE`
+Liam remarqua alors quelque chose... quelque chose de différent et ... d'inattendu. Il franchit la brèche et s'arrêta net. Au loin, le monde caché qu'ils avaient découvert s'était métamorphosé en un paysage de cauchemar. La végétation luxuriante, les cristaux autrefois paisibles, les animaux vivants en otarcie, les lacs d'eau d'un bleu presque transparent... tout était désormais baigné d'une lueur écarlate menaçante. L'air était devenu lourd, chargé d'une hostilité nouvelle. Une partie des dinosaures avaient disparus et d'autres avaient fait leur apparitions, bien plus menaçants. La biosphère, privée de son régulateur, semblait se réveiller pour réclamer son dû.`
         },
+        { type: "image", src: "images/histoire/Templerouge.jpg" },
         {
             auteur: "Vio",
             texte: `Dolios regarda choqué le changement de ce monde .
@@ -1508,12 +1443,9 @@ La technologie terrienne ne le permettait pas encore... Mais il n'était pas sur
 
 Liam se concentra sur un point de l'espace, dans le ciel, à quelques mètres au dessus de lui puis imagina une faille, une faille qui se dupliquait en temps réel et de manière totalement identique à l'extérieur de la montagne, là où le dragon de Celes les attendait. D'un geste simple et rapide de deux doigts, il dechira l'espace et fit augmenter la taille de cette faille de plusieurs mètres. A présent les deux failles, grandes de plus de dix mètres de long et tout aussi large, pouvait permettre le passage du dragon de Celes.
 
-- Celes, appelle le !
-
-
-
-IMAGE DE LA FAILLE DANS LE CIEL`
+- Celes, appelle le !`
         },
+        { type: "image", src: "images/galerie/Scene15.jpg" },
         {
             auteur: "Vio",
             texte: `Celes regarda impressionnée la faille . 
@@ -1587,6 +1519,7 @@ C'est alors que Nyssara elle tira une carte de son jeu de tarot astral invoquant
 
 Des ombres se dirigèrent alors vers les autres membres du groupe .`
         },
+        { type: "image", src: "images/histoire/Dino1.jpg" },
         {
             auteur: "Vio",
             texte: `Dolios se tient prêt à combattre ces créatures de l’ombre . 
@@ -1629,6 +1562,7 @@ Celes hocha la tête , séchant ses dernières larmes .
 
 Nos héros remontèrent sur le bateau qui s’envola suivi de près par le dragon. Ils arrivèrent à la cité et descendit la passerelle pour poser pied à terre.`
         },
+        { type: "image", src: "images/histoire/Calins.jpg" },
         {
             auteur: "Yann",
             texte: `Le retour à Terraria se fit dans une atmosphère de soulagement partagé. Avant de quitter le navire, Liam prit le temps de remercier chacun de ses compagnons. Il n'oubliait pas que sans le froid de Céles, l'eau de Dolios, les astres de Nyssara ou la force de Galathea, le Cœur de Verre ne serait pas entre ses mains. Ses mots furent sincères et calmes, marquant la fin d'une expédition périlleuse. Liam posa le pied sur une dalle de la cité, soulagé. Il allait enfin pouvoir redonner réellement vie à son Thayri.
