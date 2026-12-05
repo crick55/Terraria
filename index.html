@@ -498,7 +498,7 @@
             line-height: 1.68;
             white-space: pre-line;
         }
-        
+
         .auteur-badge {
             display: inline-block;
             padding: 3px 10px;
@@ -509,7 +509,7 @@
             background: rgba(255, 255, 255, 0.08);
             border: 1px solid rgba(255, 255, 255, 0.14);
         }
-        
+
         /* Couleurs par auteur (prénom + texte) */
         .author-yann {
             color: #f87171; /* Rouge lumineux */
@@ -624,7 +624,7 @@
             <div id="modalBody"></div>
         </div>
     </div>
-<div class="quick-card-overlay" id="quickCardModal" onclick="closeQuickCard()">
+    <div class="quick-card-overlay" id="quickCardModal" onclick="closeQuickCard()">
         <div class="quick-card-box" onclick="event.stopPropagation()">
             <button class="modal-close" onclick="closeQuickCard()">✕</button>
             <div id="quickCardBody"></div>
@@ -632,24 +632,24 @@
     </div>
     <script src="donnees.js"></script>
     <!-- Initialisation des chapitres -->
-<script src="chapitres.js"></script>
+    <script src="chapitres.js"></script>
 
-<!-- Acte I -->
-<script src="chapitres/acte1/ch0_prologue.js"></script>
-<script src="chapitres/acte1/ch1_arrivee_terraria.js"></script>
-<script src="chapitres/acte1/ch2_tour_nuage.js"></script>
-<script src="chapitres/acte1/ch3_royaume_glaces.js"></script>
-<script src="chapitres/acte1/ch4_esprit_timio.js"></script>
-<script src="chapitres/acte1/ch5_grand_maitre.js"></script>
-<script src="chapitres/acte1/ch6_voix_chacun.js"></script>
-<script src="chapitres/acte1/ch7_nouvelle_ere.js"></script>
-<script src="chapitres/acte1/ch8_coeur_thayri.js"></script>
+    <!-- Acte I -->
+    <script src="chapitres/acte1/ch0_prologue.js"></script>
+    <script src="chapitres/acte1/ch1_arrivee_terraria.js"></script>
+    <script src="chapitres/acte1/ch2_tour_nuage.js"></script>
+    <script src="chapitres/acte1/ch3_royaume_glaces.js"></script>
+    <script src="chapitres/acte1/ch4_esprit_timio.js"></script>
+    <script src="chapitres/acte1/ch5_grand_maitre.js"></script>
+    <script src="chapitres/acte1/ch6_voix_chacun.js"></script>
+    <script src="chapitres/acte1/ch7_nouvelle_ere.js"></script>
+    <script src="chapitres/acte1/ch8_coeur_thayri.js"></script>
 
-<!-- Acte II -->
-<script src="chapitres/acte2/ch1_observatoire.js"></script>
-<script src="chapitres/acte2/ch2_savoirs.js"></script>
-<script src="chapitres/acte2/ch3_domaine_asher.js"></script>
-   <script>
+    <!-- Acte II -->
+    <script src="chapitres/acte2/ch1_observatoire.js"></script>
+    <script src="chapitres/acte2/ch2_savoirs.js"></script>
+    <script src="chapitres/acte2/ch3_domaine_asher.js"></script>
+    <script>
         let currentTab = localStorage.getItem('terraria_active_tab') || 'personnages';
         let searchQuery = '';
 
@@ -663,9 +663,9 @@
         }
 
         // Index des mots-clés cliquables du Codex (personnages, lieux, faune, objets)
-     let CODEX_INDEX = [];
+        let CODEX_INDEX = [];
 
-          function escapeRegExp(str) {
+        function escapeRegExp(str) {
             return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         }
 
@@ -803,11 +803,11 @@
             } else {
                 previewText = item.sousTitre || item.description || '';
             }
-            
+
             const authorBadge = item.auteur
                 ? `<span class="${getAuthorClass(item.auteur)}" style="font-weight: 600;"> • ${item.auteur}</span>`
                 : '';
-            
+
             card.innerHTML = `
                 ${visual}
                 <div class="item-info">
@@ -1064,24 +1064,24 @@
                 content.className = 'tree-content';
 
                 acts[actName].forEach(chap => {
-    const globalIndex = allChapters.indexOf(chap);
-    const card = document.createElement('div');
-    card.className = 'item-card';
-    card.onclick = () => openChapterModal(globalIndex);
+                    const globalIndex = allChapters.indexOf(chap);
+                    const card = document.createElement('div');
+                    card.className = 'item-card';
+                    card.onclick = () => openChapterModal(globalIndex);
 
-    const titreAffiche = chap.numero === 0
-        ? chap.titre
-        : `Chapitre ${chap.numero} : ${chap.titre}`;
+                    const titreAffiche = chap.numero === 0
+                        ? chap.titre
+                        : `Chapitre ${chap.numero} : ${chap.titre}`;
 
-    card.innerHTML = `
-        <div class="avatar-placeholder">${chap.numero || '#'}</div>
-        <div class="item-info">
-            <div class="item-title">${titreAffiche}</div>
-            <div class="item-sub">${chap.sousTitre || chap.acte}</div>
-        </div>
-    `;
-    content.appendChild(card);
-});
+                    card.innerHTML = `
+                        <div class="avatar-placeholder">${chap.numero || '#'}</div>
+                        <div class="item-info">
+                            <div class="item-title">${titreAffiche}</div>
+                            <div class="item-sub">${chap.sousTitre || chap.acte}</div>
+                        </div>
+                    `;
+                    content.appendChild(card);
+                });
 
                 groupDiv.appendChild(header);
                 groupDiv.appendChild(content);
@@ -1098,7 +1098,7 @@
             return 'author-default';
         }
 
-// 1. Construction de l'index des mots-clés du Codex
+        // 1. Construction de l'index des mots-clés du Codex
         (function buildCodexIndex() {
             const categories = ['personnages', 'lieux', 'faune', 'objets'];
             const seenTerms = new Set();
@@ -1169,29 +1169,44 @@
                 }
             });
         })();
-       
+
         function goToApparition(chapNumero, texteRecherche) {
             const allChapters = (typeof CHAPITRES_DATA !== 'undefined' ? CHAPITRES_DATA : []);
-            const chapIndex = allChapters.findIndex(c => c.numero === chapNumero);
+            let chapIndex = -1;
+            let postIndex = -1;
+
+            // 1. Recherche globale sur l'ensemble des chapitres si un texte de recherche est fourni
+            if (texteRecherche) {
+                const normQuery = normalizeText(texteRecherche);
+                for (let i = 0; i < allChapters.length; i++) {
+                    const idx = (allChapters[i].contenu || []).findIndex(b =>
+                        normalizeText(b.texte || '').includes(normQuery)
+                    );
+                    if (idx !== -1) {
+                        chapIndex = i;
+                        postIndex = idx;
+                        break;
+                    }
+                }
+            }
+
+            // 2. Fallback sur le numéro de chapitre si rien n'a été trouvé par le texte
+            if (chapIndex === -1) {
+                chapIndex = allChapters.findIndex(c => c.numero === chapNumero);
+            }
             if (chapIndex === -1) return;
 
             openChapterModal(chapIndex);
 
-            if (texteRecherche) {
-                const chap = allChapters[chapIndex];
-                const postIndex = (chap.contenu || []).findIndex(b =>
-                    normalizeText(b.texte || '').includes(normalizeText(texteRecherche))
-                );
-                if (postIndex !== -1) {
-                    setTimeout(() => {
-                        const target = document.getElementById(`post-${postIndex}`);
-                        if (target) {
-                            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                            target.classList.add('highlight-post');
-                            setTimeout(() => target.classList.remove('highlight-post'), 2500);
-                        }
-                    }, 100);
-                }
+            if (postIndex !== -1) {
+                setTimeout(() => {
+                    const target = document.getElementById(`post-${postIndex}`);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        target.classList.add('highlight-post');
+                        setTimeout(() => target.classList.remove('highlight-post'), 2500);
+                    }
+                }, 100);
             }
         }
 
@@ -1335,9 +1350,24 @@
                 html += `<div class="modal-section"><h4>Particularités</h4><p>${linkifyCodexTerms(item.details, item.nom)}</p></div>`;
             }
             if (item.apparition) {
-                const labelChap = item.apparition.chapitre === 0
+                const allChapters = (typeof CHAPITRES_DATA !== 'undefined' ? CHAPITRES_DATA : []);
+                let matchedChap = null;
+
+                if (item.apparition.recherche) {
+                    const normQuery = normalizeText(item.apparition.recherche);
+                    matchedChap = allChapters.find(c =>
+                        (c.contenu || []).some(b => normalizeText(b.texte || '').includes(normQuery))
+                    );
+                }
+                if (!matchedChap) {
+                    matchedChap = allChapters.find(c => c.numero === item.apparition.chapitre);
+                }
+
+                const chapNum = matchedChap ? matchedChap.numero : item.apparition.chapitre;
+                const actPrefix = matchedChap && matchedChap.acte ? `${matchedChap.acte} • ` : '';
+                const labelChap = chapNum === 0
                     ? 'Prologue'
-                    : `Chapitre ${item.apparition.chapitre}`;
+                    : `${actPrefix}Chapitre ${chapNum}`;
                 const texteRecherche = (item.apparition.recherche || '').replace(/'/g, "\\'");
                 html += `
                     <div class="modal-section">
