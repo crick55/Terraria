@@ -140,7 +140,7 @@ La place de Terraria s’animait maintenant pleinement.
 Des enfants couraient autour de la fontaine.Des marchands ouvraient leurs échoppes.
 La vie reprenait.
 
-— « On dirait qu’il nous attend. »
+— « On dirait qu’il nous attend. »"`
 
         },
         {
