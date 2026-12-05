@@ -102,6 +102,8 @@ Dans un éclat de lumière douce, les deux tourterelles s’élevèrent dans le 
             type: "image",
             src: "images/histoire/Astrogalathea.jpg",
         },
+     ]
+    },
         {
             type: "texte",
             auteur: "Vio",
