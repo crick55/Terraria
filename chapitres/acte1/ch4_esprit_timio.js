@@ -848,7 +848,6 @@ Un corbeau descendit des hauteurs et se posa sur une branche au-dessus d’eux. 
         }
     ]
 },
-        },
         {
             auteur: "Vio",
             texte: `« Génial ! » dit Celès. « J’avais dit les Bisounours, pas Walking Dead ! Et j’imagine qu’on ne peut pas espérer que Daryl vienne nous aider. »
