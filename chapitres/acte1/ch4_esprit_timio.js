@@ -1238,8 +1238,12 @@ Alors Timio, Celès, est-ce que je peux vous prendre tous les deux dans mes bras
             auteur: "Yann",
             texte: `Timio prit le bras que Galathea lui tendait et le serra très fort. Et alors qu'il se sentait enfin libéré, un sifflement strident deux tons retentit encore…`,
             media: [
-                { type: "audio", src: "AUDIO SIFFLEMENT NEGAN", legende: "" }
-            ]
+        {
+            type: "audio",
+            src: "images/histoire/Le sifflement.mp3",
+            }
+    ]
+},
         },
         {
             auteur: "Yann",
@@ -1268,9 +1272,12 @@ Le faux Negan, le jumeau de Timio, marqua une pause puis reprit :
 
 Le jumeau commença à siffler cette mélodie en deux tons, faisant les cent pas devant le groupe. La tension était si forte que Timio croyait que l'air allait s'enflammer.`,
             media: [
-                { type: "audio", src: "AUDIO SIFFLEMENT NEGAN 2", legende: "" }
-            ]
-        },
+        {
+            type: "audio",
+            src: "images/histoire/Sifflement 2.mp3",
+            }
+    ]
+},
         {
             auteur: "Yann",
             texte: `— « Je ne peux pas repartir sans un paiement, Liam. C'est la règle. Une vie pour une vie. Ou peut-être plusieurs… puisque tu sembles tant tenir à ton petit secret. »
