@@ -151,7 +151,7 @@ const CODEX_DATA = {
             aptitudes: "Combat à la garde, courage et abnégation",
             infosComplementaires: "Père de Kael. Il travaillait aux forges inférieures et s'est sacrifié seul face aux machines arachnéennes du Grand Maître pour protéger son fils et ouvrir un passage à Liam. Une maison d'accueil porte désormais son nom : La Demeure d'Arden.",
             etat: "Mort",
-            apparition: { chapitre: 7, recherche: "reposait le corps d'un garde de la cité" }
+            apparition: { chapitre: 6, recherche: "Arden" }
         },
         {
             nom: "Asher",
