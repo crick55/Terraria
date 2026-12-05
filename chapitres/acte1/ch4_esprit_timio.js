@@ -299,9 +299,12 @@ La multitude de morceaux de ballons rouges leur masqua la vue pendant encore que
 Timio s'approcha de Celès qui semblait vraiment mal à l'aise.
 — Ça va, Celès ? Qu'est-ce qu'il se passe ? On dirait que tu avais déjà vu cette chose aux yeux jaunes…`,
             media: [
-                { type: "image", src: "IMAGE DES YEUX JAUNES", legende: "" }
-            ]
-        },
+            {
+            type: "image",
+            src: "images/galerie/Scene5.jpg",
+            },
+    ]
+},
         {
             auteur: "Vio",
             texte: `Celès était figée. Tout son corps tremblait et une larme de peur coulait sur sa joue.
@@ -344,10 +347,13 @@ Le clown jeta Caleb et se tourna vers Celès : « Et maintenant, c’est ton tou
 Celès repoussa la main de Galathea et courut en hurlant, mais fut très vite stoppée par un mur. Elle frappa le mur de ses mains, désespérée : « Non, non, laissez-moi sortir. Dolios !!!!! »
 
 Mais elle était piégée. Elle se laissa tomber au sol, pleurant et criant de terreur, tremblante comme une feuille, totalement pétrifiée de peur alors que le clown se rapprochait de plus en plus d’elle.`,
-            media: [
-                { type: "image", src: "IMAGE DU CLOWN ET DE LA FILLE", legende: "" }
-            ]
-        },
+             media: [
+            {
+            type: "image",
+            src: "images/histoire/Clownceles.jpg",
+            },
+    ]
+},
         {
             auteur: "Yann",
             texte: `Timio sentit l'adrénaline effacer la peur. Voir Celès ainsi, recroquevillée et brisée, balaya toute hésitation. Ce n'était pas juste un cauchemar, c'était un piège, et il refusait de voir son amie se faire dévorer sous ses yeux.
