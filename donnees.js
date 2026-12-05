@@ -554,7 +554,7 @@ const CODEX_DATA = {
             aptitudes: "Observation céleste, connaissance d'un royaume scellé et du sanctuaire de l'Observatoire.",
             infosComplementaires: "Attend Nyssara à l'Observatoire des Constellations. Il affirme s'être échappé il y a longtemps d'un royaume scellé gouverné par un maître de la nuit, l'oriente vers le sanctuaire souterrain et le grimoire, et l'encourage à se préparer avant qu'une menace n'atteigne Terraria.",
             etat: "Vivant",
-            apparition: { chapitre: 1, recherche: "gardien de l'observatoire" }
+            apparition: { chapitre: 1, recherche: "Le gardien marqua une pause" }
         },
         {
             nom: "Zayne",
