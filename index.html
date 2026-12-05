@@ -831,7 +831,7 @@
                 ${etatBadge}
                 ${auteurBadge}
                 <h3 style="margin: 4px 0 8px 0; font-size: 1.2rem;">${foundItem.nom}</h3>
-                ${foundItem.image ? `<img src="${foundItem.image}" class="modal-img" style="max-height: 220px;" alt="${foundItem.nom}">` : ''}
+                ${foundItem.image ? `<img src="${foundItem.image}" class="modal-img" style="max-height: 220px;" alt="${foundItem.nom}" onclick="event.stopPropagation(); openImageLightbox(this.src, '${safeNom}')">` : ''}
                 ${foundItem.age && foundItem.age !== 'À compléter' ? `<p style="font-size: 0.85rem; color: var(--text-muted); margin: 4px 0 8px 0;">Âge : ${foundItem.age}</p>` : ''}
                 ${resume ? `<p style="font-size: 0.92rem; margin: 0 0 8px 0;">${resume}</p>` : ''}
                 ${infos ? `<p style="font-size: 0.88rem; color: var(--text-muted); margin: 0 0 12px 0;">${infos}</p>` : ''}
@@ -1442,7 +1442,8 @@
                 } else if (mediaItem.type === 'video' || src.endsWith('.mp4')) {
                     mediaTag = `<video src="${src}" controls loop playsinline></video>`;
                 } else {
-                    mediaTag = `<img src="${src}" alt="${mediaItem.legende || chap.titre}">`;
+                    const safeLegend = (mediaItem.legende || chap.titre || '').replace(/'/g, "\\'");
+                    mediaTag = `<img src="${src}" alt="${mediaItem.legende || chap.titre}" onclick="event.stopPropagation(); openImageLightbox(this.src, '${safeLegend}')">`;
                 }
                 return `
                     <div class="chapter-figure">
@@ -1558,12 +1559,14 @@
                 ? `<span class="auteur-badge ${getAuthorClass(item.auteur)}">Joué par ${item.auteur}</span>`
                 : '';
 
+            const safeNom = (item.nom || '').replace(/'/g, "\\'");
+
             let html = `
                 ${item.categorie ? `<span class="modal-tag">${item.categorie}</span>` : ''}
                 ${etatBadge}
                 ${auteurBadge}
                 <h2 style="margin: 4px 0 8px 0;">${item.nom}</h2>
-                ${item.image ? `<img src="${item.image}" class="modal-img" alt="${item.nom}">` : ''}
+                ${item.image ? `<img src="${item.image}" class="modal-img" alt="${item.nom}" onclick="event.stopPropagation(); openImageLightbox(this.src, '${safeNom}')">` : ''}
             `;
 
             if (item.age) {
@@ -1632,7 +1635,7 @@
 
             const mediaHtml = src.endsWith('.mp4')
                 ? `<video src="${src}" class="modal-img" style="max-height: 75vh; margin: 0;" controls autoplay loop playsinline></video>`
-                : `<img src="${src}" class="modal-img" style="max-height: 75vh; margin: 0;">`;
+                : `<img src="${src}" class="modal-img" style="max-height: 75vh; margin: 0;" onclick="event.stopPropagation(); openImageLightbox(this.src)">`;
 
             body.innerHTML = `
                 <div style="position: relative; display: flex; align-items: center; justify-content: center;">
