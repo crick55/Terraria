@@ -100,8 +100,7 @@ Dans un éclat de lumière douce, les deux tourterelles s’élevèrent dans le 
         },
         {
             type: "image",
-            src: "images/histoire/Tourterelles.jpg",
-            legende: "Les deux tourterelles de lumière envoyées par Galathea"
+            src: "images/histoire/Astrogalathea.jpg",
         },
         {
             type: "texte",
