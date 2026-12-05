@@ -680,6 +680,34 @@
                 .replace(/[\u0300-\u036f]/g, '');
         }
 
+        function isWordBoundaryChar(ch) {
+            return ch ? /[\p{L}\p{N}]/u.test(ch) : false;
+        }
+
+        function textContainsQuery(text, query) {
+            const normText = normalizeText(text);
+            const normQuery = normalizeText(query);
+            if (!normText || !normQuery) return false;
+
+            const startsWithWord = isWordBoundaryChar(normQuery[0]);
+            const endsWithWord = isWordBoundaryChar(normQuery[normQuery.length - 1]);
+
+            let idx = normText.indexOf(normQuery);
+            while (idx !== -1) {
+                const beforeChar = idx > 0 ? normText[idx - 1] : '';
+                const afterChar = idx + normQuery.length < normText.length
+                    ? normText[idx + normQuery.length]
+                    : '';
+
+                const validStart = !startsWithWord || !isWordBoundaryChar(beforeChar);
+                const validEnd = !endsWithWord || !isWordBoundaryChar(afterChar);
+
+                if (validStart && validEnd) return true;
+                idx = normText.indexOf(normQuery, idx + 1);
+            }
+            return false;
+        }
+
         // Index des mots-clés cliquables du Codex (personnages, lieux, faune, objets)
         let CODEX_INDEX = [];
 
@@ -1217,14 +1245,29 @@
                 .map(ch => normalizeText(ch))
                 .join('');
 
-            // On récupère toutes les plages (début, fin) dans le texte normalisé global
+            const startsWithWord = isWordBoundaryChar(normQuery[0]);
+            const endsWithWord = isWordBoundaryChar(normQuery[normQuery.length - 1]);
+
+            // On récupère toutes les plages (début, fin) dans le texte normalisé global en respectant les limites de mots
             const matches = [];
             let pos = 0;
             let idx = fullNormText.indexOf(normQuery, pos);
 
             while (idx !== -1) {
-                matches.push({ start: idx, end: idx + normQuery.length });
-                pos = idx + normQuery.length;
+                const beforeChar = idx > 0 ? fullNormText[idx - 1] : '';
+                const afterChar = idx + normQuery.length < fullNormText.length
+                    ? fullNormText[idx + normQuery.length]
+                    : '';
+
+                const validStart = !startsWithWord || !isWordBoundaryChar(beforeChar);
+                const validEnd = !endsWithWord || !isWordBoundaryChar(afterChar);
+
+                if (validStart && validEnd) {
+                    matches.push({ start: idx, end: idx + normQuery.length });
+                    pos = idx + normQuery.length;
+                } else {
+                    pos = idx + 1;
+                }
                 idx = fullNormText.indexOf(normQuery, pos);
             }
 
@@ -1291,10 +1334,9 @@
 
             // 1. Recherche globale sur l'ensemble des chapitres si un texte de recherche est fourni
             if (texteRecherche) {
-                const normQuery = normalizeText(texteRecherche);
                 for (let i = 0; i < allChapters.length; i++) {
                     const idx = (allChapters[i].contenu || []).findIndex(b =>
-                        normalizeText(b.texte || '').includes(normQuery)
+                        textContainsQuery(b.texte || '', texteRecherche)
                     );
                     if (idx !== -1) {
                         chapIndex = i;
@@ -1482,9 +1524,8 @@
                 let matchedChap = null;
 
                 if (item.apparition.recherche) {
-                    const normQuery = normalizeText(item.apparition.recherche);
                     matchedChap = allChapters.find(c =>
-                        (c.contenu || []).some(b => normalizeText(b.texte || '').includes(normQuery))
+                        (c.contenu || []).some(b => textContainsQuery(b.texte || '', item.apparition.recherche))
                     );
                 }
                 if (!matchedChap) {
