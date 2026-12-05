@@ -1185,7 +1185,8 @@
         function highlightTermInElement(container, query) {
             if (!container || !query) return null;
 
-            const normQuery = normalizeText(query);
+            const cleanQuery = String(query).trim();
+            const normQuery = normalizeText(cleanQuery);
             if (!normQuery) return null;
 
             const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
@@ -1194,7 +1195,7 @@
 
             while ((currentNode = walker.nextNode())) {
                 if (!currentNode.nodeValue || !currentNode.nodeValue.trim()) continue;
-                if (currentNode.parentElement && currentNode.parentElement.closest('.highlight-term')) continue;
+                if (currentNode.parentElement && currentNode.parentElement.closest('mark.highlight-term')) continue;
                 textNodes.push(currentNode);
             }
 
@@ -1203,33 +1204,45 @@
             textNodes.forEach(node => {
                 const rawText = node.nodeValue;
                 const normText = normalizeText(rawText);
-                let searchPos = 0;
-                let matchIndex = normText.indexOf(normQuery, searchPos);
+                if (!normText.includes(normQuery)) return;
 
-                if (matchIndex === -1) return;
+                // Trouver toutes les correspondances exactes dans rawText via une expression régulière tolérante aux accents
+                const escaped = escapeRegExp(cleanQuery)
+                    .replace(/[aàâä]/gi, '[aàâäAÀÂÄ]')
+                    .replace(/[eéèêë]/gi, '[eéèêëEÉÈÊË]')
+                    .replace(/[iîï]/gi, '[iîïIÎÏ]')
+                    .replace(/[oôö]/gi, '[oôöOÔÖ]')
+                    .replace(/[uùûü]/gi, '[uùûüUÙÛÜ]')
+                    .replace(/[cç]/gi, '[cçCÇ]')
+                    .replace(/['’]/g, "['’]");
 
+                const regex = new RegExp(escaped, 'gi');
+                let lastIndex = 0;
+                let match;
+                let hasMatch = false;
                 const fragment = document.createDocumentFragment();
 
-                while (matchIndex !== -1) {
-                    if (matchIndex > searchPos) {
-                        fragment.appendChild(document.createTextNode(rawText.slice(searchPos, matchIndex)));
+                while ((match = regex.exec(rawText)) !== null) {
+                    hasMatch = true;
+                    if (match.index > lastIndex) {
+                        fragment.appendChild(document.createTextNode(rawText.slice(lastIndex, match.index)));
                     }
 
                     const mark = document.createElement('mark');
                     mark.className = 'highlight-term';
-                    mark.textContent = rawText.slice(matchIndex, matchIndex + normQuery.length);
+                    mark.textContent = match[0];
                     if (!firstMark) firstMark = mark;
                     fragment.appendChild(mark);
 
-                    searchPos = matchIndex + normQuery.length;
-                    matchIndex = normText.indexOf(normQuery, searchPos);
+                    lastIndex = match.index + match[0].length;
                 }
 
-                if (searchPos < rawText.length) {
-                    fragment.appendChild(document.createTextNode(rawText.slice(searchPos)));
+                if (hasMatch) {
+                    if (lastIndex < rawText.length) {
+                        fragment.appendChild(document.createTextNode(rawText.slice(lastIndex)));
+                    }
+                    node.parentNode.replaceChild(fragment, node);
                 }
-
-                node.parentNode.replaceChild(fragment, node);
             });
 
             return firstMark;
