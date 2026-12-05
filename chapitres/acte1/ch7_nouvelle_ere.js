@@ -98,8 +98,8 @@ Sans cérémonie, Galathea releva ses manches. Elle aida à porter des planches,
 Les gens murmuraient son nom avec respect, mais elle répondait simplement par des sourires.
 
 Parce que pour la première fois, Terraria n’était plus une ville divisée.`
-            // image: "images/histoire/GalatheaCite.jpg"
         },
+        { type: "image", src: "images/histoire/GalatheaCite.jpg" },
         {
             auteur: "Vio",
             texte: `Celes et Dolios applaudirent eux aussi le discours de Thayri.
@@ -133,8 +133,8 @@ Celes et Dolios se mirent au travail, préparant les marinades dans lesquelles l
 Le cuisinier et Celes hochèrent la tête. Même avec l’équipe du cuisinier, il restait beaucoup à faire et les gâteaux devaient reposer la nuit pour bien prendre. Le visage de Celes s’illumina : « Je sais exactement qui va nous aider », dit-elle avant de sortir. Elle se rendit dans la cour où une dizaine d’enfants jouaient.
 
 Elle s’avança vers eux : « On aurait besoin d’aide en cuisine pour faire des gâteaux. Bien sûr tous ceux qui aideront auront le droit de lécher les bols pleins de chocolat », dit-elle. Les dix enfants coururent vers Celes qui sourit. Elle les mena vers la cuisine. Dolios et Celes menaient cette jeune équipe dans la joie et la bonne humeur. Grâce à l’aide des enfants, la préparation des gâteaux fut rapide et bientôt tous les enfants raclaient les bords des plats avec leurs doigts pour manger les restes de chocolat sous les yeux attendris de Dolios et Celes.`
-            // image: "images/histoire/EnfantsCuisine.jpg"
         },
+        { type: "image", src: "images/histoire/Enfantscuisine.jpg" },
         {
             auteur: "Yann",
             texte: `Le soleil de 14h baignait Terraria d'une lumière éclatante, mais ce n'était plus la clarté crue et oppressante d'autrefois. C'était une lumière d'espoir. Liam marchait dans les rues, Kael trottant à ses côtés, sa petite main fermement ancrée dans la sienne. L'enfant ne quittait pas le Gardien du regard, comme s'il craignait que le rêve ne s'évapore au premier clignement de paupières.
@@ -279,6 +279,7 @@ Kael hocha la tête. Celes sourit, s’assit sur le lit et prit le petit garçon
 
 Celes commença à raconter sa rencontre avec Liam, comment ils jouaient ensemble sur Terre, comment ils avaient sauvé un chat coincé dans un arbre, comment ils avaient atterri ici. Elle enchaînait les souvenirs jusqu’à ce que Dolios lui fasse un signe discret et lui désigne l’enfant d’un signe de tête. Kael s’était endormi dans ses bras, sa petite main tenant celle de Celes. Cette dernière le regarda tendrement pendant que Dolios prit une couverture et en couvrit le petit garçon. Il s’installa de nouveau à côté de Celes, passa un bras autour de ses épaules et tous les deux regardèrent Kael dormir paisiblement dans les bras de Celes.`
         },
+        { type: "image", src: "images/histoire/kaelepaule.jpg" },
         {
             auteur: "Yann",
             texte: `Le crépuscule enveloppait Terraria d'un manteau de velours indigo. Liam marchait d'un pas lourd mais satisfait, ses muscles encore endoloris par l'effort de l'après-midi. Sous son bras, le cuir froid du Registre des Règlements de la Cité lui rappelait la tâche symbolique qui l'attendait le lendemain. Mais pour l'instant, une seule pensée occupait son esprit : Kael.
@@ -328,8 +329,8 @@ Liam prit la main de lumière dans la sienne, fermant les yeux pour savourer cet
 — « Je sais, Liam. Je le sens. Dors maintenant, mon Gardien. Demain, le monde verra enfin l'homme que j'aime à l'œuvre. »
 
 Liam finit par s'allonger aux côtés de Kael, la main de l'enfant cherchant la sienne dans son sommeil. Le Registre des Règlements attendait sur la table, mais ce soir, seule comptait la paix qui régnait entre ces murs. Terraria avait un Roi, un Gardien, un petit prince, et pour la première fois, un avenir.`
-            // image: "images/histoire/LiamKaelCoucher.jpg"
         },
+        { type: "image", src: "images/galerie/Scene14.png" },
         {
             auteur: "Brice",
             texte: `Les rues de Terraria vibraient désormais d’une agitation joyeuse. Des guirlandes de fleurs de Lymphea couraient d’un balcon à l’autre, les tables du banquet prenaient forme et les lanternes commençaient déjà à être suspendues au-dessus des pavés.
@@ -416,6 +417,7 @@ Nyssara haussa légèrement les sourcils, surprise.
 
 — Je ne pensais pas que la Gardienne de Lymphea acceptait les invitations de taverne.`
         },
+        { type: "image", src: "images/histoire/Colleserres.jpg" },
         {
             auteur: "Vio",
             texte: `Dolios ferma la porte derrière Liam. Il rejoignit ensuite Celes sur le lit : « Il va me manquer ce petit bonhomme », dit-il. Il remarqua le regard de Celes. « Quoi ? » demanda-t-il.
@@ -630,6 +632,7 @@ Celes sourit. Son sourire s’élargit quand elle vit Kael marcher vers eux : «
 
 Dolios ne bougeait pas, ses mains tremblaient. Ses yeux devinrent humides. « Thayri… mon ami », murmura-t-il la voix brisée alors que devant Celes et Dolios, Liam accompagné de Thayri venait d’apparaître.`
         },
+        { type: "image", src: "images/histoire/Coupleceles.jpg" },
         {
             auteur: "Yann",
             texte: `Le silence qui suivit l'apparition de Thayri se brisa sous le poids d'une émotion trop longtemps contenue.
@@ -774,6 +777,7 @@ Galathea rit doucement. Puis elle regarda ses compagnons et prit une légère in
 
 Au loin, les cloches de la cité commencèrent à sonner. Le Banquet de la Fraternité allait commencer.`
         },
+        { type: "image", src: "images/histoire/Banquet.jpg" },
         {
             auteur: "Vio",
             texte: `Tamara entra dans sa chambre après avoir croisé Dolios et Celes. Dès qu’elle referma la porte, un corbeau entra par la fenêtre.
@@ -785,8 +789,8 @@ Au loin, les cloches de la cité commencèrent à sonner. Le Banquet de la Frate
 Vax se reposa sur son perchoir alors que Tamara se rendit dans la salle de bain. Elle enleva sa tunique et son pantacourt et se glissa sous la douche. Comme d’habitude elle sursauta violemment quand le jet d’eau toucha son dos. Elle se tourna rapidement pour se mettre face au jet. Elle prit une douche rapide et vérifia si son sceau tatoué sur son abdomen était toujours intact. Après la douche elle s’enveloppa dans une serviette et s’habilla avec la robe qu’elle avait prévue pour l’occasion. Elle se regarda dans le miroir et Vax vint se poser sur sa main ; elle le caressa avant qu’il ne s’envole par la fenêtre. Elle se dirigea vers la porte alors que le soleil se couchait. Elle hésita un instant, la main sur la poignée, avant d’ouvrir la porte. Elle descendit et sortit dans la rue pleine de monde. Aussitôt elle n’eut qu’une envie : remonter dans sa chambre, l’angoisse la saisissant. Mais elle entendit le croassement de Vax qui s’était posé pas loin. Elle lui sourit, reconnaissante qu’il soit là, et avança dans la foule.
 
 « Tamara ! » entendit-elle. Elle se tourna et vit Dolios et Celes. Dolios lui faisait signe. Elle hésita un instant et se dirigea vers eux avec un sourire timide, suivie de près par Vax qui se posa sur un mur près d’eux.`
-            // image: "images/histoire/Vax.jpg"
         },
+        { type: "image", src: "images/histoire/Vaxceles.jpg" },
         {
             auteur: "Yann",
             texte: `Le crépuscule avait fini par draper Terraria de velours sombre, mais la ville n'avait jamais été aussi lumineuse.
@@ -1033,6 +1037,8 @@ La musique ralentit légèrement, et Valtor guida Galathea dans un mouvement flu
 
 Autour d’eux, plusieurs habitants applaudirent lorsque Galathea effectua une pirouette élégante autour de Valtor.`
         },
+        { type: "image", src: "images/histoire/Constellations.jpg" },
+        { type: "image", src: "images/histoire/Dansebanquet.jpg" },
         {
             auteur: "Vio",
             texte: `Tamara quitta précipitamment la fête et se hâta dans sa chambre.
@@ -1217,6 +1223,7 @@ Son corps entier se mit à briller. Une lumière astrale jaillit d’elle comme 
 
 La chambre fut instantanément inondée de lumière. Un rayon fulgurant traversa Terraria en une fraction de seconde, comme une comète éclatante. Nyssara resta assise dans son lit, haletante. Son cœur battait à toute vitesse.`
         },
+        { type: "image", src: "images/histoire/Cartestirees.jpg" },
         {
             auteur: "Vio",
             texte: `Celes et Dolios profitèrent encore de la fête un instant.
@@ -1260,8 +1267,8 @@ Tamara s’agita un peu plus avant de murmurer : « Azelion. »
 L’homme eut un léger sourire : « Tu me crains et pourtant tu m’appelles dans ton subconscient », dit-il avant de se pencher légèrement vers elle. « Je suis là, et je suis prêt à massacrer quiconque s’en prendrait à ce qui m’appartient. Alors dors en paix, princesse, car moi, Azelion, démon des ombres et des ténèbres, veille sur toi, que tu le veuilles ou non. »
 
 Tamara sembla se détendre légèrement dans son sommeil. Azelion resta jusqu’au lever du jour, avant de partir de la chambre et de disparaître.`
-            // image: "images/histoire/AzelionTamara.jpg"
         },
+        { type: "image", src: "images/histoire/AzelionTamaradodo.jpg" },
         {
             auteur: "Yann",
             texte: `Une décharge brutale, comme un larsen électrique dans le cerveau, tira Liam du sommeil. En une fraction de seconde, ses yeux furent ouverts. Ce n'était pas un bruit physique, mais une pointe d'énergie astrale qui venait de percuter la Trame de la cité.
