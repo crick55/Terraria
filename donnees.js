@@ -1159,6 +1159,14 @@ const CODEX_DATA = {
             apparition: { chapitre: 2, recherche: "Dans ma bibliothèque se trouve un bestiaire" }
         },
         {
+            nom: "Bestiaire des terres du Nord",
+            categorie: "Grimoire",
+            auteur: "Yann",
+            image: "",
+            description: "Ouvrage consacré aux créatures des terres du Nord.",
+            infosComplementaires: "Ajouté par Liam à la pile de livres assimilés grâce à la magie de Thayri avant le départ vers le Nord."
+        },
+        {
             nom: "Boussoles et télescope astraux de Nyssara",
             categorie: "Objet magique",
             image: "",
@@ -1383,6 +1391,14 @@ const CODEX_DATA = {
             infosComplementaires: "Réagit au pendentif aux treize symboles et au grimoire en laissant apparaître des visions d'une terre sombre, d'une forteresse et de silhouettes."
         },
         {
+            nom: "Ouvrage sur les légendes des monstres d'ombres",
+            categorie: "Grimoire",
+            auteur: "Yann",
+            image: "",
+            description: "Livre traitant des légendes liées aux monstres d'ombres.",
+            infosComplementaires: "Ajouté par Liam à la pile de livres transférés dans son esprit par Thayri."
+        },
+        {
             nom: "Pendentif ancien aux treize symboles",
             categorie: "Relique",
             auteur: "Brice",
@@ -1455,6 +1471,14 @@ const CODEX_DATA = {
             infosComplementaires: "Préparées avec Céles et Dolios pour le voyage."
         },
         {
+            nom: "Recueil sur les contes de Terraria",
+            categorie: "Grimoire",
+            auteur: "Yann",
+            image: "",
+            description: "Recueil réunissant les contes de Terraria.",
+            infosComplementaires: "Ajouté par Liam à la sélection d'ouvrages assimilés via le transfert de connaissances de Thayri."
+        },
+        {
             nom: "Registre des Règlements de la Cité",
             categorie: "Grimoire",
             image: "",
@@ -1517,6 +1541,14 @@ const CODEX_DATA = {
             image: "",
             description: "Petit télescope de lumière bleutée créé par Nyssara.",
             infosComplementaires: "Offert à Kael pour observer les étoiles."
+        },
+        {
+            nom: "Tome sur les sciences occultes et la magie noire",
+            categorie: "Grimoire",
+            auteur: "Yann",
+            image: "",
+            description: "Épais volume consacré aux sciences occultes, à la magie noire et aux rituels dangereux des ténèbres.",
+            infosComplementaires: "Ajouté par Liam à la pile avant l'assimilation express orchestrée par Thayri ; résonne brièvement dans le regard de Liam après le transfert."
         },
         {
             nom: "Trois Talismans d'Asher",
