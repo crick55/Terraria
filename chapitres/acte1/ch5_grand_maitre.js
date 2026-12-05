@@ -1430,7 +1430,6 @@ Ce fut un équilibre vivant qui choisit de défendre le monde. L’armée arriva
             src: "images/histoire/Azzuriavol.jpg",
           }, 
          {
-            media: [
             type: "image",
             src: "images/histoire/Azzuriavol2.jpg",
         }
