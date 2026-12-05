@@ -581,7 +581,7 @@ On a la photo, le nom du père et probablement le lieu. Allez, c'est la dernièr
              media: [
             {
             type: "image",
-            src: "images/galerie/Scene7.jpg",
+            src: "images/galerie/Scene7.png",
             },
     ]
 },
@@ -815,7 +815,7 @@ Il jeta un regard circulaire, cherchant désespérément une issue ou un abri.
              media: [
             {
             type: "image",
-            src: "images/galerie/Scene8.jpg",
+            src: "images/galerie/Scene8.png",
             },
     ]
 },
