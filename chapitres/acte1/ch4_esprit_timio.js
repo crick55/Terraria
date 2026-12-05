@@ -578,10 +578,13 @@ Galathea semblait tétanisée.
 Il fallait reprendre le contrôle de tout ça. Avant qu'il ne soit trop tard.
 — Galathea, regarde-moi. Ça va aller. On doit exorciser Edward au plus vite. Car je n'ai plus de sel et s'il réapparaît, je ne sais pas comment on va s'en sortir. As-tu remarqué où on était quand le fantôme nous a… montré le rituel ? À la cave. Il y avait des armoires de rangement, un sol en béton brut. Je suis presque sûr que c'est là qu'il a… tué. Est-ce que tu peux aller voir si tu trouves la cave et le pentacle ou le crucifix ? Moi, pendant ce temps, je m'occupe de Celès. On doit se dépêcher. La prochaine attaque nous sera peut-être fatale. Notre seule protection, c'est le crucifix… si on le trouve.
 On a la photo, le nom du père et probablement le lieu. Allez, c'est la dernière ligne droite !`,
-            media: [
-                { type: "image", src: "IMAGE DU PINTACLE ROUGE", legende: "" }
-            ]
-        },
+             media: [
+            {
+            type: "image",
+            src: "images/galerie/Scene7.jpg",
+            },
+    ]
+},
         {
             auteur: "Brice",
             texte: `Galathea était terrifiée par ce qu’il venait de se produire… Le sacrifice animal était pour elle impossible à supporter. C’est comme si une partie d’elle avait été détruite, abandonnée. Cependant, elle n’avait pas le temps de se remettre de ses émotions, de sa blessure mentale. Il fallait à tout prix qu’elle se rende à la cave, comme le lui avait indiqué Timio.
@@ -809,10 +812,13 @@ Timio se figea, les yeux écarquillés. Ses doutes venaient d'être confirmés. 
 Il jeta un regard circulaire, cherchant désespérément une issue ou un abri.
 
 — Il faut qu'on se planque, tout de suite. Et on doit trouver de quoi se défendre… des barres de fer, des battes, n'importe quoi. Si ces choses nous repèrent, elles ne s'arrêteront jamais.`,
-            media: [
-                { type: "image", src: "IMAGE DES RODEURS", legende: "" }
-            ]
-        },
+             media: [
+            {
+            type: "image",
+            src: "images/galerie/Scene8.jpg",
+            },
+    ]
+},
         {
             auteur: "Brice",
             texte: `Galathea et ses amis se précipitèrent tout en restant silencieux dans un commerce animalier qui était en lambeaux. Le plafond menaçait de s’effondrer à tout moment.
@@ -831,6 +837,17 @@ Le silence et l’obscurité s’épaissirent autour d’elle, la protégeant d�
 Un corbeau descendit des hauteurs et se posa sur une branche au-dessus d’eux. Sans croasser afin de ne pas faire de bruit, le corbeau battit des ailes en survolant l’environnement apocalyptique qui s’offrait à lui. Galathea pouvait apercevoir à travers les yeux du corbeau une fête foraine saccagée par le temps qui semblait être à l’abandon depuis longtemps. Sous la grande roue, entre les autos tamponneuses renversées et les stands éclatés, une masse compacte déambulait lentement. L’un d’eux venait d’apercevoir le corbeau, alors il battit des ailes rapidement vers le ciel afin de passer inaperçu, puis revint vers Galathea. Elle inspira violemment.
 
 — Ils arrivent par centaines vers notre direction.`
+             media: [
+            {
+            type: "image",
+            src: "images/histoire/Galatheacorbeauinvoc.jpg",
+            },
+                {
+            type: "image",
+            src: "images/histoire/Teteliam2.jpg",
+            }
+    ]
+},
         },
         {
             auteur: "Vio",
@@ -875,10 +892,13 @@ Timio prit son courage à deux mains et, dans le silence le plus total, entrouvr
 Elle n’avait encore jamais été confrontée à une horde de zombies affamés, sanguinaires et horriblement moches. Préoccupée à trouver un endroit pour se mettre en hauteur, elle repéra au loin une sorte de cathédrale datant du XIVe siècle.
 
 — Regardez sur la droite, on peut peut-être pénétrer dans cette cathédrale et monter à son sommet, qu’en pensez-vous ?`,
-            media: [
-                { type: "image", src: "IMAGE CATHEDRALE", legende: "" }
-            ]
-        },
+              media: [
+            {
+            type: "image",
+            src: "images/histoire/Teteliam3.jpg",
+            },
+    ]
+},
         {
             auteur: "Vio",
             texte: `Celès regarda la cathédrale. Elle s’était toujours sentie en sécurité, en paix dans les lieux de ce style.
