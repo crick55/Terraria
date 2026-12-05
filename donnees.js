@@ -929,13 +929,6 @@ const CODEX_DATA = {
             apparition: { chapitre: 8, recherche: "un géant fait de verre et de métal apparut" }
         },
         {
-            nom: "Completer avec le nom des 3 loups",
-            description: "Loups",
-            image: "",
-            infosComplementaires: "Ce sont les loups qui vont permettre à nos héros de se déplacer rapidement par voix terrestre",
-            etat: "Vivant"
-        },
-        {
             nom: "Condor",
             description: "Griffon de Liam (Thunder Bird)",
             image: "images/faune/Condor.jpg",
@@ -1127,12 +1120,12 @@ const CODEX_DATA = {
             infosComplementaires: "Façonnée avec l'eau et la glace."
         },
         {
-            nom: "Artefact secret de l'armurerie (Thayri)",
+            nom: "Artefact mystérieux de l'armurerie",
             categorie: "Relique",
             auteur: "Yann",
             image: "",
-            description: "Petit objet magique déniché dans l'armurerie par Liam.",
-            infosComplementaires: "Remis à Thayri pour rester secret."
+            description: "Petit objet ancien imprégné d'une magie subtile, déniché dans un recoin d'un présentoir de l'armurerie royale.",
+            infosComplementaires: "Reconnu par Liam grâce à une confidence passée de Thayri sur un artefact rare qu'il cherchait depuis des années et que l'on croyait perdu. Décrit comme d'une puissance redoutable et dangereux entre de mauvaises mains, il est confié à Thayri pour rester secret."
         },
         {
             nom: "Balance d'Anubis et Plume de Maât",
