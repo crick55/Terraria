@@ -142,7 +142,6 @@ La vie reprenait.
 
 — « On dirait qu’il nous attend. »
 
-VIDEOS DE GALATHEA ET NYSSARA PRES D UNE FONTAINE`
         },
         {
             auteur: "Vio",
